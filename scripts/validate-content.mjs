@@ -145,8 +145,8 @@ async function validateDay(slug) {
         checkIds(file, set.questions, seen, 'question id');
 
         const letters = set.choices || ['A', 'B', 'C', 'D'];
-        if (set.part !== undefined && ![1, 2, 3].includes(set.part))
-          err(file, `${set.id} part=${set.part}, chỉ nhận 1, 2 hoặc 3`);
+        if (set.part !== undefined && ![1, 2, 3, 4].includes(set.part))
+          err(file, `${set.id} part=${set.part}, chỉ nhận 1, 2, 3 hoặc 4`);
         if (set.part === 2 && letters.length !== 3)
           err(file, `${set.id} là Part 2 nhưng choices có ${letters.length} phương án, đáng lẽ 3`);
 
@@ -171,8 +171,8 @@ async function validateDay(slug) {
         const noScript = set.questions.filter((q) => !q.transcript).length;
         const unsplit = set.questions.filter((q) => q.transcript?.raw).length;
         if (unsplit) warn(file, `${set.title}: ${unsplit} câu transcript còn dạng { raw }, chưa tách phương án`);
-        // Bộ câu hỏi Part 3 có phương án in sẵn, không cần transcript.
-        if (noScript && !(set.part === 3 && set.mode === 'choice'))
+        // Bộ câu hỏi Part 3–4 có phương án in sẵn, không cần transcript.
+        if (noScript && !([3, 4].includes(set.part) && set.mode === 'choice'))
           warn(file, `${set.title}: ${noScript} câu chưa có transcript (chưa chạy whisper)`);
       }
     }

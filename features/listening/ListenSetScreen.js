@@ -104,8 +104,8 @@ export function ListenSetScreen({ slug, setId, day }) {
             <p className="caption">{t('A full-length audio track is also available for this set.')}</p>
           )}
 
-          {/* Part 3: lời hội thoại đã có bộ chép riêng, không gạt sang chép ở bộ câu hỏi. */}
-          {set.hasKey && set.part !== 3 && (
+          {/* Part 3–4: lời hội thoại/bài nói đã có bộ chép riêng, không gạt sang chép ở bộ câu hỏi. */}
+          {set.hasKey && set.part !== 3 && set.part !== 4 && (
             <Switch checked={writing} onChange={() => setWriting((w) => !w)}>
               {t('Dictation mode — transcribe the audio instead of choosing')} {lettersLabel}
             </Switch>
