@@ -1,0 +1,714 @@
+{
+  "collection": "vocabulary",
+  "day": "day-26",
+  "title": "Vocabulary",
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "d26-v01",
+      "no": 1,
+      "word": "real estate agent",
+      "pos": "n",
+      "ipa": {
+        "uk": "/ˈriːəl ɪsteɪt ˈeɪdʒənt/",
+        "us": "/ˈriːəl ɪsteɪt ˈeɪdʒənt/"
+      },
+      "meaningVi": "đại lý bất động sản, môi giới bất động sản",
+      "image": null,
+      "example": {
+        "en": "Across the whole of the United States, real estate agents have seen a fall in the number of first-time buyers."
+      },
+      "group": "Topic 09 — Real Estate & Banking",
+      "source": {
+        "word": "pdf",
+        "pos": "pdf",
+        "meaningVi": "pdf",
+        "ipa": "pdf",
+        "example": "pdf",
+        "voice": "tts"
+      },
+      "sourceUrl": "https://drive.google.com/file/d/1l0L_IL-iykduTUT9qvWRmSODesWNUq00/view",
+      "voice": {
+        "us": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v01-us.mp3",
+        "uk": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v01-uk.mp3"
+      }
+    },
+    {
+      "id": "d26-v02",
+      "no": 2,
+      "word": "furnished unit",
+      "pos": "n",
+      "ipa": {
+        "uk": "/ˈfɜːrnɪʃt ˈjuːnɪt/",
+        "us": "/ˈfɜːrnɪʃt ˈjuːnɪt/"
+      },
+      "meaningVi": "căn hộ đã được trang bị đầy đủ",
+      "image": null,
+      "example": {
+        "en": "He states the price of a private furnished unit of 3-4 rooms would be between $110 and $140 per month."
+      },
+      "group": "Topic 09 — Real Estate & Banking",
+      "source": {
+        "word": "pdf",
+        "pos": "pdf",
+        "meaningVi": "pdf",
+        "ipa": "pdf",
+        "example": "pdf",
+        "voice": "tts"
+      },
+      "sourceUrl": "https://drive.google.com/file/d/1l0L_IL-iykduTUT9qvWRmSODesWNUq00/view",
+      "voice": {
+        "us": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v02-us.mp3",
+        "uk": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v02-uk.mp3"
+      }
+    },
+    {
+      "id": "d26-v03",
+      "no": 3,
+      "word": "amenity",
+      "pos": "n",
+      "ipa": {
+        "uk": "/əˈmiːnəti/",
+        "us": "/əˈmiːnəti/"
+      },
+      "meaningVi": "tiện nghi",
+      "image": null,
+      "example": {
+        "en": "Many of the houses lacked even basic amenities (= baths, showers, hot water, etc.)"
+      },
+      "group": "Topic 09 — Real Estate & Banking",
+      "source": {
+        "word": "pdf",
+        "pos": "pdf",
+        "meaningVi": "pdf",
+        "ipa": "pdf",
+        "example": "pdf",
+        "voice": "tts"
+      },
+      "sourceUrl": "https://drive.google.com/file/d/1l0L_IL-iykduTUT9qvWRmSODesWNUq00/view",
+      "voice": {
+        "us": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v03-us.mp3",
+        "uk": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v03-uk.mp3"
+      }
+    },
+    {
+      "id": "d26-v04",
+      "no": 4,
+      "word": "brokerage",
+      "pos": "n",
+      "ipa": {
+        "uk": "/ˈbrəʊkərɪdʒ/",
+        "us": "/ˈbrəʊkərɪdʒ/"
+      },
+      "meaningVi": "sự môi giới, nghề môi giới",
+      "image": null,
+      "example": {
+        "en": "The company's main activity is insurance brokerage."
+      },
+      "group": "Topic 09 — Real Estate & Banking",
+      "source": {
+        "word": "pdf",
+        "pos": "pdf",
+        "meaningVi": "pdf",
+        "ipa": "pdf",
+        "example": "pdf",
+        "voice": "tts"
+      },
+      "sourceUrl": "https://drive.google.com/file/d/1l0L_IL-iykduTUT9qvWRmSODesWNUq00/view",
+      "voice": {
+        "us": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v04-us.mp3",
+        "uk": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v04-uk.mp3"
+      }
+    },
+    {
+      "id": "d26-v05",
+      "no": 5,
+      "word": "down payment",
+      "pos": "n",
+      "ipa": {
+        "uk": "/ˌdaʊn ˈpeɪmənt/",
+        "us": "/ˌdaʊn ˈpeɪmənt/"
+      },
+      "meaningVi": "khoản tiền trả trước",
+      "image": null,
+      "example": {
+        "en": "We are saving for a down payment on a house."
+      },
+      "group": "Topic 09 — Real Estate & Banking",
+      "source": {
+        "word": "pdf",
+        "pos": "pdf",
+        "meaningVi": "pdf",
+        "ipa": "pdf",
+        "example": "pdf",
+        "voice": "tts"
+      },
+      "sourceUrl": "https://drive.google.com/file/d/1l0L_IL-iykduTUT9qvWRmSODesWNUq00/view",
+      "voice": {
+        "us": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v05-us.mp3",
+        "uk": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v05-uk.mp3"
+      }
+    },
+    {
+      "id": "d26-v06",
+      "no": 6,
+      "word": "inhabitant",
+      "pos": "n",
+      "ipa": {
+        "uk": "/ɪnˈhæbɪtənt/",
+        "us": "/ɪnˈhæbɪtənt/"
+      },
+      "meaningVi": "cư dân",
+      "image": null,
+      "example": {
+        "en": "It is a town of about 10 000 inhabitants."
+      },
+      "group": "Topic 09 — Real Estate & Banking",
+      "source": {
+        "word": "pdf",
+        "pos": "pdf",
+        "meaningVi": "pdf",
+        "ipa": "pdf",
+        "example": "pdf",
+        "voice": "tts"
+      },
+      "sourceUrl": "https://drive.google.com/file/d/1l0L_IL-iykduTUT9qvWRmSODesWNUq00/view",
+      "voice": {
+        "us": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v06-us.mp3",
+        "uk": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v06-uk.mp3"
+      }
+    },
+    {
+      "id": "d26-v07",
+      "no": 7,
+      "word": "landlord",
+      "pos": "n",
+      "ipa": {
+        "uk": "/ˈlændlɔːrd/",
+        "us": "/ˈlændlɔːrd/"
+      },
+      "meaningVi": "chủ nhà",
+      "image": null,
+      "example": {
+        "en": "His landlord doubled the rent."
+      },
+      "group": "Topic 09 — Real Estate & Banking",
+      "source": {
+        "word": "pdf",
+        "pos": "pdf",
+        "meaningVi": "pdf",
+        "ipa": "pdf",
+        "example": "pdf",
+        "voice": "tts"
+      },
+      "sourceUrl": "https://drive.google.com/file/d/1l0L_IL-iykduTUT9qvWRmSODesWNUq00/view",
+      "voice": {
+        "us": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v07-us.mp3",
+        "uk": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v07-uk.mp3"
+      }
+    },
+    {
+      "id": "d26-v08",
+      "no": 8,
+      "word": "tenant",
+      "pos": "n",
+      "ipa": {
+        "uk": "/ˈtenənt/",
+        "us": "/ˈtenənt/"
+      },
+      "meaningVi": "người thuê nhà",
+      "image": null,
+      "example": {
+        "en": "The decorating was done by a previous tenant."
+      },
+      "group": "Topic 09 — Real Estate & Banking",
+      "source": {
+        "word": "pdf",
+        "pos": "pdf",
+        "meaningVi": "pdf",
+        "ipa": "pdf",
+        "example": "pdf",
+        "voice": "tts"
+      },
+      "sourceUrl": "https://drive.google.com/file/d/1l0L_IL-iykduTUT9qvWRmSODesWNUq00/view",
+      "voice": {
+        "us": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v08-us.mp3",
+        "uk": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v08-uk.mp3"
+      }
+    },
+    {
+      "id": "d26-v09",
+      "no": 9,
+      "word": "outfit",
+      "pos": "v",
+      "ipa": {
+        "uk": "/ˈaʊtfɪt/",
+        "us": "/ˈaʊtfɪt/"
+      },
+      "meaningVi": "trang bị, cung cấp cho ai (thiết bị, quần áo …)",
+      "image": null,
+      "example": {
+        "en": "I found a place that can outfit us for the canoe trip."
+      },
+      "group": "Topic 09 — Real Estate & Banking",
+      "source": {
+        "word": "pdf",
+        "pos": "pdf",
+        "meaningVi": "pdf",
+        "ipa": "pdf",
+        "example": "pdf",
+        "voice": "tts"
+      },
+      "sourceUrl": "https://drive.google.com/file/d/1l0L_IL-iykduTUT9qvWRmSODesWNUq00/view",
+      "voice": {
+        "us": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v09-us.mp3",
+        "uk": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v09-uk.mp3"
+      }
+    },
+    {
+      "id": "d26-v10",
+      "no": 10,
+      "word": "in the heart of",
+      "pos": "phr",
+      "ipa": {
+        "uk": "/ɪn ðə hɑːrt əv/",
+        "us": "/ɪn ðə hɑːrt əv/"
+      },
+      "meaningVi": "trong khu vực trung tâm ~",
+      "image": null,
+      "example": {
+        "en": "The shop is situated/located right in the heart of the city."
+      },
+      "group": "Topic 09 — Real Estate & Banking",
+      "source": {
+        "word": "pdf",
+        "pos": "pdf",
+        "meaningVi": "pdf",
+        "ipa": "pdf",
+        "example": "pdf",
+        "voice": "tts"
+      },
+      "sourceUrl": "https://drive.google.com/file/d/1l0L_IL-iykduTUT9qvWRmSODesWNUq00/view",
+      "voice": {
+        "us": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v10-us.mp3",
+        "uk": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v10-uk.mp3"
+      }
+    },
+    {
+      "id": "d26-v11",
+      "no": 11,
+      "word": "backyard",
+      "pos": "n",
+      "ipa": {
+        "uk": "/ˌbækˈjɑːrd/",
+        "us": "/ˌbækˈjɑːrd/"
+      },
+      "meaningVi": "sân phía sau",
+      "image": null,
+      "example": {
+        "en": "He grew vegetables in his backyard."
+      },
+      "group": "Topic 09 — Real Estate & Banking",
+      "source": {
+        "word": "pdf",
+        "pos": "pdf",
+        "meaningVi": "pdf",
+        "ipa": "pdf",
+        "example": "pdf",
+        "voice": "tts"
+      },
+      "sourceUrl": "https://drive.google.com/file/d/1l0L_IL-iykduTUT9qvWRmSODesWNUq00/view",
+      "voice": {
+        "us": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v11-us.mp3",
+        "uk": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v11-uk.mp3"
+      }
+    },
+    {
+      "id": "d26-v12",
+      "no": 12,
+      "word": "prime location",
+      "pos": "n",
+      "ipa": {
+        "uk": "/praɪm ləʊˈkeɪʃn/",
+        "us": "/praɪm ləʊˈkeɪʃn/"
+      },
+      "meaningVi": "địa điểm đẹp",
+      "image": null,
+      "example": {
+        "en": "Clearly, this isn't just an apartment in a prime location - it's also attached to a premier list of friends."
+      },
+      "group": "Topic 09 — Real Estate & Banking",
+      "source": {
+        "word": "pdf",
+        "pos": "pdf",
+        "meaningVi": "pdf",
+        "ipa": "pdf",
+        "example": "pdf",
+        "voice": "tts"
+      },
+      "sourceUrl": "https://drive.google.com/file/d/1l0L_IL-iykduTUT9qvWRmSODesWNUq00/view",
+      "voice": {
+        "us": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v12-us.mp3",
+        "uk": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v12-uk.mp3"
+      }
+    },
+    {
+      "id": "d26-v13",
+      "no": 13,
+      "word": "property value",
+      "pos": "n",
+      "ipa": {
+        "uk": "/ˈprɑːpərti ˈvæljuː/",
+        "us": "/ˈprɑːpərti ˈvæljuː/"
+      },
+      "meaningVi": "giá trị bất động sản",
+      "image": null,
+      "example": {
+        "en": "The property value estimate is an estimated market value of the property calculated by our partner."
+      },
+      "group": "Topic 09 — Real Estate & Banking",
+      "source": {
+        "word": "pdf",
+        "pos": "pdf",
+        "meaningVi": "pdf",
+        "ipa": "pdf",
+        "example": "pdf",
+        "voice": "tts"
+      },
+      "sourceUrl": "https://drive.google.com/file/d/1l0L_IL-iykduTUT9qvWRmSODesWNUq00/view",
+      "voice": {
+        "us": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v13-us.mp3",
+        "uk": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v13-uk.mp3"
+      }
+    },
+    {
+      "id": "d26-v14",
+      "no": 14,
+      "word": "residential area",
+      "pos": "n",
+      "ipa": {
+        "uk": "/ˌrezɪˈdenʃl ˈeriə/",
+        "us": "/ˌrezɪˈdenʃl ˈeriə/"
+      },
+      "meaningVi": "khu vực dân cư",
+      "image": null,
+      "example": {
+        "en": "The property was located in a residential area which the city had designated as a residential zone."
+      },
+      "group": "Topic 09 — Real Estate & Banking",
+      "source": {
+        "word": "pdf",
+        "pos": "pdf",
+        "meaningVi": "pdf",
+        "ipa": "pdf",
+        "example": "pdf",
+        "voice": "tts"
+      },
+      "sourceUrl": "https://drive.google.com/file/d/1l0L_IL-iykduTUT9qvWRmSODesWNUq00/view",
+      "voice": {
+        "us": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v14-us.mp3",
+        "uk": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v14-uk.mp3"
+      }
+    },
+    {
+      "id": "d26-v15",
+      "no": 15,
+      "word": "resident",
+      "pos": "n",
+      "ipa": {
+        "uk": "/ˈrezɪdənt/",
+        "us": "/ˈrezɪdənt/"
+      },
+      "meaningVi": "cư dân, người sinh sống",
+      "image": null,
+      "example": {
+        "en": "The factory has been a source of annoyance to nearby residents for over 30 years."
+      },
+      "group": "Topic 09 — Real Estate & Banking",
+      "source": {
+        "word": "pdf",
+        "pos": "pdf",
+        "meaningVi": "pdf",
+        "ipa": "pdf",
+        "example": "pdf",
+        "voice": "tts"
+      },
+      "sourceUrl": "https://drive.google.com/file/d/1l0L_IL-iykduTUT9qvWRmSODesWNUq00/view",
+      "voice": {
+        "us": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v15-us.mp3",
+        "uk": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v15-uk.mp3"
+      }
+    },
+    {
+      "id": "d26-v16",
+      "no": 16,
+      "word": "urban",
+      "pos": "adj",
+      "ipa": {
+        "uk": "/ˈɜːrbən/",
+        "us": "/ˈɜːrbən/"
+      },
+      "meaningVi": "(thuộc) thành thị",
+      "image": null,
+      "example": {
+        "en": "Urban and rural communities"
+      },
+      "group": "Topic 09 — Real Estate & Banking",
+      "source": {
+        "word": "pdf",
+        "pos": "pdf",
+        "meaningVi": "pdf",
+        "ipa": "pdf",
+        "example": "pdf",
+        "voice": "tts"
+      },
+      "sourceUrl": "https://drive.google.com/file/d/1l0L_IL-iykduTUT9qvWRmSODesWNUq00/view",
+      "voice": {
+        "us": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v16-us.mp3",
+        "uk": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v16-uk.mp3"
+      }
+    },
+    {
+      "id": "d26-v17",
+      "no": 17,
+      "word": "rural",
+      "pos": "adj",
+      "ipa": {
+        "uk": "/ˈrʊrəl/",
+        "us": "/ˈrʊrəl/"
+      },
+      "meaningVi": "(thuộc) nông thôn",
+      "image": null,
+      "example": {
+        "en": "The area is still very rural and undeveloped."
+      },
+      "group": "Topic 09 — Real Estate & Banking",
+      "source": {
+        "word": "pdf",
+        "pos": "pdf",
+        "meaningVi": "pdf",
+        "ipa": "pdf",
+        "example": "pdf",
+        "voice": "tts"
+      },
+      "sourceUrl": "https://drive.google.com/file/d/1l0L_IL-iykduTUT9qvWRmSODesWNUq00/view",
+      "voice": {
+        "us": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v17-us.mp3",
+        "uk": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v17-uk.mp3"
+      }
+    },
+    {
+      "id": "d26-v18",
+      "no": 18,
+      "word": "lease",
+      "pos": "n, v",
+      "ipa": {
+        "uk": "/liːs/",
+        "us": "/liːs/"
+      },
+      "meaningVi": "thuê, cho thuê",
+      "image": null,
+      "example": {
+        "en": "Under the terms of the lease, you have to pay maintenance charges."
+      },
+      "group": "Topic 09 — Real Estate & Banking",
+      "source": {
+        "word": "pdf",
+        "pos": "pdf",
+        "meaningVi": "pdf",
+        "ipa": "pdf",
+        "example": "pdf",
+        "voice": "tts"
+      },
+      "sourceUrl": "https://drive.google.com/file/d/1l0L_IL-iykduTUT9qvWRmSODesWNUq00/view",
+      "voice": {
+        "us": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v18-us.mp3",
+        "uk": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v18-uk.mp3"
+      }
+    },
+    {
+      "id": "d26-v19",
+      "no": 19,
+      "word": "ground-breaking ceremony",
+      "pos": "n",
+      "ipa": {
+        "uk": "/ˈɡraʊndbreɪkɪŋ ˈserəməʊni/",
+        "us": "/ˈɡraʊndbreɪkɪŋ ˈserəməʊni/"
+      },
+      "meaningVi": "lễ động thổ",
+      "image": null,
+      "example": {
+        "en": "A groundbreaking ceremony of the building was held."
+      },
+      "group": "Topic 09 — Real Estate & Banking",
+      "source": {
+        "word": "pdf",
+        "pos": "pdf",
+        "meaningVi": "pdf",
+        "ipa": "pdf",
+        "example": "pdf",
+        "voice": "tts"
+      },
+      "sourceUrl": "https://drive.google.com/file/d/1l0L_IL-iykduTUT9qvWRmSODesWNUq00/view",
+      "voice": {
+        "us": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v19-us.mp3",
+        "uk": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v19-uk.mp3"
+      }
+    },
+    {
+      "id": "d26-v20",
+      "no": 20,
+      "word": "construction permit",
+      "pos": "n",
+      "ipa": {
+        "uk": "/kənˈstrʌkʃn pərˈmɪt/",
+        "us": "/kənˈstrʌkʃn pərˈmɪt/"
+      },
+      "meaningVi": "giấy phép xây dựng",
+      "image": null,
+      "example": {
+        "en": "Issue a construction permit."
+      },
+      "group": "Topic 09 — Real Estate & Banking",
+      "source": {
+        "word": "pdf",
+        "pos": "pdf",
+        "meaningVi": "pdf",
+        "ipa": "pdf",
+        "example": "pdf",
+        "voice": "tts"
+      },
+      "sourceUrl": "https://drive.google.com/file/d/1l0L_IL-iykduTUT9qvWRmSODesWNUq00/view",
+      "voice": {
+        "us": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v20-us.mp3",
+        "uk": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v20-uk.mp3"
+      }
+    },
+    {
+      "id": "d26-v21",
+      "no": 21,
+      "word": "city official",
+      "pos": "n",
+      "ipa": {
+        "uk": "/ˈsɪti əˈfɪʃl/",
+        "us": "/ˈsɪti əˈfɪʃl/"
+      },
+      "meaningVi": "quan chức thành phố",
+      "image": null,
+      "example": {
+        "en": "One day a city official came to the park because he had been getting complaints about the project."
+      },
+      "group": "Topic 09 — Real Estate & Banking",
+      "source": {
+        "word": "pdf",
+        "pos": "pdf",
+        "meaningVi": "pdf",
+        "ipa": "pdf",
+        "example": "pdf",
+        "voice": "tts"
+      },
+      "sourceUrl": "https://drive.google.com/file/d/1l0L_IL-iykduTUT9qvWRmSODesWNUq00/view",
+      "voice": {
+        "us": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v21-us.mp3",
+        "uk": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v21-uk.mp3"
+      }
+    },
+    {
+      "id": "d26-v22",
+      "no": 22,
+      "word": "utility expense",
+      "pos": "n",
+      "ipa": {
+        "uk": "/juːˈtɪləti ɪkˈspens/",
+        "us": "/juːˈtɪləti ɪkˈspens/"
+      },
+      "meaningVi": "chi phí tiện ích (điện, nước, khí đốt…)",
+      "image": null,
+      "example": {
+        "en": "Whether you're renting or buying a home, it's important to budget for the cost of utility expenses."
+      },
+      "group": "Topic 09 — Real Estate & Banking",
+      "source": {
+        "word": "pdf",
+        "pos": "pdf",
+        "meaningVi": "pdf",
+        "ipa": "pdf",
+        "example": "pdf",
+        "voice": "tts"
+      },
+      "sourceUrl": "https://drive.google.com/file/d/1l0L_IL-iykduTUT9qvWRmSODesWNUq00/view",
+      "voice": {
+        "us": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v22-us.mp3",
+        "uk": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v22-uk.mp3"
+      }
+    },
+    {
+      "id": "d26-v23",
+      "no": 23,
+      "word": "insulation",
+      "pos": "n",
+      "ipa": {
+        "uk": "/ˌɪnsəˈleɪʃn/",
+        "us": "/ˌɪnsəˈleɪʃn/"
+      },
+      "meaningVi": "sự cách ly (cách nhiệt, cách âm)",
+      "image": null,
+      "example": {
+        "en": "Better insulation of your home will help to reduce heating bills."
+      },
+      "group": "Topic 09 — Real Estate & Banking",
+      "source": {
+        "word": "pdf",
+        "pos": "pdf",
+        "meaningVi": "pdf",
+        "ipa": "pdf",
+        "example": "pdf",
+        "voice": "tts"
+      },
+      "sourceUrl": "https://drive.google.com/file/d/1l0L_IL-iykduTUT9qvWRmSODesWNUq00/view",
+      "voice": {
+        "us": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v23-us.mp3",
+        "uk": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v23-uk.mp3"
+      }
+    },
+    {
+      "id": "d26-v24",
+      "no": 24,
+      "word": "up front",
+      "pos": "n",
+      "ipa": {
+        "uk": "/ʌp frʌnt/",
+        "us": "/ʌp frʌnt/"
+      },
+      "meaningVi": "thanh toán trước, khoản trả trước",
+      "image": null,
+      "example": {
+        "en": "Before signing up to any mortgage deal, check what up-front fees you may have to pay."
+      },
+      "group": "Topic 09 — Real Estate & Banking",
+      "source": {
+        "word": "pdf",
+        "pos": "pdf",
+        "meaningVi": "pdf",
+        "ipa": "pdf",
+        "example": "pdf",
+        "voice": "tts"
+      },
+      "sourceUrl": "https://drive.google.com/file/d/1l0L_IL-iykduTUT9qvWRmSODesWNUq00/view",
+      "voice": {
+        "us": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v24-us.mp3",
+        "uk": "https://huggingface.co/datasets/mhoang0000/toeic900-assets/resolve/main/day-26/voice-neural/d26-v24-uk.mp3"
+      }
+    }
+  ],
+  "voiceGeneration": {
+    "provider": "Microsoft Edge TTS",
+    "voices": {
+      "us": "en-US-AriaNeural",
+      "uk": "en-GB-SoniaNeural"
+    },
+    "rate": "-8%",
+    "package": "edge-tts 7.3.1",
+    "textHash": "f65d247f8471254ff3a5b82353d6184c97b5e0bc54e069df608886f892b3ad86"
+  }
+}
