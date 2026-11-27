@@ -3133,7 +3133,7 @@
       "id": "d25-t5-p1",
       "code": "t5-p1",
       "title": "Test 5 — Part 1",
-      "subtitle": "Homework · AI-generated answers · listen and choose",
+      "subtitle": "Homework · official answer key · listen and choose",
       "part": 1,
       "choices": [
         "A",
@@ -3162,7 +3162,7 @@
           "source": {
             "audio": "drive",
             "image": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3181,7 +3181,7 @@
           "source": {
             "audio": "drive",
             "image": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3200,7 +3200,7 @@
           "source": {
             "audio": "drive",
             "image": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3214,13 +3214,13 @@
             "A": "They are conducting some building maintenance.",
             "B": "They are replacing some windows.",
             "C": "They are painting a sign on the building.",
-            "D": "Some letters have been set up on the roof."
+            "D": "Some ladders have been set up on the roof."
           },
           "source": {
             "audio": "drive",
             "image": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -3238,7 +3238,7 @@
           "source": {
             "audio": "drive",
             "image": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3257,7 +3257,7 @@
           "source": {
             "audio": "drive",
             "image": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         }
@@ -3267,7 +3267,7 @@
       "id": "d25-t5-p2",
       "code": "t5-p2",
       "title": "Test 5 — Part 2",
-      "subtitle": "Homework · AI-generated answers · listen and choose",
+      "subtitle": "Homework · official answer key · listen and choose",
       "part": 2,
       "choices": [
         "A",
@@ -3294,7 +3294,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3312,7 +3312,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3330,7 +3330,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3348,7 +3348,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3366,7 +3366,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3384,7 +3384,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3402,7 +3402,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3420,7 +3420,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3438,7 +3438,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3456,7 +3456,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3474,7 +3474,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3492,7 +3492,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3510,7 +3510,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3528,7 +3528,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3546,7 +3546,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3564,7 +3564,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3582,7 +3582,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3600,7 +3600,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3618,7 +3618,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3636,7 +3636,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3654,7 +3654,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3672,7 +3672,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3690,7 +3690,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3708,7 +3708,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3726,7 +3726,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         }
@@ -3736,7 +3736,7 @@
       "id": "d25-ybm1-p3",
       "code": "ybm1-p3",
       "title": "YBM Test 1 — Part 3",
-      "subtitle": "Homework · Part 3 · AI-generated answers · listen and choose",
+      "subtitle": "Homework · Part 3 · official answer key · listen and choose",
       "part": 3,
       "choices": [
         "A",
@@ -3768,7 +3768,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -3790,7 +3790,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -3812,7 +3812,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -3834,7 +3834,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -3856,7 +3856,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -3878,7 +3878,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -3900,7 +3900,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -3922,7 +3922,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -3944,7 +3944,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -3966,7 +3966,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -3988,7 +3988,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4010,7 +4010,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4032,7 +4032,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4054,7 +4054,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4076,7 +4076,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4098,7 +4098,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4120,7 +4120,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4142,7 +4142,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4164,7 +4164,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4186,7 +4186,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4208,7 +4208,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4230,7 +4230,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4252,7 +4252,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4274,7 +4274,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4296,7 +4296,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4318,7 +4318,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4340,7 +4340,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4362,7 +4362,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4384,7 +4384,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4406,7 +4406,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4428,7 +4428,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4450,7 +4450,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4472,7 +4472,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4494,7 +4494,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4517,7 +4517,7 @@
             "image": "pdf",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4539,7 +4539,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4561,7 +4561,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4583,7 +4583,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4606,7 +4606,7 @@
             "image": "pdf",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         }
@@ -4616,7 +4616,7 @@
       "id": "d25-ybm2-p3",
       "code": "ybm2-p3",
       "title": "YBM Test 2 — Part 3",
-      "subtitle": "Homework · Part 3 · AI-generated answers · listen and choose",
+      "subtitle": "Homework · Part 3 · official answer key · listen and choose",
       "part": 3,
       "choices": [
         "A",
@@ -4648,7 +4648,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4670,7 +4670,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4692,7 +4692,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4714,7 +4714,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4736,7 +4736,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4758,7 +4758,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4780,7 +4780,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4802,7 +4802,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4824,7 +4824,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4846,7 +4846,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4868,7 +4868,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4890,7 +4890,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4912,7 +4912,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4934,7 +4934,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4956,7 +4956,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -4978,7 +4978,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -5000,7 +5000,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -5022,7 +5022,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -5044,7 +5044,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -5066,7 +5066,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -5088,7 +5088,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -5110,7 +5110,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -5132,7 +5132,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -5154,7 +5154,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -5176,7 +5176,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -5198,7 +5198,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -5220,7 +5220,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -5242,7 +5242,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -5264,7 +5264,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -5286,7 +5286,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -5308,7 +5308,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -5331,7 +5331,7 @@
             "image": "pdf",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -5353,7 +5353,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -5375,7 +5375,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -5397,7 +5397,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -5420,7 +5420,7 @@
             "image": "pdf",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -5442,7 +5442,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -5465,7 +5465,7 @@
             "image": "pdf",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         },
@@ -5487,7 +5487,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": null
           }
         }

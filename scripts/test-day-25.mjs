@@ -33,7 +33,8 @@ for (const set of day.listening) {
     assert.ok(hasMedia(q.audio), q.audio);
     if (q.image) assert.ok(hasMedia(q.image), q.image);
     if (set.mode === 'dictation') { assert.ok(q.transcript, q.id); continue; }
-    assert.ok(set.choices.includes(q.answer), q.id); assert.equal(q.source.answer, 'ai', q.id);
+    assert.ok(set.choices.includes(q.answer), q.id);
+    assert.equal(q.source.answer, ['t5-p1', 't5-p2', 'ybm1-p3', 'ybm2-p3'].includes(set.code) ? 'drive' : 'ai', q.id);
     if (set.part === 1) assert.ok(q.image, q.id);
     if (set.part === 2) assert.ok(q.transcript.Q, q.id);
     if (set.part === 3) {
@@ -57,6 +58,7 @@ assert.deepEqual(day.exercises.map((s) => s.questions.length), [2, 5, 5, 5, 5, 5
 assert.equal(day.exercises.flatMap((s) => s.questions).map((q) => q.answer).join(''), 'BABCDDBBDACCBDCADCABDCBDCBA');
 for (const q of day.exercises.flatMap((s) => s.questions)) {
   assert.ok(Object.keys(q.options).includes(q.answer), q.id); assert.ok(q.vi && q.explain && q.passage.text, q.id);
+  assert.equal(q.source.answer, 'drive', q.id);
 }
 
 assert.equal(day.vocabulary.length, 26);
