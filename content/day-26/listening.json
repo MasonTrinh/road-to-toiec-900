@@ -1575,7 +1575,7 @@
       "id": "d26-t8-p1",
       "code": "t8-p1",
       "title": "Test 8 — Part 1",
-      "subtitle": "Homework · AI-generated answers · listen and choose",
+      "subtitle": "Homework · official answer key · listen and choose",
       "part": 1,
       "choices": [
         "A",
@@ -1604,7 +1604,7 @@
           "source": {
             "audio": "drive",
             "image": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -1623,7 +1623,7 @@
           "source": {
             "audio": "drive",
             "image": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -1642,7 +1642,7 @@
           "source": {
             "audio": "drive",
             "image": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -1661,7 +1661,7 @@
           "source": {
             "audio": "drive",
             "image": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -1680,7 +1680,7 @@
           "source": {
             "audio": "drive",
             "image": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -1699,7 +1699,7 @@
           "source": {
             "audio": "drive",
             "image": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         }
@@ -1709,7 +1709,7 @@
       "id": "d26-t8-p2",
       "code": "t8-p2",
       "title": "Test 8 — Part 2",
-      "subtitle": "Homework · AI-generated answers · listen and choose",
+      "subtitle": "Homework · official answer key · listen and choose",
       "part": 2,
       "choices": [
         "A",
@@ -1736,7 +1736,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -1754,7 +1754,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -1772,7 +1772,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -1790,7 +1790,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -1808,7 +1808,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -1826,7 +1826,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -1844,7 +1844,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -1862,7 +1862,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -1880,7 +1880,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -1898,7 +1898,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -1916,7 +1916,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -1934,7 +1934,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -1952,7 +1952,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -1970,7 +1970,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -1988,7 +1988,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2006,7 +2006,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2024,7 +2024,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2042,7 +2042,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2060,7 +2060,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2078,7 +2078,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2096,7 +2096,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2114,7 +2114,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2132,7 +2132,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2150,7 +2150,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2168,7 +2168,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         }
@@ -2178,7 +2178,7 @@
       "id": "d26-t1-p4",
       "code": "t1-p4",
       "title": "Test 1 — Part 4",
-      "subtitle": "Homework · Part 4 · AI-generated answers · listen and choose",
+      "subtitle": "Homework · Part 4 · official answer key · listen and choose",
       "part": 4,
       "choices": [
         "A",
@@ -2205,13 +2205,13 @@
             "D": "A customer"
           },
           "answer": "B",
-          "transcript": "Hello, my name is Christopher and I will be your server this evening.\nIn addition to our regular menu items, our chef has prepared a special roasted chicken with steamed vegetables and a baked potato for $15.\nAll of our entrees include a house salad.\nA cup of our homemade soup is also available, but for an additional $2.\nFor your listening pleasure, pianist Rhonda Phelps will be performing tonight from 8 p.m. until closing.\nMay I start anyone off with a beverage?",
+          "transcript": "Hello. My name is Christopher and I will be your server this evening.\nIn addition to our regular menu items, our chef has prepared a special roasted chicken with steamed vegetables and a baked potato for fifteen dollars.\nAll of our entrees include a house salad.\nA cup of our homemade soup is also available, but for an additional two dollars.\nFor your listening pleasure, pianist Rhonda Phelps will be performing tonight from 8:00 p.m. until closing.\nMay I start anyone off with a beverage this evening while you look over the menu?",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -2227,13 +2227,13 @@
             "D": "A business will close."
           },
           "answer": "C",
-          "transcript": "Hello, my name is Christopher and I will be your server this evening.\nIn addition to our regular menu items, our chef has prepared a special roasted chicken with steamed vegetables and a baked potato for $15.\nAll of our entrees include a house salad.\nA cup of our homemade soup is also available, but for an additional $2.\nFor your listening pleasure, pianist Rhonda Phelps will be performing tonight from 8 p.m. until closing.\nMay I start anyone off with a beverage?",
+          "transcript": "Hello. My name is Christopher and I will be your server this evening.\nIn addition to our regular menu items, our chef has prepared a special roasted chicken with steamed vegetables and a baked potato for fifteen dollars.\nAll of our entrees include a house salad.\nA cup of our homemade soup is also available, but for an additional two dollars.\nFor your listening pleasure, pianist Rhonda Phelps will be performing tonight from 8:00 p.m. until closing.\nMay I start anyone off with a beverage this evening while you look over the menu?",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -2249,13 +2249,13 @@
             "D": "Take a customer’s order"
           },
           "answer": "D",
-          "transcript": "Hello, my name is Christopher and I will be your server this evening.\nIn addition to our regular menu items, our chef has prepared a special roasted chicken with steamed vegetables and a baked potato for $15.\nAll of our entrees include a house salad.\nA cup of our homemade soup is also available, but for an additional $2.\nFor your listening pleasure, pianist Rhonda Phelps will be performing tonight from 8 p.m. until closing.\nMay I start anyone off with a beverage?",
+          "transcript": "Hello. My name is Christopher and I will be your server this evening.\nIn addition to our regular menu items, our chef has prepared a special roasted chicken with steamed vegetables and a baked potato for fifteen dollars.\nAll of our entrees include a house salad.\nA cup of our homemade soup is also available, but for an additional two dollars.\nFor your listening pleasure, pianist Rhonda Phelps will be performing tonight from 8:00 p.m. until closing.\nMay I start anyone off with a beverage this evening while you look over the menu?",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -2271,13 +2271,13 @@
             "D": "It will be sunnier."
           },
           "answer": "A",
-          "transcript": "Good evening.\nI hope everyone enjoyed the beautiful weather today because we won't be seeing the sun again for a few days.\nStarting tomorrow morning, temperatures will drop dramatically and we'll have snow along with some gusty winds.\nThe roads will be slippery, so please drive slowly on the way to work.\nThere's good news for skiers though.\nThe sun will be out on Saturday and it should be a great day for skiing.\nBut it looks like another big snowstorm is headed our way on Sunday.\nWe'll keep you posted.\nNow let's go right to Anne Martin for an update on today's top international news stories.",
+          "transcript": "Good evening. I hope everyone enjoyed the beautiful weather today, because we won't be seeing the sun again for a few days.\nStarting tomorrow morning, temperatures will drop dramatically, and we'll have snow along with some gusty winds.\nThe roads will be slippery, so please drive slowly on the way to work.\nThere's good news for skiers, though: the sun will be out on Saturday and it should be a great day for skiing.\nBut it looks like another big snow storm is headed our way on Sunday.\nWe'll keep you posted.\nNow, let's go right to Ann Martin for an update on today's top international news stories.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -2293,13 +2293,13 @@
             "D": "Listen to the radio"
           },
           "answer": "B",
-          "transcript": "Good evening.\nI hope everyone enjoyed the beautiful weather today because we won't be seeing the sun again for a few days.\nStarting tomorrow morning, temperatures will drop dramatically and we'll have snow along with some gusty winds.\nThe roads will be slippery, so please drive slowly on the way to work.\nThere's good news for skiers though.\nThe sun will be out on Saturday and it should be a great day for skiing.\nBut it looks like another big snowstorm is headed our way on Sunday.\nWe'll keep you posted.\nNow let's go right to Anne Martin for an update on today's top international news stories.",
+          "transcript": "Good evening. I hope everyone enjoyed the beautiful weather today, because we won't be seeing the sun again for a few days.\nStarting tomorrow morning, temperatures will drop dramatically, and we'll have snow along with some gusty winds.\nThe roads will be slippery, so please drive slowly on the way to work.\nThere's good news for skiers, though: the sun will be out on Saturday and it should be a great day for skiing.\nBut it looks like another big snow storm is headed our way on Sunday.\nWe'll keep you posted.\nNow, let's go right to Ann Martin for an update on today's top international news stories.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -2315,13 +2315,13 @@
             "D": "Some advertisements"
           },
           "answer": "C",
-          "transcript": "Good evening.\nI hope everyone enjoyed the beautiful weather today because we won't be seeing the sun again for a few days.\nStarting tomorrow morning, temperatures will drop dramatically and we'll have snow along with some gusty winds.\nThe roads will be slippery, so please drive slowly on the way to work.\nThere's good news for skiers though.\nThe sun will be out on Saturday and it should be a great day for skiing.\nBut it looks like another big snowstorm is headed our way on Sunday.\nWe'll keep you posted.\nNow let's go right to Anne Martin for an update on today's top international news stories.",
+          "transcript": "Good evening. I hope everyone enjoyed the beautiful weather today, because we won't be seeing the sun again for a few days.\nStarting tomorrow morning, temperatures will drop dramatically, and we'll have snow along with some gusty winds.\nThe roads will be slippery, so please drive slowly on the way to work.\nThere's good news for skiers, though: the sun will be out on Saturday and it should be a great day for skiing.\nBut it looks like another big snow storm is headed our way on Sunday.\nWe'll keep you posted.\nNow, let's go right to Ann Martin for an update on today's top international news stories.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -2337,13 +2337,13 @@
             "D": "An office meeting"
           },
           "answer": "C",
-          "transcript": "Welcome to the bottling factory here at Clarity Mountain Water Company.\nLet me start the tour by showing you where the water is sourced.\nIf you look behind me through this window, you'll see Tundra Mountain.\nWe draw our fresh water from the summit of that mountain.\nThe water gets piped down the mountain slope into our factory, where it goes through machines that check the water for purity, pH level and other qualities.\nLet me show you what those machines look like.\nFollow me.",
+          "transcript": "Welcome to the bottling factory here at Clarity Mountain Water Company.\nLet me start the tour by showing you where the water source is.\nIf you look behind me through this window, you'll see Tundra Mountain.\nWe draw our fresh water from the summit of that mountain.\nThe water gets piped down the mountain slope into our factory, where it goes through machines that check the water for purity, pH level, and other qualities.\nLet me show you what those machines look like.\nFollow me.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -2359,13 +2359,13 @@
             "D": "Many people ski there."
           },
           "answer": "A",
-          "transcript": "Welcome to the bottling factory here at Clarity Mountain Water Company.\nLet me start the tour by showing you where the water is sourced.\nIf you look behind me through this window, you'll see Tundra Mountain.\nWe draw our fresh water from the summit of that mountain.\nThe water gets piped down the mountain slope into our factory, where it goes through machines that check the water for purity, pH level and other qualities.\nLet me show you what those machines look like.\nFollow me.",
+          "transcript": "Welcome to the bottling factory here at Clarity Mountain Water Company.\nLet me start the tour by showing you where the water source is.\nIf you look behind me through this window, you'll see Tundra Mountain.\nWe draw our fresh water from the summit of that mountain.\nThe water gets piped down the mountain slope into our factory, where it goes through machines that check the water for purity, pH level, and other qualities.\nLet me show you what those machines look like.\nFollow me.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -2381,13 +2381,13 @@
             "D": "To a room with machines"
           },
           "answer": "D",
-          "transcript": "Welcome to the bottling factory here at Clarity Mountain Water Company.\nLet me start the tour by showing you where the water is sourced.\nIf you look behind me through this window, you'll see Tundra Mountain.\nWe draw our fresh water from the summit of that mountain.\nThe water gets piped down the mountain slope into our factory, where it goes through machines that check the water for purity, pH level and other qualities.\nLet me show you what those machines look like.\nFollow me.",
+          "transcript": "Welcome to the bottling factory here at Clarity Mountain Water Company.\nLet me start the tour by showing you where the water source is.\nIf you look behind me through this window, you'll see Tundra Mountain.\nWe draw our fresh water from the summit of that mountain.\nThe water gets piped down the mountain slope into our factory, where it goes through machines that check the water for purity, pH level, and other qualities.\nLet me show you what those machines look like.\nFollow me.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -2403,13 +2403,13 @@
             "D": "A department store"
           },
           "answer": "D",
-          "transcript": "Attention shoppers, thank you for your visit to Randolph's, the city's only family-owned department store, owned and managed by the Randolph family for the last 50 years.\nWe'd like to announce that this week only, the Children's Department, located on the second floor, is offering a 10% discount on all items from clothing to shoes.\nAs always, our men's and women's departments, located on the first floor, continue to feature the latest styles and top brand names in clothing.\nAnd remember, shopping at Randolph's is easy.\nWe have a knowledgeable and friendly staff to help you in the store and offer convenient parking at both ends of the building.\nFor those who like to shop from home, visit us at our website and you'll receive free delivery for any online purchases.\nOne last announcement: we have recently changed our store hours and are now open until 10 p.m. every night.\nThe Randolph family thanks you for your business, and we hope to see you again soon.",
+          "transcript": "Attention shoppers.\nThank you for your visit to Randolph's, the city's only family-owned department store, owned and managed by the Randolph family for the last fifty years.\nWe'd like to announce that this week only, the Children's Department, located on the second floor, is offering a ten percent discount on all items, from clothing to shoes.\nAs always, our men's and women's departments, located on the first floor, continue to feature the latest styles and top brand-names in clothing.\nAnd remember, shopping at Randolph's is easy.\nWe have a knowledgeable and friendly staff to help you in the store and offer convenient parking at both ends of the building.\nFor those who like to shop from home, visit us at our Web site and you'll receive free delivery for any on-line purchases.\nOne last announcement; we have recently changed our store hours and are now open until 10 p.m. every night.\nThe Randolph family thanks you for your business and we hope to see you again soon.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -2425,13 +2425,13 @@
             "D": "It is hiring new staff."
           },
           "answer": "C",
-          "transcript": "Attention shoppers, thank you for your visit to Randolph's, the city's only family-owned department store, owned and managed by the Randolph family for the last 50 years.\nWe'd like to announce that this week only, the Children's Department, located on the second floor, is offering a 10% discount on all items from clothing to shoes.\nAs always, our men's and women's departments, located on the first floor, continue to feature the latest styles and top brand names in clothing.\nAnd remember, shopping at Randolph's is easy.\nWe have a knowledgeable and friendly staff to help you in the store and offer convenient parking at both ends of the building.\nFor those who like to shop from home, visit us at our website and you'll receive free delivery for any online purchases.\nOne last announcement: we have recently changed our store hours and are now open until 10 p.m. every night.\nThe Randolph family thanks you for your business, and we hope to see you again soon.",
+          "transcript": "Attention shoppers.\nThank you for your visit to Randolph's, the city's only family-owned department store, owned and managed by the Randolph family for the last fifty years.\nWe'd like to announce that this week only, the Children's Department, located on the second floor, is offering a ten percent discount on all items, from clothing to shoes.\nAs always, our men's and women's departments, located on the first floor, continue to feature the latest styles and top brand-names in clothing.\nAnd remember, shopping at Randolph's is easy.\nWe have a knowledgeable and friendly staff to help you in the store and offer convenient parking at both ends of the building.\nFor those who like to shop from home, visit us at our Web site and you'll receive free delivery for any on-line purchases.\nOne last announcement; we have recently changed our store hours and are now open until 10 p.m. every night.\nThe Randolph family thanks you for your business and we hope to see you again soon.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -2447,13 +2447,13 @@
             "D": "The delivery schedule"
           },
           "answer": "A",
-          "transcript": "Attention shoppers, thank you for your visit to Randolph's, the city's only family-owned department store, owned and managed by the Randolph family for the last 50 years.\nWe'd like to announce that this week only, the Children's Department, located on the second floor, is offering a 10% discount on all items from clothing to shoes.\nAs always, our men's and women's departments, located on the first floor, continue to feature the latest styles and top brand names in clothing.\nAnd remember, shopping at Randolph's is easy.\nWe have a knowledgeable and friendly staff to help you in the store and offer convenient parking at both ends of the building.\nFor those who like to shop from home, visit us at our website and you'll receive free delivery for any online purchases.\nOne last announcement: we have recently changed our store hours and are now open until 10 p.m. every night.\nThe Randolph family thanks you for your business, and we hope to see you again soon.",
+          "transcript": "Attention shoppers.\nThank you for your visit to Randolph's, the city's only family-owned department store, owned and managed by the Randolph family for the last fifty years.\nWe'd like to announce that this week only, the Children's Department, located on the second floor, is offering a ten percent discount on all items, from clothing to shoes.\nAs always, our men's and women's departments, located on the first floor, continue to feature the latest styles and top brand-names in clothing.\nAnd remember, shopping at Randolph's is easy.\nWe have a knowledgeable and friendly staff to help you in the store and offer convenient parking at both ends of the building.\nFor those who like to shop from home, visit us at our Web site and you'll receive free delivery for any on-line purchases.\nOne last announcement; we have recently changed our store hours and are now open until 10 p.m. every night.\nThe Randolph family thanks you for your business and we hope to see you again soon.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -2469,13 +2469,13 @@
             "D": "At a technology convention"
           },
           "answer": "D",
-          "transcript": "Welcome to the 6th Annual Causale Technology Convention.\nI know you're looking forward to a weekend filled with software demonstrations, workshops and some fantastic exhibits of the latest computer technology.\nThose of you who participated in previous conventions will notice something new this year.\nWe now have Internet access in all our meeting rooms.\nOne final note: if you're planning to attend the Computer Networking Workshop, the weekend's final activity, there's been a change.\nIt will be held in the Hudson Room, not the Bayside Centre.",
+          "transcript": "Welcome to the sixth annual Corzell Technology Convention.\nI know you're looking forward to a weekend filled with software demonstrations, workshops, and some fantastic exhibits of the latest computer technology.\nThose of you who participated in previous conventions will notice something new this year—we now have Internet access in all our meeting rooms.\nOne final note: if you're planning to attend the computer networking workshop, the weekend's final activity, there's been a change.\nIt will be held in the Hudson Room, not the Bayside Center.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -2491,13 +2491,13 @@
             "D": "An appearance by a special guest"
           },
           "answer": "B",
-          "transcript": "Welcome to the 6th Annual Causale Technology Convention.\nI know you're looking forward to a weekend filled with software demonstrations, workshops and some fantastic exhibits of the latest computer technology.\nThose of you who participated in previous conventions will notice something new this year.\nWe now have Internet access in all our meeting rooms.\nOne final note: if you're planning to attend the Computer Networking Workshop, the weekend's final activity, there's been a change.\nIt will be held in the Hudson Room, not the Bayside Centre.",
+          "transcript": "Welcome to the sixth annual Corzell Technology Convention.\nI know you're looking forward to a weekend filled with software demonstrations, workshops, and some fantastic exhibits of the latest computer technology.\nThose of you who participated in previous conventions will notice something new this year—we now have Internet access in all our meeting rooms.\nOne final note: if you're planning to attend the computer networking workshop, the weekend's final activity, there's been a change.\nIt will be held in the Hudson Room, not the Bayside Center.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -2513,13 +2513,13 @@
             "D": "It will end at six o’clock."
           },
           "answer": "B",
-          "transcript": "Welcome to the 6th Annual Causale Technology Convention.\nI know you're looking forward to a weekend filled with software demonstrations, workshops and some fantastic exhibits of the latest computer technology.\nThose of you who participated in previous conventions will notice something new this year.\nWe now have Internet access in all our meeting rooms.\nOne final note: if you're planning to attend the Computer Networking Workshop, the weekend's final activity, there's been a change.\nIt will be held in the Hudson Room, not the Bayside Centre.",
+          "transcript": "Welcome to the sixth annual Corzell Technology Convention.\nI know you're looking forward to a weekend filled with software demonstrations, workshops, and some fantastic exhibits of the latest computer technology.\nThose of you who participated in previous conventions will notice something new this year—we now have Internet access in all our meeting rooms.\nOne final note: if you're planning to attend the computer networking workshop, the weekend's final activity, there's been a change.\nIt will be held in the Hudson Room, not the Bayside Center.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -2535,13 +2535,13 @@
             "D": "Coffee and tea"
           },
           "answer": "C",
-          "transcript": "Looking to put a little harmony into your life?\nVisit the Key to Music store, located on Main Street next to the Coffee Cup Cafe.\nOur hours are 9 to 6, Monday through Saturday.\nOur annual sale begins next Friday, February 8th.\nDon't miss it!\nWe'll have even lower prices than usual on all our pianos, organs and sheet music.\nPlus, we'll soon be offering piano and organ lessons for all levels.\nThese new music lessons will start early next month.\nThat's at the Key to Music store, 115 Main Street, right next door to the Coffee Cup Cafe.",
+          "transcript": "Looking to put a little harmony into your life?\nVisit the Key to Music store, located on Main Street next to the Coffee Cup Café.\nOur hours are nine to six, Monday through Saturday.\nOur annual sale begins next Friday, February eighth.\nDon't miss it—we'll have even lower prices than usual on all our pianos, organs, and sheet music.\nPlus, we will soon be offering piano and organ lessons for all levels.\nThese new music lessons will start early next month.\nThat's at the Key to Music store, 115 Main Street, right next door to the Coffee Cup Café.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -2557,13 +2557,13 @@
             "D": "A performance will be held."
           },
           "answer": "B",
-          "transcript": "Looking to put a little harmony into your life?\nVisit the Key to Music store, located on Main Street next to the Coffee Cup Cafe.\nOur hours are 9 to 6, Monday through Saturday.\nOur annual sale begins next Friday, February 8th.\nDon't miss it!\nWe'll have even lower prices than usual on all our pianos, organs and sheet music.\nPlus, we'll soon be offering piano and organ lessons for all levels.\nThese new music lessons will start early next month.\nThat's at the Key to Music store, 115 Main Street, right next door to the Coffee Cup Cafe.",
+          "transcript": "Looking to put a little harmony into your life?\nVisit the Key to Music store, located on Main Street next to the Coffee Cup Café.\nOur hours are nine to six, Monday through Saturday.\nOur annual sale begins next Friday, February eighth.\nDon't miss it—we'll have even lower prices than usual on all our pianos, organs, and sheet music.\nPlus, we will soon be offering piano and organ lessons for all levels.\nThese new music lessons will start early next month.\nThat's at the Key to Music store, 115 Main Street, right next door to the Coffee Cup Café.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -2579,13 +2579,13 @@
             "D": "A bookstore"
           },
           "answer": "A",
-          "transcript": "Looking to put a little harmony into your life?\nVisit the Key to Music store, located on Main Street next to the Coffee Cup Cafe.\nOur hours are 9 to 6, Monday through Saturday.\nOur annual sale begins next Friday, February 8th.\nDon't miss it!\nWe'll have even lower prices than usual on all our pianos, organs and sheet music.\nPlus, we'll soon be offering piano and organ lessons for all levels.\nThese new music lessons will start early next month.\nThat's at the Key to Music store, 115 Main Street, right next door to the Coffee Cup Cafe.",
+          "transcript": "Looking to put a little harmony into your life?\nVisit the Key to Music store, located on Main Street next to the Coffee Cup Café.\nOur hours are nine to six, Monday through Saturday.\nOur annual sale begins next Friday, February eighth.\nDon't miss it—we'll have even lower prices than usual on all our pianos, organs, and sheet music.\nPlus, we will soon be offering piano and organ lessons for all levels.\nThese new music lessons will start early next month.\nThat's at the Key to Music store, 115 Main Street, right next door to the Coffee Cup Café.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -2601,13 +2601,13 @@
             "D": "In a grocery store"
           },
           "answer": "D",
-          "transcript": "Attention customers, in 10 minutes a cooking demonstration will begin in our seafood department.\nThe head seafood buyer for Fresh Check stores, Ms. Melanie Jones, will be preparing one of her award-winning recipes.\nMs. Jones is known not only for her ability to select the freshest fish sold in our stores but also for being a highly regarded chef and cookbook author.\nShe will be making several of the recipes from her latest cookbook and sharing a few of her tips for creating tasty and healthy fish dishes.\nAnd any Fresh Check customer who spends $50 or more can bring the receipt to the fish department and receive a free copy of Ms. Jones' book.",
+          "transcript": "Attention customers, in ten minutes, a cooking demonstration will begin in our seafood department.\nThe head seafood buyer for Fresh Check Stores, Ms. Melanie Jones, will be preparing one of her award-winning recipes.\nMs. Jones is known not only for her ability to select the freshest fish sold in our stores but also for being a highly regarded chef and cookbook author.\nShe will be making several of the recipes from her latest cookbook and sharing a few of her secrets for creating tasty and healthy fish dishes.\nAnd, any Fresh Check customer who spends $50 or more can bring the receipt to the fish department and receive a free copy of Ms. Jones' book.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -2623,13 +2623,13 @@
             "D": "Exchange a purchase"
           },
           "answer": "A",
-          "transcript": "Attention customers, in 10 minutes a cooking demonstration will begin in our seafood department.\nThe head seafood buyer for Fresh Check stores, Ms. Melanie Jones, will be preparing one of her award-winning recipes.\nMs. Jones is known not only for her ability to select the freshest fish sold in our stores but also for being a highly regarded chef and cookbook author.\nShe will be making several of the recipes from her latest cookbook and sharing a few of her tips for creating tasty and healthy fish dishes.\nAnd any Fresh Check customer who spends $50 or more can bring the receipt to the fish department and receive a free copy of Ms. Jones' book.",
+          "transcript": "Attention customers, in ten minutes, a cooking demonstration will begin in our seafood department.\nThe head seafood buyer for Fresh Check Stores, Ms. Melanie Jones, will be preparing one of her award-winning recipes.\nMs. Jones is known not only for her ability to select the freshest fish sold in our stores but also for being a highly regarded chef and cookbook author.\nShe will be making several of the recipes from her latest cookbook and sharing a few of her secrets for creating tasty and healthy fish dishes.\nAnd, any Fresh Check customer who spends $50 or more can bring the receipt to the fish department and receive a free copy of Ms. Jones' book.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -2645,13 +2645,13 @@
             "D": "A discount on seafood purchases"
           },
           "answer": "B",
-          "transcript": "Attention customers, in 10 minutes a cooking demonstration will begin in our seafood department.\nThe head seafood buyer for Fresh Check stores, Ms. Melanie Jones, will be preparing one of her award-winning recipes.\nMs. Jones is known not only for her ability to select the freshest fish sold in our stores but also for being a highly regarded chef and cookbook author.\nShe will be making several of the recipes from her latest cookbook and sharing a few of her tips for creating tasty and healthy fish dishes.\nAnd any Fresh Check customer who spends $50 or more can bring the receipt to the fish department and receive a free copy of Ms. Jones' book.",
+          "transcript": "Attention customers, in ten minutes, a cooking demonstration will begin in our seafood department.\nThe head seafood buyer for Fresh Check Stores, Ms. Melanie Jones, will be preparing one of her award-winning recipes.\nMs. Jones is known not only for her ability to select the freshest fish sold in our stores but also for being a highly regarded chef and cookbook author.\nShe will be making several of the recipes from her latest cookbook and sharing a few of her secrets for creating tasty and healthy fish dishes.\nAnd, any Fresh Check customer who spends $50 or more can bring the receipt to the fish department and receive a free copy of Ms. Jones' book.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -2672,7 +2672,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2694,7 +2694,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2716,7 +2716,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2733,13 +2733,13 @@
             "D": "To describe a new office location"
           },
           "answer": "D",
-          "transcript": "I'd like to give you all a quick update on our search for a new office space.\nWe were considering two locations, one on Rose Avenue and the other on Hillside Street, and we've decided on the Hillside Street location.\nIt's a brand new building with a spacious and attractive reception area, large conference rooms and comfortable offices.\nIt's close to the airport and train station, so clients will find it more convenient than our current space, and the rent is quite affordable.\nOur move is scheduled for the week of September 12th.\nI'll give you more information and show some photos of the building at our meeting on Monday.",
+          "transcript": "I'd like to give you all a quick update on our search for a new office space.\nWe were considering two buildings, one on Rose Avenue and the other on Hillside Street, and we've decided on the Hillside Street location.\nIt's a brand-new building with a spacious and attractive reception area, two large conference rooms, and comfortable offices.\nIt's close to the airport and train station, so clients will find it more convenient than our current space, and the rent is quite affordable.\nOur move is scheduled for the week of September 12.\nI'll give you more information and show some photos of the building at our meeting on Monday.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -2755,13 +2755,13 @@
             "D": "It is close to Rose Avenue."
           },
           "answer": "A",
-          "transcript": "I'd like to give you all a quick update on our search for a new office space.\nWe were considering two locations, one on Rose Avenue and the other on Hillside Street, and we've decided on the Hillside Street location.\nIt's a brand new building with a spacious and attractive reception area, large conference rooms and comfortable offices.\nIt's close to the airport and train station, so clients will find it more convenient than our current space, and the rent is quite affordable.\nOur move is scheduled for the week of September 12th.\nI'll give you more information and show some photos of the building at our meeting on Monday.",
+          "transcript": "I'd like to give you all a quick update on our search for a new office space.\nWe were considering two buildings, one on Rose Avenue and the other on Hillside Street, and we've decided on the Hillside Street location.\nIt's a brand-new building with a spacious and attractive reception area, two large conference rooms, and comfortable offices.\nIt's close to the airport and train station, so clients will find it more convenient than our current space, and the rent is quite affordable.\nOur move is scheduled for the week of September 12.\nI'll give you more information and show some photos of the building at our meeting on Monday.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -2777,13 +2777,13 @@
             "D": "Select participants for a conference"
           },
           "answer": "B",
-          "transcript": "I'd like to give you all a quick update on our search for a new office space.\nWe were considering two locations, one on Rose Avenue and the other on Hillside Street, and we've decided on the Hillside Street location.\nIt's a brand new building with a spacious and attractive reception area, large conference rooms and comfortable offices.\nIt's close to the airport and train station, so clients will find it more convenient than our current space, and the rent is quite affordable.\nOur move is scheduled for the week of September 12th.\nI'll give you more information and show some photos of the building at our meeting on Monday.",
+          "transcript": "I'd like to give you all a quick update on our search for a new office space.\nWe were considering two buildings, one on Rose Avenue and the other on Hillside Street, and we've decided on the Hillside Street location.\nIt's a brand-new building with a spacious and attractive reception area, two large conference rooms, and comfortable offices.\nIt's close to the airport and train station, so clients will find it more convenient than our current space, and the rent is quite affordable.\nOur move is scheduled for the week of September 12.\nI'll give you more information and show some photos of the building at our meeting on Monday.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -2799,13 +2799,13 @@
             "D": "To request approval for a project"
           },
           "answer": "B",
-          "transcript": "Ladies and gentlemen, it is my honor to welcome you as we celebrate the opening of the Sunghwa Cho Gallery at the City Art Museum.\nBefore we begin tonight's events, I'd like to take a moment to show my appreciation for those who've made this project a reality.\nFirst, I'd like to thank the Town Council for approving and supporting the project.\nNext, I'd like to recognize Felicia Ramos, the architect responsible for the gallery's innovative design.\nAnd finally, most importantly, our thanks go to the Cho Foundation, which plays such an important role in our city's arts community.\nIn recognition of its very generous financial donation to this project, the new gallery has been named in honor of the Foundation's director, Sunghwa Cho.\nNow we'd like to invite you all into the museum's dining room to enjoy a special dinner.",
+          "transcript": "Good evening, ladies and gentlemen.\nIt is my honor to welcome you as we celebrate the opening of the Sung-Wha Cho Gallery at the City Art Museum.\nBefore we begin tonight's events, I'd like to take a moment to show my appreciation for those who've made this project a reality.\nFirst, I'd like to thank the town council for approving and supporting the project.\nNext, I'd like to recognize Felicia Ramos, the architect responsible for the gallery's innovative design.\nAnd finally, most importantly, our thanks go to the Cho Foundation which plays such an important role in our city's arts community.\nIn recognition of its very generous financial donation to this project, the new gallery has been named in honor of the foundation's director, Sung-Wha Cho.\nNow, we'd like to invite you all into the museum's dining room to enjoy a special dinner.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -2821,13 +2821,13 @@
             "D": "Opened an art school"
           },
           "answer": "C",
-          "transcript": "Ladies and gentlemen, it is my honor to welcome you as we celebrate the opening of the Sunghwa Cho Gallery at the City Art Museum.\nBefore we begin tonight's events, I'd like to take a moment to show my appreciation for those who've made this project a reality.\nFirst, I'd like to thank the Town Council for approving and supporting the project.\nNext, I'd like to recognize Felicia Ramos, the architect responsible for the gallery's innovative design.\nAnd finally, most importantly, our thanks go to the Cho Foundation, which plays such an important role in our city's arts community.\nIn recognition of its very generous financial donation to this project, the new gallery has been named in honor of the Foundation's director, Sunghwa Cho.\nNow we'd like to invite you all into the museum's dining room to enjoy a special dinner.",
+          "transcript": "Good evening, ladies and gentlemen.\nIt is my honor to welcome you as we celebrate the opening of the Sung-Wha Cho Gallery at the City Art Museum.\nBefore we begin tonight's events, I'd like to take a moment to show my appreciation for those who've made this project a reality.\nFirst, I'd like to thank the town council for approving and supporting the project.\nNext, I'd like to recognize Felicia Ramos, the architect responsible for the gallery's innovative design.\nAnd finally, most importantly, our thanks go to the Cho Foundation which plays such an important role in our city's arts community.\nIn recognition of its very generous financial donation to this project, the new gallery has been named in honor of the foundation's director, Sung-Wha Cho.\nNow, we'd like to invite you all into the museum's dining room to enjoy a special dinner.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -2843,13 +2843,13 @@
             "D": "The director will speak."
           },
           "answer": "A",
-          "transcript": "Ladies and gentlemen, it is my honor to welcome you as we celebrate the opening of the Sunghwa Cho Gallery at the City Art Museum.\nBefore we begin tonight's events, I'd like to take a moment to show my appreciation for those who've made this project a reality.\nFirst, I'd like to thank the Town Council for approving and supporting the project.\nNext, I'd like to recognize Felicia Ramos, the architect responsible for the gallery's innovative design.\nAnd finally, most importantly, our thanks go to the Cho Foundation, which plays such an important role in our city's arts community.\nIn recognition of its very generous financial donation to this project, the new gallery has been named in honor of the Foundation's director, Sunghwa Cho.\nNow we'd like to invite you all into the museum's dining room to enjoy a special dinner.",
+          "transcript": "Good evening, ladies and gentlemen.\nIt is my honor to welcome you as we celebrate the opening of the Sung-Wha Cho Gallery at the City Art Museum.\nBefore we begin tonight's events, I'd like to take a moment to show my appreciation for those who've made this project a reality.\nFirst, I'd like to thank the town council for approving and supporting the project.\nNext, I'd like to recognize Felicia Ramos, the architect responsible for the gallery's innovative design.\nAnd finally, most importantly, our thanks go to the Cho Foundation which plays such an important role in our city's arts community.\nIn recognition of its very generous financial donation to this project, the new gallery has been named in honor of the foundation's director, Sung-Wha Cho.\nNow, we'd like to invite you all into the museum's dining room to enjoy a special dinner.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         }
       ]
@@ -2858,7 +2858,7 @@
       "id": "d26-t2-p4",
       "code": "t2-p4",
       "title": "Test 2 — Part 4",
-      "subtitle": "Homework · Part 4 · AI-generated answers · listen and choose",
+      "subtitle": "Homework · Part 4 · official answer key · listen and choose",
       "part": 4,
       "choices": [
         "A",
@@ -2885,13 +2885,13 @@
             "D": "Near a fire station"
           },
           "answer": "C",
-          "transcript": "When you're in the mood for the best cooking around, come to John's Restaurant.\nJust a short walk from the Central Train Station, we're open every day for breakfast, lunch and dinner.\nWe serve everything from soup and salad to pizza and apple pie, but our diners come back year after year for our famous seafood.\nAnd remember to mark your calendars for January 21st, when we will host our annual seafood party for all our neighbors, including our city firefighters and sports teams from local schools.\nCome one, come all!",
+          "transcript": "When you're in the mood for the best cooking around, come to John's Restaurant!\nJust a short walk from the central train station, we're open every day for breakfast, lunch, and dinner!\nWe serve everything from soup and salad to pizza and apple pie, but our diners come back year after year for our famous seafood.\nAnd remember to mark your calendars for January 21st, when we will host our annual Seafood Party for all our neighbors, including our city firefighters and sports teams from local schools.\nCome one, come all!",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -2907,13 +2907,13 @@
             "D": "Pizza"
           },
           "answer": "C",
-          "transcript": "When you're in the mood for the best cooking around, come to John's Restaurant.\nJust a short walk from the Central Train Station, we're open every day for breakfast, lunch and dinner.\nWe serve everything from soup and salad to pizza and apple pie, but our diners come back year after year for our famous seafood.\nAnd remember to mark your calendars for January 21st, when we will host our annual seafood party for all our neighbors, including our city firefighters and sports teams from local schools.\nCome one, come all!",
+          "transcript": "When you're in the mood for the best cooking around, come to John's Restaurant!\nJust a short walk from the central train station, we're open every day for breakfast, lunch, and dinner!\nWe serve everything from soup and salad to pizza and apple pie, but our diners come back year after year for our famous seafood.\nAnd remember to mark your calendars for January 21st, when we will host our annual Seafood Party for all our neighbors, including our city firefighters and sports teams from local schools.\nCome one, come all!",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -2929,13 +2929,13 @@
             "D": "Offer a new menu"
           },
           "answer": "B",
-          "transcript": "When you're in the mood for the best cooking around, come to John's Restaurant.\nJust a short walk from the Central Train Station, we're open every day for breakfast, lunch and dinner.\nWe serve everything from soup and salad to pizza and apple pie, but our diners come back year after year for our famous seafood.\nAnd remember to mark your calendars for January 21st, when we will host our annual seafood party for all our neighbors, including our city firefighters and sports teams from local schools.\nCome one, come all!",
+          "transcript": "When you're in the mood for the best cooking around, come to John's Restaurant!\nJust a short walk from the central train station, we're open every day for breakfast, lunch, and dinner!\nWe serve everything from soup and salad to pizza and apple pie, but our diners come back year after year for our famous seafood.\nAnd remember to mark your calendars for January 21st, when we will host our annual Seafood Party for all our neighbors, including our city firefighters and sports teams from local schools.\nCome one, come all!",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -2951,13 +2951,13 @@
             "D": "A wildlife photographer"
           },
           "answer": "B",
-          "transcript": "Welcome everyone to Onatoga National Park.\nMy name is James and I have a few reminders before we begin our tour.\nBecause it's so warm today, we recommend that you drink water frequently throughout the tour.\nWe'll see many wild animals during our trip, and if you'd like to take pictures, you're more than welcome to move around the bus to get better views of them.\nBut please do not attempt to feed them.\nOur tour lasts approximately two hours and ends back here at the souvenir shop.\nSo now sit back and get ready to enjoy some amazing sights.",
+          "transcript": "Welcome, everyone, to Onatoga National Park.\nMy name is James and I have a few reminders before we begin our tour.\nBecause it's so warm today, we recommend that you drink water frequently throughout the tour.\nWe'll see many wild animals during our trip, and if you'd like to take pictures, you're more than welcome to move around the bus to get better views of them.\nBut, please, do not attempt to feed them.\nOur tour lasts approximately two hours and ends back here at the souvenir shop.\nSo now sit back and get ready to enjoy some amazing sights!",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -2973,13 +2973,13 @@
             "D": "Stay in their seats"
           },
           "answer": "A",
-          "transcript": "Welcome everyone to Onatoga National Park.\nMy name is James and I have a few reminders before we begin our tour.\nBecause it's so warm today, we recommend that you drink water frequently throughout the tour.\nWe'll see many wild animals during our trip, and if you'd like to take pictures, you're more than welcome to move around the bus to get better views of them.\nBut please do not attempt to feed them.\nOur tour lasts approximately two hours and ends back here at the souvenir shop.\nSo now sit back and get ready to enjoy some amazing sights.",
+          "transcript": "Welcome, everyone, to Onatoga National Park.\nMy name is James and I have a few reminders before we begin our tour.\nBecause it's so warm today, we recommend that you drink water frequently throughout the tour.\nWe'll see many wild animals during our trip, and if you'd like to take pictures, you're more than welcome to move around the bus to get better views of them.\nBut, please, do not attempt to feed them.\nOur tour lasts approximately two hours and ends back here at the souvenir shop.\nSo now sit back and get ready to enjoy some amazing sights!",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -2995,13 +2995,13 @@
             "D": "At a souvenir shop"
           },
           "answer": "D",
-          "transcript": "Welcome everyone to Onatoga National Park.\nMy name is James and I have a few reminders before we begin our tour.\nBecause it's so warm today, we recommend that you drink water frequently throughout the tour.\nWe'll see many wild animals during our trip, and if you'd like to take pictures, you're more than welcome to move around the bus to get better views of them.\nBut please do not attempt to feed them.\nOur tour lasts approximately two hours and ends back here at the souvenir shop.\nSo now sit back and get ready to enjoy some amazing sights.",
+          "transcript": "Welcome, everyone, to Onatoga National Park.\nMy name is James and I have a few reminders before we begin our tour.\nBecause it's so warm today, we recommend that you drink water frequently throughout the tour.\nWe'll see many wild animals during our trip, and if you'd like to take pictures, you're more than welcome to move around the bus to get better views of them.\nBut, please, do not attempt to feed them.\nOur tour lasts approximately two hours and ends back here at the souvenir shop.\nSo now sit back and get ready to enjoy some amazing sights!",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -3017,13 +3017,13 @@
             "D": "A store owner"
           },
           "answer": "D",
-          "transcript": "Good morning, Mr. Davis.\nThis is Susan Chen from Freiburg Transport, returning your call with an update on your order.\nThe truck carrying your shipment left our warehouse on Tuesday as scheduled.\nHowever, due to bad weather, the truck probably won't arrive at your store until Friday evening.\nWe apologize for the delay.\nWill someone be at your store Friday after 6 p.m. to receive the merchandise?\nPlease call me back so I can notify the driver.\nThanks.",
+          "transcript": "Good morning, Mr. Davis.\nThis is Susan Chen from Freiburg Transport, returning your call with an update on your order.\nThe truck carrying your shipment left our warehouse on Tuesday, as scheduled.\nHowever, due to bad weather, the truck probably won't arrive at your store until Friday evening.\nWe apologize for the delay.\nWill someone be at your store Friday after six P.M. to receive the merchandise?\nPlease call me back so I can notify the driver.\nThanks.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -3039,13 +3039,13 @@
             "D": "By plane"
           },
           "answer": "C",
-          "transcript": "Good morning, Mr. Davis.\nThis is Susan Chen from Freiburg Transport, returning your call with an update on your order.\nThe truck carrying your shipment left our warehouse on Tuesday as scheduled.\nHowever, due to bad weather, the truck probably won't arrive at your store until Friday evening.\nWe apologize for the delay.\nWill someone be at your store Friday after 6 p.m. to receive the merchandise?\nPlease call me back so I can notify the driver.\nThanks.",
+          "transcript": "Good morning, Mr. Davis.\nThis is Susan Chen from Freiburg Transport, returning your call with an update on your order.\nThe truck carrying your shipment left our warehouse on Tuesday, as scheduled.\nHowever, due to bad weather, the truck probably won't arrive at your store until Friday evening.\nWe apologize for the delay.\nWill someone be at your store Friday after six P.M. to receive the merchandise?\nPlease call me back so I can notify the driver.\nThanks.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -3061,13 +3061,13 @@
             "D": "The delivery vehicle was broken."
           },
           "answer": "C",
-          "transcript": "Good morning, Mr. Davis.\nThis is Susan Chen from Freiburg Transport, returning your call with an update on your order.\nThe truck carrying your shipment left our warehouse on Tuesday as scheduled.\nHowever, due to bad weather, the truck probably won't arrive at your store until Friday evening.\nWe apologize for the delay.\nWill someone be at your store Friday after 6 p.m. to receive the merchandise?\nPlease call me back so I can notify the driver.\nThanks.",
+          "transcript": "Good morning, Mr. Davis.\nThis is Susan Chen from Freiburg Transport, returning your call with an update on your order.\nThe truck carrying your shipment left our warehouse on Tuesday, as scheduled.\nHowever, due to bad weather, the truck probably won't arrive at your store until Friday evening.\nWe apologize for the delay.\nWill someone be at your store Friday after six P.M. to receive the merchandise?\nPlease call me back so I can notify the driver.\nThanks.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -3083,13 +3083,13 @@
             "D": "Photographs"
           },
           "answer": "B",
-          "transcript": "Good evening and welcome to the opening of our exhibit, Sculpture of the Ancient World.\nMost of the sculptures you'll see here today come from ancient Greece, but we're also fortunate enough to have ancient sculptures from Egypt, China, and Japan.\nThis exhibit was made possible by our corporate sponsors, who have given their support to the arts for many years.\nWe are also very grateful to our private donors, particularly Ms. Elise Robinson, whose generous donation made it possible for us to publish the beautiful exhibition catalogs that you can purchase in our museum gift shop.",
+          "transcript": "Good evening, and welcome to the opening of our exhibit, \"Sculpture of the Ancient World.\"\nMost of the sculptures you'll see here today come from ancient Greece, but we're also fortunate enough to have ancient sculptures from Egypt, China, and Japan.\nThis exhibit was made possible by our corporate sponsors who have given their support to the arts for many years.\nWe're also very grateful to our private donors, particularly Ms. Elise Robinson, whose generous donation made it possible for us to publish the beautiful exhibition catalogs that you can purchase in our museum gift shop.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -3105,13 +3105,13 @@
             "D": "Egypt"
           },
           "answer": "B",
-          "transcript": "Good evening and welcome to the opening of our exhibit, Sculpture of the Ancient World.\nMost of the sculptures you'll see here today come from ancient Greece, but we're also fortunate enough to have ancient sculptures from Egypt, China, and Japan.\nThis exhibit was made possible by our corporate sponsors, who have given their support to the arts for many years.\nWe are also very grateful to our private donors, particularly Ms. Elise Robinson, whose generous donation made it possible for us to publish the beautiful exhibition catalogs that you can purchase in our museum gift shop.",
+          "transcript": "Good evening, and welcome to the opening of our exhibit, \"Sculpture of the Ancient World.\"\nMost of the sculptures you'll see here today come from ancient Greece, but we're also fortunate enough to have ancient sculptures from Egypt, China, and Japan.\nThis exhibit was made possible by our corporate sponsors who have given their support to the arts for many years.\nWe're also very grateful to our private donors, particularly Ms. Elise Robinson, whose generous donation made it possible for us to publish the beautiful exhibition catalogs that you can purchase in our museum gift shop.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -3127,13 +3127,13 @@
             "D": "The museum’s fund-raising officer"
           },
           "answer": "C",
-          "transcript": "Good evening and welcome to the opening of our exhibit, Sculpture of the Ancient World.\nMost of the sculptures you'll see here today come from ancient Greece, but we're also fortunate enough to have ancient sculptures from Egypt, China, and Japan.\nThis exhibit was made possible by our corporate sponsors, who have given their support to the arts for many years.\nWe are also very grateful to our private donors, particularly Ms. Elise Robinson, whose generous donation made it possible for us to publish the beautiful exhibition catalogs that you can purchase in our museum gift shop.",
+          "transcript": "Good evening, and welcome to the opening of our exhibit, \"Sculpture of the Ancient World.\"\nMost of the sculptures you'll see here today come from ancient Greece, but we're also fortunate enough to have ancient sculptures from Egypt, China, and Japan.\nThis exhibit was made possible by our corporate sponsors who have given their support to the arts for many years.\nWe're also very grateful to our private donors, particularly Ms. Elise Robinson, whose generous donation made it possible for us to publish the beautiful exhibition catalogs that you can purchase in our museum gift shop.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -3149,13 +3149,13 @@
             "D": "A bookstore"
           },
           "answer": "C",
-          "transcript": "Are you looking for a travel agency with a solid reputation and a knowledgeable staff?\nLook no further than Benson's Travel Agency, located in downtown Andover.\nBenson's Travel Agency has been in business for 30 years, helping customers book reasonably priced trips worldwide.\nWe specialize in tours of Asia, especially of Japan and Korea.\nIn fact, we're currently offering discount airfare on 10-day guided trips to Tokyo, Osaka and Kyoto.\nOr if you are planning a trip to Europe or Latin America, our expert agents can assist you with all of the arrangements.\nJust give us a call at 256-3457 or stop by our conveniently located office.",
+          "transcript": "Are you looking for a travel agency with a solid reputation and a knowledgeable staff?\nThen look no further than Benson's Travel Agency located in downtown Andover.\nBenson's Travel Agency has been in business for 30 years, helping customers book reasonably priced trips worldwide.\nWe specialize in tours of Asia, especially of Japan and Korea.\nIn fact, we're currently offering discount airfare on 10-day guided trips to Tokyo, Osaka, and Kyoto.\nOr if you are planning a trip to Europe or Latin America, our expert agents can assist you with all of the arrangements.\nJust give us a call at 256-3457 or stop by our conveniently located office.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -3171,13 +3171,13 @@
             "D": "Language courses"
           },
           "answer": "A",
-          "transcript": "Are you looking for a travel agency with a solid reputation and a knowledgeable staff?\nLook no further than Benson's Travel Agency, located in downtown Andover.\nBenson's Travel Agency has been in business for 30 years, helping customers book reasonably priced trips worldwide.\nWe specialize in tours of Asia, especially of Japan and Korea.\nIn fact, we're currently offering discount airfare on 10-day guided trips to Tokyo, Osaka and Kyoto.\nOr if you are planning a trip to Europe or Latin America, our expert agents can assist you with all of the arrangements.\nJust give us a call at 256-3457 or stop by our conveniently located office.",
+          "transcript": "Are you looking for a travel agency with a solid reputation and a knowledgeable staff?\nThen look no further than Benson's Travel Agency located in downtown Andover.\nBenson's Travel Agency has been in business for 30 years, helping customers book reasonably priced trips worldwide.\nWe specialize in tours of Asia, especially of Japan and Korea.\nIn fact, we're currently offering discount airfare on 10-day guided trips to Tokyo, Osaka, and Kyoto.\nOr if you are planning a trip to Europe or Latin America, our expert agents can assist you with all of the arrangements.\nJust give us a call at 256-3457 or stop by our conveniently located office.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -3193,13 +3193,13 @@
             "D": "By reading a travel brochure"
           },
           "answer": "B",
-          "transcript": "Are you looking for a travel agency with a solid reputation and a knowledgeable staff?\nLook no further than Benson's Travel Agency, located in downtown Andover.\nBenson's Travel Agency has been in business for 30 years, helping customers book reasonably priced trips worldwide.\nWe specialize in tours of Asia, especially of Japan and Korea.\nIn fact, we're currently offering discount airfare on 10-day guided trips to Tokyo, Osaka and Kyoto.\nOr if you are planning a trip to Europe or Latin America, our expert agents can assist you with all of the arrangements.\nJust give us a call at 256-3457 or stop by our conveniently located office.",
+          "transcript": "Are you looking for a travel agency with a solid reputation and a knowledgeable staff?\nThen look no further than Benson's Travel Agency located in downtown Andover.\nBenson's Travel Agency has been in business for 30 years, helping customers book reasonably priced trips worldwide.\nWe specialize in tours of Asia, especially of Japan and Korea.\nIn fact, we're currently offering discount airfare on 10-day guided trips to Tokyo, Osaka, and Kyoto.\nOr if you are planning a trip to Europe or Latin America, our expert agents can assist you with all of the arrangements.\nJust give us a call at 256-3457 or stop by our conveniently located office.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -3215,13 +3215,13 @@
             "D": "Floor cleaning"
           },
           "answer": "A",
-          "transcript": "Okay, the next topic is the electrical work that will be done later this week.\nYou probably noticed the electricians walking around here on Monday.\nWell, they discovered some electrical problems on the first floor and will return on Thursday to upgrade the system.\nThat means the electricity on the first floor will have to be turned off Thursday for a total of about four hours.\nSo I've arranged for anyone with an office on that floor to have a laptop computer during that time.\nAnd the meeting rooms on the second floor will be used as temporary office space.\nBut please make sure to charge the laptop's battery before Thursday morning.\nI'm sorry for any inconvenience this causes.",
+          "transcript": "OK, the next topic is the electrical work that will be done later this week.\nYou probably noticed the electricians walking around here on Monday.\nWell, they discovered some electrical problems on the first floor and will return on Thursday to upgrade the system.\nThat means the electricity on the first floor will have to be turned off Thursday for a total of about four hours.\nSo I've arranged for anyone with an office on that floor to have a laptop computer during that time.\nAnd the meeting rooms on the second floor will be used as temporary office space.\nBut, please make sure to charge the laptop's battery before Thursday morning.\nI'm sorry for any inconvenience this causes.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -3237,13 +3237,13 @@
             "D": "On Friday"
           },
           "answer": "C",
-          "transcript": "Okay, the next topic is the electrical work that will be done later this week.\nYou probably noticed the electricians walking around here on Monday.\nWell, they discovered some electrical problems on the first floor and will return on Thursday to upgrade the system.\nThat means the electricity on the first floor will have to be turned off Thursday for a total of about four hours.\nSo I've arranged for anyone with an office on that floor to have a laptop computer during that time.\nAnd the meeting rooms on the second floor will be used as temporary office space.\nBut please make sure to charge the laptop's battery before Thursday morning.\nI'm sorry for any inconvenience this causes.",
+          "transcript": "OK, the next topic is the electrical work that will be done later this week.\nYou probably noticed the electricians walking around here on Monday.\nWell, they discovered some electrical problems on the first floor and will return on Thursday to upgrade the system.\nThat means the electricity on the first floor will have to be turned off Thursday for a total of about four hours.\nSo I've arranged for anyone with an office on that floor to have a laptop computer during that time.\nAnd the meeting rooms on the second floor will be used as temporary office space.\nBut, please make sure to charge the laptop's battery before Thursday morning.\nI'm sorry for any inconvenience this causes.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -3259,13 +3259,13 @@
             "D": "Contact an electrician"
           },
           "answer": "B",
-          "transcript": "Okay, the next topic is the electrical work that will be done later this week.\nYou probably noticed the electricians walking around here on Monday.\nWell, they discovered some electrical problems on the first floor and will return on Thursday to upgrade the system.\nThat means the electricity on the first floor will have to be turned off Thursday for a total of about four hours.\nSo I've arranged for anyone with an office on that floor to have a laptop computer during that time.\nAnd the meeting rooms on the second floor will be used as temporary office space.\nBut please make sure to charge the laptop's battery before Thursday morning.\nI'm sorry for any inconvenience this causes.",
+          "transcript": "OK, the next topic is the electrical work that will be done later this week.\nYou probably noticed the electricians walking around here on Monday.\nWell, they discovered some electrical problems on the first floor and will return on Thursday to upgrade the system.\nThat means the electricity on the first floor will have to be turned off Thursday for a total of about four hours.\nSo I've arranged for anyone with an office on that floor to have a laptop computer during that time.\nAnd the meeting rooms on the second floor will be used as temporary office space.\nBut, please make sure to charge the laptop's battery before Thursday morning.\nI'm sorry for any inconvenience this causes.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -3281,13 +3281,13 @@
             "D": "A fiction writer"
           },
           "answer": "C",
-          "transcript": "Good afternoon.\nYou're listening to Radio Network One.\nI'm your host, Marlee Sandoval.\nToday we'll be talking with Irene Gonzalez.\nMs. Gonzalez is a research scientist at the Institute of Planetary Observers.\nWe're going to be discussing last month's exciting news about a recently discovered comet.\nMs. Gonzalez will tell us how researchers found it and why this discovery is so important to us here on Earth.\nOur own Jim Blaine will report on some comets that were made famous in the works of ancient writers and historians, and will let you know the best places to go in the local area to view the comet when it becomes visible in a couple of weeks.\nAll this begins five minutes from now, but first, here's the local news.",
+          "transcript": "Good afternoon.\nYou're listening to Radio Network One.\nI'm your host, Marlee Sandoval.\nToday we'll be talking with Irene Gonzales.\nMs. Gonzales is a research scientist at the Institute of Planetary Observers.\nWe're going to be discussing last month's exciting news about a recently discovered comet.\nMs. Gonzales will tell us how researchers found it and why this discovery is so important to us here on Earth.\nOur own Jim Blaine will report on some comets that were made famous in the works of ancient writers and historians.\nAnd, we'll let you know the best places to go in the local area to view the comet when it becomes visible in a couple of weeks.\nAll this begins five minutes from now, but first here's the local news.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -3303,13 +3303,13 @@
             "D": "A recent discovery"
           },
           "answer": "D",
-          "transcript": "Good afternoon.\nYou're listening to Radio Network One.\nI'm your host, Marlee Sandoval.\nToday we'll be talking with Irene Gonzalez.\nMs. Gonzalez is a research scientist at the Institute of Planetary Observers.\nWe're going to be discussing last month's exciting news about a recently discovered comet.\nMs. Gonzalez will tell us how researchers found it and why this discovery is so important to us here on Earth.\nOur own Jim Blaine will report on some comets that were made famous in the works of ancient writers and historians, and will let you know the best places to go in the local area to view the comet when it becomes visible in a couple of weeks.\nAll this begins five minutes from now, but first, here's the local news.",
+          "transcript": "Good afternoon.\nYou're listening to Radio Network One.\nI'm your host, Marlee Sandoval.\nToday we'll be talking with Irene Gonzales.\nMs. Gonzales is a research scientist at the Institute of Planetary Observers.\nWe're going to be discussing last month's exciting news about a recently discovered comet.\nMs. Gonzales will tell us how researchers found it and why this discovery is so important to us here on Earth.\nOur own Jim Blaine will report on some comets that were made famous in the works of ancient writers and historians.\nAnd, we'll let you know the best places to go in the local area to view the comet when it becomes visible in a couple of weeks.\nAll this begins five minutes from now, but first here's the local news.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -3325,13 +3325,13 @@
             "D": "In one month"
           },
           "answer": "A",
-          "transcript": "Good afternoon.\nYou're listening to Radio Network One.\nI'm your host, Marlee Sandoval.\nToday we'll be talking with Irene Gonzalez.\nMs. Gonzalez is a research scientist at the Institute of Planetary Observers.\nWe're going to be discussing last month's exciting news about a recently discovered comet.\nMs. Gonzalez will tell us how researchers found it and why this discovery is so important to us here on Earth.\nOur own Jim Blaine will report on some comets that were made famous in the works of ancient writers and historians, and will let you know the best places to go in the local area to view the comet when it becomes visible in a couple of weeks.\nAll this begins five minutes from now, but first, here's the local news.",
+          "transcript": "Good afternoon.\nYou're listening to Radio Network One.\nI'm your host, Marlee Sandoval.\nToday we'll be talking with Irene Gonzales.\nMs. Gonzales is a research scientist at the Institute of Planetary Observers.\nWe're going to be discussing last month's exciting news about a recently discovered comet.\nMs. Gonzales will tell us how researchers found it and why this discovery is so important to us here on Earth.\nOur own Jim Blaine will report on some comets that were made famous in the works of ancient writers and historians.\nAnd, we'll let you know the best places to go in the local area to view the comet when it becomes visible in a couple of weeks.\nAll this begins five minutes from now, but first here's the local news.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -3347,13 +3347,13 @@
             "D": "Electricity poles"
           },
           "answer": "C",
-          "transcript": "Mr. Jenkins, this is Mark Robinson.\nI've inspected the railway lines between 3rd Street and 40th Street.\nMost of the rails were in good condition, but a few rails need to be fixed soon.\nSeveral bolts on the westbound line near 25th Street need to be tightened.\nAlso, there was some rust on the lines, which could be dangerous if not removed soon.\nI'll send you an e-mail with the exact locations where I found the problems with the bolts and rust this afternoon.",
+          "transcript": "Mr. Jenkins, this is Mark Robinson.\nI've inspected the railway lines between Third Street and Fortieth Street.\nMost of the rails were in good condition, but a few rails need to be fixed soon.\nSeveral bolts on the westbound line near Twenty-fifth Street need to be tightened.\nAlso, there was some rust on the lines, which could be dangerous if not removed soon.\nI'll send you an e-mail with the exact locations where I found the problems with the bolts and rust this afternoon.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -3369,13 +3369,13 @@
             "D": "Missing bolts"
           },
           "answer": "A",
-          "transcript": "Mr. Jenkins, this is Mark Robinson.\nI've inspected the railway lines between 3rd Street and 40th Street.\nMost of the rails were in good condition, but a few rails need to be fixed soon.\nSeveral bolts on the westbound line near 25th Street need to be tightened.\nAlso, there was some rust on the lines, which could be dangerous if not removed soon.\nI'll send you an e-mail with the exact locations where I found the problems with the bolts and rust this afternoon.",
+          "transcript": "Mr. Jenkins, this is Mark Robinson.\nI've inspected the railway lines between Third Street and Fortieth Street.\nMost of the rails were in good condition, but a few rails need to be fixed soon.\nSeveral bolts on the westbound line near Twenty-fifth Street need to be tightened.\nAlso, there was some rust on the lines, which could be dangerous if not removed soon.\nI'll send you an e-mail with the exact locations where I found the problems with the bolts and rust this afternoon.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -3391,13 +3391,13 @@
             "D": "Suggestions for repairs"
           },
           "answer": "B",
-          "transcript": "Mr. Jenkins, this is Mark Robinson.\nI've inspected the railway lines between 3rd Street and 40th Street.\nMost of the rails were in good condition, but a few rails need to be fixed soon.\nSeveral bolts on the westbound line near 25th Street need to be tightened.\nAlso, there was some rust on the lines, which could be dangerous if not removed soon.\nI'll send you an e-mail with the exact locations where I found the problems with the bolts and rust this afternoon.",
+          "transcript": "Mr. Jenkins, this is Mark Robinson.\nI've inspected the railway lines between Third Street and Fortieth Street.\nMost of the rails were in good condition, but a few rails need to be fixed soon.\nSeveral bolts on the westbound line near Twenty-fifth Street need to be tightened.\nAlso, there was some rust on the lines, which could be dangerous if not removed soon.\nI'll send you an e-mail with the exact locations where I found the problems with the bolts and rust this afternoon.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -3412,14 +3412,14 @@
             "C": "To determine the number of positions",
             "D": "To create interview questions"
           },
-          "answer": "A",
-          "transcript": "Thank you all for volunteering to be on the interview committee.\nWe know you have a lot of work to do, so we really appreciate your taking time out of your busy schedules to help.\nWe have 35 candidates who are competing for the five summer intern positions we are offering this year.\nTomorrow we'll start with the first round of interviews, then we'll get together for a short briefing and narrow down the number of candidates to ten.\nSometime next week, the Vice President of Personnel and the Director of Marketing will conduct a second round of interviews and will determine which candidates will be offered the positions.\nAny questions?\nNo?\nOkay, then that's it for today.\nI'll see you here again tomorrow when we begin.",
+          "answer": "B",
+          "transcript": "Thank you all for volunteering to be on the interview committee.\nWe know you have a lot of work to do, so we really appreciate your taking time out of your busy schedules to help.\nWe have thirty-five candidates who are competing for the five summer intern positions we are offering this year.\nTomorrow, we'll start with the first round of interviews, then we'll get together for a short briefing and narrow down the number of candidates to ten.\nSometime next week the vice-president of personnel and the director of marketing will conduct a second round of interviews and will determine which candidates will be offered the positions.\nAny questions?\nNo?\nOkay, then that's it for today.\nI'll see you here again tomorrow when we begin.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -3434,14 +3434,14 @@
             "C": "The director of marketing",
             "D": "A group from human resources"
           },
-          "answer": "B",
-          "transcript": "Thank you all for volunteering to be on the interview committee.\nWe know you have a lot of work to do, so we really appreciate your taking time out of your busy schedules to help.\nWe have 35 candidates who are competing for the five summer intern positions we are offering this year.\nTomorrow we'll start with the first round of interviews, then we'll get together for a short briefing and narrow down the number of candidates to ten.\nSometime next week, the Vice President of Personnel and the Director of Marketing will conduct a second round of interviews and will determine which candidates will be offered the positions.\nAny questions?\nNo?\nOkay, then that's it for today.\nI'll see you here again tomorrow when we begin.",
+          "answer": "A",
+          "transcript": "Thank you all for volunteering to be on the interview committee.\nWe know you have a lot of work to do, so we really appreciate your taking time out of your busy schedules to help.\nWe have thirty-five candidates who are competing for the five summer intern positions we are offering this year.\nTomorrow, we'll start with the first round of interviews, then we'll get together for a short briefing and narrow down the number of candidates to ten.\nSometime next week the vice-president of personnel and the director of marketing will conduct a second round of interviews and will determine which candidates will be offered the positions.\nAny questions?\nNo?\nOkay, then that's it for today.\nI'll see you here again tomorrow when we begin.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -3457,13 +3457,13 @@
             "D": "Next month"
           },
           "answer": "B",
-          "transcript": "Thank you all for volunteering to be on the interview committee.\nWe know you have a lot of work to do, so we really appreciate your taking time out of your busy schedules to help.\nWe have 35 candidates who are competing for the five summer intern positions we are offering this year.\nTomorrow we'll start with the first round of interviews, then we'll get together for a short briefing and narrow down the number of candidates to ten.\nSometime next week, the Vice President of Personnel and the Director of Marketing will conduct a second round of interviews and will determine which candidates will be offered the positions.\nAny questions?\nNo?\nOkay, then that's it for today.\nI'll see you here again tomorrow when we begin.",
+          "transcript": "Thank you all for volunteering to be on the interview committee.\nWe know you have a lot of work to do, so we really appreciate your taking time out of your busy schedules to help.\nWe have thirty-five candidates who are competing for the five summer intern positions we are offering this year.\nTomorrow, we'll start with the first round of interviews, then we'll get together for a short briefing and narrow down the number of candidates to ten.\nSometime next week the vice-president of personnel and the director of marketing will conduct a second round of interviews and will determine which candidates will be offered the positions.\nAny questions?\nNo?\nOkay, then that's it for today.\nI'll see you here again tomorrow when we begin.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -3479,13 +3479,13 @@
             "D": "To discuss an e-mail message"
           },
           "answer": "B",
-          "transcript": "Mr. Patel, this is Jack Walsh from the Dublin office.\nI'm calling to confirm your attendance at the board meeting here in July.\nThe meeting is scheduled for July 3rd.\nLast week, your assistant said you weren't certain if you could attend.\nIs this still true?\nIf you won't be able to travel here, please let me know whether you could participate in a conference call meeting by phone.\nI'll send you an e-mail message with possible meeting times for a conference call.\nI'll also send the meeting agenda in the e-mail.\nI hope to hear back from you soon.",
+          "transcript": "Mr. Patel, this is Jack Walsh from the Dublin office.\nI'm calling to confirm your attendance at the board meeting here in July.\nThe meeting is scheduled for July third.\nLast week your assistant said you weren't certain if you could attend.\nIs this still true?\nIf you won't be able to travel here, please let me know whether you could participate in a conference call meeting by phone.\nI'll send you an e-mail message with possible meeting times for a conference call.\nI'll also send the meeting agenda in the e-mail.\nI hope to hear back from you soon.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -3501,13 +3501,13 @@
             "D": "Mr. Patel’s e-mail address has changed."
           },
           "answer": "A",
-          "transcript": "Mr. Patel, this is Jack Walsh from the Dublin office.\nI'm calling to confirm your attendance at the board meeting here in July.\nThe meeting is scheduled for July 3rd.\nLast week, your assistant said you weren't certain if you could attend.\nIs this still true?\nIf you won't be able to travel here, please let me know whether you could participate in a conference call meeting by phone.\nI'll send you an e-mail message with possible meeting times for a conference call.\nI'll also send the meeting agenda in the e-mail.\nI hope to hear back from you soon.",
+          "transcript": "Mr. Patel, this is Jack Walsh from the Dublin office.\nI'm calling to confirm your attendance at the board meeting here in July.\nThe meeting is scheduled for July third.\nLast week your assistant said you weren't certain if you could attend.\nIs this still true?\nIf you won't be able to travel here, please let me know whether you could participate in a conference call meeting by phone.\nI'll send you an e-mail message with possible meeting times for a conference call.\nI'll also send the meeting agenda in the e-mail.\nI hope to hear back from you soon.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -3523,13 +3523,13 @@
             "D": "Telephone Mr. Patel again"
           },
           "answer": "C",
-          "transcript": "Mr. Patel, this is Jack Walsh from the Dublin office.\nI'm calling to confirm your attendance at the board meeting here in July.\nThe meeting is scheduled for July 3rd.\nLast week, your assistant said you weren't certain if you could attend.\nIs this still true?\nIf you won't be able to travel here, please let me know whether you could participate in a conference call meeting by phone.\nI'll send you an e-mail message with possible meeting times for a conference call.\nI'll also send the meeting agenda in the e-mail.\nI hope to hear back from you soon.",
+          "transcript": "Mr. Patel, this is Jack Walsh from the Dublin office.\nI'm calling to confirm your attendance at the board meeting here in July.\nThe meeting is scheduled for July third.\nLast week your assistant said you weren't certain if you could attend.\nIs this still true?\nIf you won't be able to travel here, please let me know whether you could participate in a conference call meeting by phone.\nI'll send you an e-mail message with possible meeting times for a conference call.\nI'll also send the meeting agenda in the e-mail.\nI hope to hear back from you soon.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         }
       ]

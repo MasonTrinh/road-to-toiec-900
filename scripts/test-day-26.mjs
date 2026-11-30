@@ -23,7 +23,7 @@ for (const set of day.listening) {
     assert.ok(hasMedia(q.audio), q.audio);
     if (q.image) assert.ok(hasMedia(q.image), q.image);
     assert.ok(set.choices.includes(q.answer), q.id);
-    assert.equal(q.source.answer, set.code === 'lecture' ? 'drive' : 'ai', q.id);
+    assert.equal(q.source.answer, set.code.startsWith('hw-') ? 'ai' : 'drive', q.id);
     if (set.part === 1) assert.ok(q.image, q.id);
     if (set.part >= 3) for (const letter of set.choices) assert.ok(q.options[letter], q.id);
   }
@@ -39,6 +39,16 @@ assert.equal(answers('lecture'), 'BCABDCBCABADCABBABADCDBA');
 const lecture = day.listening.find((s) => s.code === 'lecture').questions;
 assert.equal(new Set(lecture.map((q) => q.audio)).size, 8);
 assert.ok(lecture.every((q) => q.transcript && q.source.transcript === 'drive'));
+// Drive homework: the DAY 18 Key homework folder is the class key (Test 2 Part 4 corrected 95 and 96)
+// and holds the official Part 4 transcripts, except Test 1 talk 92-94, which stays whisper.
+assert.equal(answers('t8-p1') + answers('t8-p2'), 'CCADBB' + 'CCBACABBAACABACABCCACACBA');
+assert.equal(answers('t1-p4'), 'BCDABCCADDCADBBCBADABADDDABBCA');
+assert.equal(answers('t2-p4'), 'CCBBADDCCBBCCABACBCDACABBABBAC');
+for (const code of ['t1-p4', 't2-p4']) {
+  for (const q of day.listening.find((s) => s.code === code).questions) {
+    assert.equal(q.source.transcript, code === 't1-p4' && q.no >= 92 && q.no <= 94 ? 'whisper' : 'drive', q.id);
+  }
+}
 
 const sets = day.exercises.map((s) => [s.code, s.part, s.questions.length]);
 assert.deepEqual(sets, [['web5', 5, 30], ['web6', 6, 16], ['nadj1', 5, 20], ['nadj2', 5, 20],
