@@ -5,6 +5,7 @@ import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { MidAutumnScene } from '@/shared/ui/organisms/MidAutumnScene';
 import { WomenDayScene } from '@/shared/ui/organisms/WomenDayScene';
+import { HaGiangScene } from '@/shared/ui/organisms/HaGiangScene';
 import { ACTIVE_EVENT } from '@/shared/lib/event';
 import Link from 'next/link';
 import { Icon } from '@/shared/ui/atoms/Icon';
@@ -42,6 +43,7 @@ export function AppShell({ children, initialPalette }) {
           shared/lib/event.js — không phải một công tắc cho người học. */}
       {ACTIVE_EVENT === 'mid-autumn' && <MidAutumnScene />}
       {ACTIVE_EVENT === 'women-day' && <WomenDayScene />}
+      {ACTIVE_EVENT === 'ha-giang' && <HaGiangScene />}
 
       <NavDrawer
         open={open}

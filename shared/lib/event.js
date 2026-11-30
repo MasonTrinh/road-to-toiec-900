@@ -6,7 +6,7 @@
 // không. Và vì nó là hằng số lúc build nên server với client render giống hệt
 // nhau — không hydration mismatch, không chớp màu lúc tải, màu vẫn đúng kể cả
 // khi JS chết.
-export const ACTIVE_EVENT = null;
+export const ACTIVE_EVENT = 'ha-giang';
 
 // Màu thanh địa chỉ trên mobile phải khớp --bg, không thì nó lệch hẳn so với
 // trang. `base` là giá trị gốc trong tokens.css (--slate-50 / --slate-950).
@@ -14,6 +14,7 @@ const THEME_COLOR = {
   base: { light: '#f6f8fb', dark: '#0d131d' },
   'mid-autumn': { light: '#fdf6ea', dark: '#150f1c' },
   'women-day': { light: '#fdf8f3', dark: '#1a1214' },
+  'ha-giang': { light: '#f3f7f4', dark: '#0b1513' },
 };
 
 export function themeColorOf(eventId) {

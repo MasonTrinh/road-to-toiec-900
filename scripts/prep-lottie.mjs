@@ -148,6 +148,29 @@ EVENTS['women-day'] = [
 
 // --- đọc .lottie: zip, mỗi entry một local file header ------------------------
 // Dùng zlib có sẵn của Node thay vì thêm một dependency chỉ để mở một file zip.
+// Hà Giang — theme theo chủ đề du lịch, không gắn ngày lễ.
+EVENTS['ha-giang'] = [
+  {
+    from: 'girl-on-a-scooter',
+    to: 'scooter',
+    // Xe tay ga xanh ngọc đã đúng tông núi đá, mũ đỏ là điểm nhấn — giữ nguyên.
+    colors: {},
+  },
+  {
+    from: 'clouds',
+    to: 'cloud',
+    // Sương núi xám ngọc, đậm hơn nền một nấc: mây trắng trên nền #f3f7f4
+    // thì biến mất, mây xanh da trời thì lạc tông.
+    colors: { ceeffa: 'dde9e3', '9ee2f8': 'c8dbd1' },
+  },
+  {
+    from: 'birds',
+    to: 'birds',
+    // Đen tuyền nổi quá trên trời nhạt; xám ngọc đậm vẫn đọc ra là chim.
+    colors: { '10031a': '3a5a52' },
+  },
+];
+
 function jsonFromDotLottie(buf) {
   const files = {};
   let p = 0;
