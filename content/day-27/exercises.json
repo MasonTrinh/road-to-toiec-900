@@ -1,0 +1,1460 @@
+{
+  "collection": "exercises",
+  "day": "day-27",
+  "title": "Reading practice",
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "d27-web6",
+      "code": "web6",
+      "part": 6,
+      "kind": "choice",
+      "title": "2020 Test 2 — Part 6",
+      "subtitle": "Class homework · AI-generated answers · read the passage and fill each blank.",
+      "sourceExamId": "3744380c-914d-428b-a4c0-63fd45470280",
+      "sourceUrl": "https://study.thaylongtoeic.com/my-classes/0f5e9109-c550-4c3c-a4e1-5fa95adc2f1b",
+      "questions": [
+        {
+          "id": "d27-web6-131",
+          "no": 131,
+          "text": "Choose the best answer for blank 131.",
+          "options": {
+            "A": "seeks",
+            "B": "hires",
+            "C": "offers",
+            "D": "trains"
+          },
+          "answer": "A",
+          "explain": "Quảng cáo tuyển dụng: công ty \"tìm\" (seeks) một nhân viên. \"hires\" (đã tuyển) không hợp vì vị trí còn đang tuyển; offers/trains sai nghĩa.",
+          "vi": "Berestoff Ltd. đang tìm một nhân viên mua hàng chuyên nghiệp để giám sát quy trình đấu thầu và mua sắm ở tất cả các phòng ban.",
+          "passage": {
+            "text": "Questions 131-134 refer to the following job advertisement.\n\nBerestoff Ltd. -------(131) a professional procurement officer to oversee bidding and procurement processes in all company departments. This employee will draft advertisements, prepare contract documents, process bids, -------(132) provide training on policy and procedures to company personnel.\n\nThe position requires a two-year degree in business administration or a related field. The -------(133) must have a minimum of three years experience as an office manager in a corporate environment, including recent experience in procurement. -------(134)."
+          },
+          "source": {
+            "text": "thaylong",
+            "options": "thaylong",
+            "passage": "thaylong",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-web6-132",
+          "no": 132,
+          "text": "Choose the best answer for blank 132.",
+          "options": {
+            "A": "so",
+            "B": "while",
+            "C": "nor",
+            "D": "and"
+          },
+          "answer": "D",
+          "explain": "Liệt kê các việc: draft…, prepare…, process bids, and provide… → dùng \"and\" trước mục cuối.",
+          "vi": "Nhân viên này sẽ soạn quảng cáo, chuẩn bị hồ sơ hợp đồng, xử lý hồ sơ thầu và đào tạo nhân sự công ty về chính sách và quy trình.",
+          "passage": {
+            "text": "Questions 131-134 refer to the following job advertisement.\n\nBerestoff Ltd. -------(131) a professional procurement officer to oversee bidding and procurement processes in all company departments. This employee will draft advertisements, prepare contract documents, process bids, -------(132) provide training on policy and procedures to company personnel.\n\nThe position requires a two-year degree in business administration or a related field. The -------(133) must have a minimum of three years experience as an office manager in a corporate environment, including recent experience in procurement. -------(134)."
+          },
+          "source": {
+            "text": "thaylong",
+            "options": "thaylong",
+            "passage": "thaylong",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-web6-133",
+          "no": 133,
+          "text": "Choose the best answer for blank 133.",
+          "options": {
+            "A": "application",
+            "B": "applicant",
+            "C": "applying",
+            "D": "apply"
+          },
+          "answer": "B",
+          "explain": "Sau \"The\" và trước động từ \"must have\" cần danh từ chỉ người có kinh nghiệm: applicant (ứng viên). application là \"đơn\", không thể có kinh nghiệm.",
+          "vi": "Ứng viên phải có tối thiểu ba năm kinh nghiệm làm quản lý văn phòng trong môi trường doanh nghiệp, bao gồm kinh nghiệm gần đây về mua hàng.",
+          "passage": {
+            "text": "Questions 131-134 refer to the following job advertisement.\n\nBerestoff Ltd. -------(131) a professional procurement officer to oversee bidding and procurement processes in all company departments. This employee will draft advertisements, prepare contract documents, process bids, -------(132) provide training on policy and procedures to company personnel.\n\nThe position requires a two-year degree in business administration or a related field. The -------(133) must have a minimum of three years experience as an office manager in a corporate environment, including recent experience in procurement. -------(134)."
+          },
+          "source": {
+            "text": "thaylong",
+            "options": "thaylong",
+            "passage": "thaylong",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-web6-134",
+          "no": 134,
+          "text": "Choose the best answer for blank 134.",
+          "options": {
+            "A": "Likewise, company-owned cars are a major expense for firms such as ours.",
+            "B": "Moreover, excellent organizational skills are essential.",
+            "C": "The top candidate for the position has been offered a one-year contract.",
+            "D": "All employees have been notified of the policy change."
+          },
+          "answer": "B",
+          "explain": "Đoạn đang liệt kê yêu cầu của vị trí (bằng cấp, kinh nghiệm) → \"Moreover, excellent organizational skills are essential\" nối tiếp thêm một yêu cầu. Các câu khác lạc đề (xe công ty, đã có ứng viên, đổi chính sách).",
+          "vi": "Ngoài ra, kỹ năng tổ chức xuất sắc là điều thiết yếu.",
+          "passage": {
+            "text": "Questions 131-134 refer to the following job advertisement.\n\nBerestoff Ltd. -------(131) a professional procurement officer to oversee bidding and procurement processes in all company departments. This employee will draft advertisements, prepare contract documents, process bids, -------(132) provide training on policy and procedures to company personnel.\n\nThe position requires a two-year degree in business administration or a related field. The -------(133) must have a minimum of three years experience as an office manager in a corporate environment, including recent experience in procurement. -------(134)."
+          },
+          "source": {
+            "text": "thaylong",
+            "options": "thaylong",
+            "passage": "thaylong",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-web6-135",
+          "no": 135,
+          "text": "Choose the best answer for blank 135.",
+          "options": {
+            "A": "information",
+            "B": "informed",
+            "C": "informs",
+            "D": "to inform"
+          },
+          "answer": "D",
+          "explain": "Cấu trúc: write to do sth (viết để làm gì) → I am writing to inform you that…",
+          "vi": "Tôi viết thư này để thông báo với các bạn rằng hai sinh viên đại học sẽ đến vào tuần tới và bắt đầu kỳ thực tập sáu tuần tại văn phòng Hồng Kông.",
+          "passage": {
+            "text": "Questions 135-138 refer to the following e-mail.\n\nTo: Hong Kong Office Staff\nFrom: Wai-Lun Yeung\nDate: Monday, 4 January\nSubject: Interns\n\nDear Colleagues,\n\nI am writing -------(135) you that two university students will be arriving next week and beginning their six-week internships in the Hong Kong office. Their duties will -------(136) consist of helping the Corporate Social Responsibility team organise their plans for the coming year. Both interns have strong backgrounds in responsible business practices. As such, they will be well suited to their -------(137).\n\nThe interns will be using the vacant office in the east wing. -------(138).\n\nPlease let me know if you have any questions or concerns.\n\nAll best,\n\nWai-Lun Yeung"
+          },
+          "source": {
+            "text": "thaylong",
+            "options": "thaylong",
+            "passage": "thaylong",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-web6-136",
+          "no": 136,
+          "text": "Choose the best answer for blank 136.",
+          "options": {
+            "A": "cautiously",
+            "B": "patiently",
+            "C": "largely",
+            "D": "quietly"
+          },
+          "answer": "C",
+          "explain": "Trạng từ bổ nghĩa cho \"consist of\": largely = chủ yếu. cautiously/patiently/quietly là cách thức hành động, không hợp với \"consist of\".",
+          "vi": "Nhiệm vụ của họ chủ yếu là giúp nhóm Trách nhiệm Xã hội Doanh nghiệp sắp xếp kế hoạch cho năm tới.",
+          "passage": {
+            "text": "Questions 135-138 refer to the following e-mail.\n\nTo: Hong Kong Office Staff\nFrom: Wai-Lun Yeung\nDate: Monday, 4 January\nSubject: Interns\n\nDear Colleagues,\n\nI am writing -------(135) you that two university students will be arriving next week and beginning their six-week internships in the Hong Kong office. Their duties will -------(136) consist of helping the Corporate Social Responsibility team organise their plans for the coming year. Both interns have strong backgrounds in responsible business practices. As such, they will be well suited to their -------(137).\n\nThe interns will be using the vacant office in the east wing. -------(138).\n\nPlease let me know if you have any questions or concerns.\n\nAll best,\n\nWai-Lun Yeung"
+          },
+          "source": {
+            "text": "thaylong",
+            "options": "thaylong",
+            "passage": "thaylong",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-web6-137",
+          "no": 137,
+          "text": "Choose the best answer for blank 137.",
+          "options": {
+            "A": "roles",
+            "B": "donations",
+            "C": "articles",
+            "D": "locations"
+          },
+          "answer": "A",
+          "explain": "Hai thực tập sinh có nền tảng tốt → phù hợp với \"vai trò\" (roles) của họ.",
+          "vi": "Vì vậy, họ sẽ rất phù hợp với vai trò của mình.",
+          "passage": {
+            "text": "Questions 135-138 refer to the following e-mail.\n\nTo: Hong Kong Office Staff\nFrom: Wai-Lun Yeung\nDate: Monday, 4 January\nSubject: Interns\n\nDear Colleagues,\n\nI am writing -------(135) you that two university students will be arriving next week and beginning their six-week internships in the Hong Kong office. Their duties will -------(136) consist of helping the Corporate Social Responsibility team organise their plans for the coming year. Both interns have strong backgrounds in responsible business practices. As such, they will be well suited to their -------(137).\n\nThe interns will be using the vacant office in the east wing. -------(138).\n\nPlease let me know if you have any questions or concerns.\n\nAll best,\n\nWai-Lun Yeung"
+          },
+          "source": {
+            "text": "thaylong",
+            "options": "thaylong",
+            "passage": "thaylong",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-web6-138",
+          "no": 138,
+          "text": "Choose the best answer for blank 138.",
+          "options": {
+            "A": "They were far away from our office.",
+            "B": "That time is usually critical to our work.",
+            "C": "The room will be theirs for six weeks.",
+            "D": "It will be for sale in the new cafeteria."
+          },
+          "answer": "C",
+          "explain": "Câu trước nói thực tập sinh dùng văn phòng trống ở cánh đông → câu sau \"The room will be theirs for six weeks\" (khớp kỳ thực tập sáu tuần).",
+          "vi": "Các thực tập sinh sẽ dùng văn phòng trống ở cánh đông. Căn phòng sẽ thuộc về họ trong sáu tuần.",
+          "passage": {
+            "text": "Questions 135-138 refer to the following e-mail.\n\nTo: Hong Kong Office Staff\nFrom: Wai-Lun Yeung\nDate: Monday, 4 January\nSubject: Interns\n\nDear Colleagues,\n\nI am writing -------(135) you that two university students will be arriving next week and beginning their six-week internships in the Hong Kong office. Their duties will -------(136) consist of helping the Corporate Social Responsibility team organise their plans for the coming year. Both interns have strong backgrounds in responsible business practices. As such, they will be well suited to their -------(137).\n\nThe interns will be using the vacant office in the east wing. -------(138).\n\nPlease let me know if you have any questions or concerns.\n\nAll best,\n\nWai-Lun Yeung"
+          },
+          "source": {
+            "text": "thaylong",
+            "options": "thaylong",
+            "passage": "thaylong",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-web6-139",
+          "no": 139,
+          "text": "Choose the best answer for blank 139.",
+          "options": {
+            "A": "Itineraries",
+            "B": "Proposals",
+            "C": "Materials",
+            "D": "Licenses"
+          },
+          "answer": "C",
+          "explain": "Thứ được phát tới từng bàn làm việc để chuẩn bị chuyển văn phòng: Materials (vật dụng). Câu sau nói rõ \"Boxes, tape, and markers\".",
+          "vi": "Vật dụng cho việc này sẽ được phát tới bàn làm việc của từng nhân viên trước.",
+          "passage": {
+            "text": "Questions 139-142 refer to the following memo.\n\nTo: All staff\nFrom: Management\nDate: October 10\nRe: Move to new office\n\nPreparations for the move to our new office are scheduled to take place on Thursday and Friday of next week. -------(139) for this are going to be distributed to each employee's cubicle in advance.\n\nBoxes, tape, and markers -------(140) on Wednesday afternoon. As you pack your belongings, please write your name and employee number on the top and sides of each box. -------(141). A human resources employee will come around and record this number to ensure that all of your boxes are returned to you.\n\nPlease take any valuables home with you by Wednesday. The company will not be responsible for the loss of any items during the move. No open food items may be packed. -------(142), unopened packaged food, such as candy and crackers, may be boxed.\n\nThank you for your cooperation."
+          },
+          "source": {
+            "text": "thaylong",
+            "options": "thaylong",
+            "passage": "thaylong",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-web6-140",
+          "no": 140,
+          "text": "Choose the best answer for blank 140.",
+          "options": {
+            "A": "were providing",
+            "B": "will be provided",
+            "C": "will provide",
+            "D": "are providing"
+          },
+          "answer": "B",
+          "explain": "Chủ ngữ là đồ vật (Boxes, tape, and markers) → bị động; chiều thứ Tư tới là tương lai → will be provided.",
+          "vi": "Hộp, băng dính và bút đánh dấu sẽ được cung cấp vào chiều thứ Tư.",
+          "passage": {
+            "text": "Questions 139-142 refer to the following memo.\n\nTo: All staff\nFrom: Management\nDate: October 10\nRe: Move to new office\n\nPreparations for the move to our new office are scheduled to take place on Thursday and Friday of next week. -------(139) for this are going to be distributed to each employee's cubicle in advance.\n\nBoxes, tape, and markers -------(140) on Wednesday afternoon. As you pack your belongings, please write your name and employee number on the top and sides of each box. -------(141). A human resources employee will come around and record this number to ensure that all of your boxes are returned to you.\n\nPlease take any valuables home with you by Wednesday. The company will not be responsible for the loss of any items during the move. No open food items may be packed. -------(142), unopened packaged food, such as candy and crackers, may be boxed.\n\nThank you for your cooperation."
+          },
+          "source": {
+            "text": "thaylong",
+            "options": "thaylong",
+            "passage": "thaylong",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-web6-141",
+          "no": 141,
+          "text": "Choose the best answer for blank 141.",
+          "options": {
+            "A": "Make a note of your total count.",
+            "B": "He will want to know how many of each you have.",
+            "C": "Boxes will be shipped at the company's expense.",
+            "D": "Extra boxes and tape can be found in the front lobby."
+          },
+          "answer": "A",
+          "explain": "Câu sau \"record this number\" → \"this number\" là tổng số hộp → \"Make a note of your total count\" (ghi lại tổng số hộp của bạn).",
+          "vi": "Hãy ghi lại tổng số hộp của bạn. Một nhân viên nhân sự sẽ đi một vòng và ghi lại con số này để đảm bảo tất cả hộp được trả lại cho bạn.",
+          "passage": {
+            "text": "Questions 139-142 refer to the following memo.\n\nTo: All staff\nFrom: Management\nDate: October 10\nRe: Move to new office\n\nPreparations for the move to our new office are scheduled to take place on Thursday and Friday of next week. -------(139) for this are going to be distributed to each employee's cubicle in advance.\n\nBoxes, tape, and markers -------(140) on Wednesday afternoon. As you pack your belongings, please write your name and employee number on the top and sides of each box. -------(141). A human resources employee will come around and record this number to ensure that all of your boxes are returned to you.\n\nPlease take any valuables home with you by Wednesday. The company will not be responsible for the loss of any items during the move. No open food items may be packed. -------(142), unopened packaged food, such as candy and crackers, may be boxed.\n\nThank you for your cooperation."
+          },
+          "source": {
+            "text": "thaylong",
+            "options": "thaylong",
+            "passage": "thaylong",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-web6-142",
+          "no": 142,
+          "text": "Choose the best answer for blank 142.",
+          "options": {
+            "A": "Moreover",
+            "B": "However",
+            "C": "Similarly",
+            "D": "Previously"
+          },
+          "answer": "B",
+          "explain": "Hai câu trái nghĩa: không được đóng đồ ăn đã mở ↔ đồ ăn còn nguyên gói thì được → However.",
+          "vi": "Không được đóng gói đồ ăn đã mở. Tuy nhiên, đồ ăn đóng gói chưa mở, như kẹo và bánh quy giòn, có thể cho vào hộp.",
+          "passage": {
+            "text": "Questions 139-142 refer to the following memo.\n\nTo: All staff\nFrom: Management\nDate: October 10\nRe: Move to new office\n\nPreparations for the move to our new office are scheduled to take place on Thursday and Friday of next week. -------(139) for this are going to be distributed to each employee's cubicle in advance.\n\nBoxes, tape, and markers -------(140) on Wednesday afternoon. As you pack your belongings, please write your name and employee number on the top and sides of each box. -------(141). A human resources employee will come around and record this number to ensure that all of your boxes are returned to you.\n\nPlease take any valuables home with you by Wednesday. The company will not be responsible for the loss of any items during the move. No open food items may be packed. -------(142), unopened packaged food, such as candy and crackers, may be boxed.\n\nThank you for your cooperation."
+          },
+          "source": {
+            "text": "thaylong",
+            "options": "thaylong",
+            "passage": "thaylong",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-web6-143",
+          "no": 143,
+          "text": "Choose the best answer for blank 143.",
+          "options": {
+            "A": "receiver",
+            "B": "receiving",
+            "C": "had received",
+            "D": "should receive"
+          },
+          "answer": "D",
+          "explain": "Việc sẽ xảy ra trong tuần này → \"should receive\" (sẽ nhận được). had received là quá khứ hoàn thành, sai thời gian; receiver/receiving không làm động từ chính.",
+          "vi": "Ông sẽ nhận được thư chấp thuận chính thức trong tuần này.",
+          "passage": {
+            "text": "Questions 143-146 refer to the following e-mail.\n\nTo: Rudolf Crowley <rcrowley@crowley.com.au>\nFrom: Dafina Ndashe <dndashe@millview-australia.com.au>\nSubject: Decision on proposal\nDate: 12 August\n\nDear Mr. Crowley:\n\nI am pleased to inform you that at the Tuesday night meeting the city council approved your proposal to build an inn at 17 Dickinson Street. You -------(143) a formal letter of approval this week.\n\n-------(144). Specifically, they were concerned about noise and on-street parking. However, your -------(145) that the inn would only serve breakfast to guests and would not have a restaurant open to the general public helped to persuade them. -------(146), they were pleased that the small parking area is tucked into the back of the property, so curbside parking along the street should not be affected.\n\nPlease let me know if you have any questions.\n\nSincerely,\n\nDafina Ndashe\nClerk, Millview City Council"
+          },
+          "source": {
+            "text": "thaylong",
+            "options": "thaylong",
+            "passage": "thaylong",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-web6-144",
+          "no": 144,
+          "text": "Choose the best answer for blank 144.",
+          "options": {
+            "A": "The city council elections are quickly approaching.",
+            "B": "Indisputably, Dickinson Street is one of the loveliest streets in the city.",
+            "C": "As you know, there were some objections from the people in the neighborhood.",
+            "D": "Many small hotels offer complimentary breakfasts to their guests."
+          },
+          "answer": "C",
+          "explain": "Câu sau \"Specifically, they were concerned about noise and on-street parking\" → cần câu nói có người phản đối: \"there were some objections from the people in the neighborhood\".",
+          "vi": "Như ông đã biết, đã có một số ý kiến phản đối từ người dân trong khu phố. Cụ thể, họ lo ngại về tiếng ồn và chỗ đỗ xe trên đường.",
+          "passage": {
+            "text": "Questions 143-146 refer to the following e-mail.\n\nTo: Rudolf Crowley <rcrowley@crowley.com.au>\nFrom: Dafina Ndashe <dndashe@millview-australia.com.au>\nSubject: Decision on proposal\nDate: 12 August\n\nDear Mr. Crowley:\n\nI am pleased to inform you that at the Tuesday night meeting the city council approved your proposal to build an inn at 17 Dickinson Street. You -------(143) a formal letter of approval this week.\n\n-------(144). Specifically, they were concerned about noise and on-street parking. However, your -------(145) that the inn would only serve breakfast to guests and would not have a restaurant open to the general public helped to persuade them. -------(146), they were pleased that the small parking area is tucked into the back of the property, so curbside parking along the street should not be affected.\n\nPlease let me know if you have any questions.\n\nSincerely,\n\nDafina Ndashe\nClerk, Millview City Council"
+          },
+          "source": {
+            "text": "thaylong",
+            "options": "thaylong",
+            "passage": "thaylong",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-web6-145",
+          "no": 145,
+          "text": "Choose the best answer for blank 145.",
+          "options": {
+            "A": "assure",
+            "B": "assures",
+            "C": "assured",
+            "D": "assurance"
+          },
+          "answer": "D",
+          "explain": "Sau tính từ sở hữu \"your\" cần danh từ: assurance (lời cam đoan).",
+          "vi": "Tuy nhiên, lời cam đoan của ông rằng nhà nghỉ chỉ phục vụ bữa sáng cho khách và không có nhà hàng mở cửa cho công chúng đã giúp thuyết phục họ.",
+          "passage": {
+            "text": "Questions 143-146 refer to the following e-mail.\n\nTo: Rudolf Crowley <rcrowley@crowley.com.au>\nFrom: Dafina Ndashe <dndashe@millview-australia.com.au>\nSubject: Decision on proposal\nDate: 12 August\n\nDear Mr. Crowley:\n\nI am pleased to inform you that at the Tuesday night meeting the city council approved your proposal to build an inn at 17 Dickinson Street. You -------(143) a formal letter of approval this week.\n\n-------(144). Specifically, they were concerned about noise and on-street parking. However, your -------(145) that the inn would only serve breakfast to guests and would not have a restaurant open to the general public helped to persuade them. -------(146), they were pleased that the small parking area is tucked into the back of the property, so curbside parking along the street should not be affected.\n\nPlease let me know if you have any questions.\n\nSincerely,\n\nDafina Ndashe\nClerk, Millview City Council"
+          },
+          "source": {
+            "text": "thaylong",
+            "options": "thaylong",
+            "passage": "thaylong",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-web6-146",
+          "no": 146,
+          "text": "Choose the best answer for blank 146.",
+          "options": {
+            "A": "In addition",
+            "B": "In contrast",
+            "C": "Unfortunately",
+            "D": "Normally"
+          },
+          "answer": "A",
+          "explain": "Thêm một lý do tích cực nữa (bãi đỗ xe ở phía sau) → In addition.",
+          "vi": "Ngoài ra, họ hài lòng vì bãi đỗ xe nhỏ nằm khuất phía sau khu đất, nên chỗ đỗ xe dọc lề đường sẽ không bị ảnh hưởng.",
+          "passage": {
+            "text": "Questions 143-146 refer to the following e-mail.\n\nTo: Rudolf Crowley <rcrowley@crowley.com.au>\nFrom: Dafina Ndashe <dndashe@millview-australia.com.au>\nSubject: Decision on proposal\nDate: 12 August\n\nDear Mr. Crowley:\n\nI am pleased to inform you that at the Tuesday night meeting the city council approved your proposal to build an inn at 17 Dickinson Street. You -------(143) a formal letter of approval this week.\n\n-------(144). Specifically, they were concerned about noise and on-street parking. However, your -------(145) that the inn would only serve breakfast to guests and would not have a restaurant open to the general public helped to persuade them. -------(146), they were pleased that the small parking area is tucked into the back of the property, so curbside parking along the street should not be affected.\n\nPlease let me know if you have any questions.\n\nSincerely,\n\nDafina Ndashe\nClerk, Millview City Council"
+          },
+          "source": {
+            "text": "thaylong",
+            "options": "thaylong",
+            "passage": "thaylong",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d27-read1",
+      "code": "read1",
+      "part": 7,
+      "kind": "choice",
+      "title": "Part 7 — Session 3 Unit 3: Photographer Monthly contest notice and letter",
+      "subtitle": "Translate the passage, choose an answer, and find the supporting evidence.",
+      "sourceDocument": "D18 S3 UNIT3.pdf",
+      "sourcePages": [
+        1
+      ],
+      "questions": [
+        {
+          "id": "d27-read-01",
+          "no": 1,
+          "text": "What prize will Ms. Ming receive?",
+          "options": {
+            "A": "Third place",
+            "B": "Fourth place"
+          },
+          "answer": "A",
+          "explain": "Thư: “we are mailing you a check for $200.00 USD” và bảng giải thưởng: “Third place — $200” → cô Ming đạt giải ba.",
+          "passage": {
+            "text": "Photographer Monthly's Annual Photography Contest\nTheme: Portraits\n\nPhotographer Monthly will be holding its annual photography contest this September. This year's theme is portrait photography. Submissions are due by September 30 and winners will be announced on October 31. Each photographer may submit a maximum of five photographs. The top ten photographs will each be showcased on their own page in the November issue of Photographer Monthly. The top four photographers will also receive a monetary prize:\n\nFirst place — $400\nSecond place — $300\nThird place — $200\nFourth place — $100\n\n———\n\nDear Ms. Ming,\n\nCongratulations! Your photo submission entitled Child in Rain has been chosen as one of our winners in Photographer Monthly's annual contest. We would like to include a short paragraph with biographical information about you and your photography interests/ career next to your photograph. We ask that you complete a brief questionnaire online by signing in to your Photographer Monthly web account.\n\nIn addition, we are mailing you a check for $200.00 USD. Thank you for your submission and your hard work as a photographer."
+          },
+          "vi": "Cuộc thi Nhiếp ảnh Thường niên của Photographer Monthly\nChủ đề: Chân dung\n\nPhotographer Monthly sẽ tổ chức cuộc thi nhiếp ảnh thường niên vào tháng Chín này. Chủ đề năm nay là ảnh chân dung. Hạn nộp bài là ngày 30 tháng 9 và người thắng giải sẽ được công bố vào ngày 31 tháng 10. Mỗi nhiếp ảnh gia được nộp tối đa năm bức ảnh. Mười bức ảnh xuất sắc nhất sẽ được giới thiệu, mỗi bức trên một trang riêng trong số tháng Mười Một của Photographer Monthly. Bốn nhiếp ảnh gia đứng đầu còn nhận giải thưởng bằng tiền:\n\nGiải nhất — 400 đô la\nGiải nhì — 300 đô la\nGiải ba — 200 đô la\nGiải tư — 100 đô la\n\n———\n\nThưa cô Ming,\n\nXin chúc mừng! Bức ảnh dự thi mang tên Child in Rain của cô đã được chọn là một trong những tác phẩm thắng giải trong cuộc thi thường niên của Photographer Monthly. Chúng tôi muốn đăng một đoạn ngắn giới thiệu tiểu sử của cô cùng sở thích/sự nghiệp nhiếp ảnh bên cạnh bức ảnh. Chúng tôi đề nghị cô hoàn thành một bảng câu hỏi ngắn trên mạng bằng cách đăng nhập vào tài khoản Photographer Monthly của cô.\n\nNgoài ra, chúng tôi đang gửi qua bưu điện cho cô một tấm séc trị giá 200 đô la Mỹ. Cảm ơn cô đã gửi bài dự thi và sự chăm chỉ của cô với vai trò một nhiếp ảnh gia.",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-read-02",
+          "no": 2,
+          "text": "What will happen in November?",
+          "options": {
+            "A": "The magazine's Web site will be updated.",
+            "B": "Ms. Ming's photograph will be published."
+          },
+          "answer": "B",
+          "explain": "“The top ten photographs will each be showcased on their own page in the November issue” và ảnh của cô Ming là ảnh thắng giải → ảnh của cô sẽ được đăng trong số tháng 11. Thông báo không nói gì về cập nhật Web site (A sai).",
+          "passage": {
+            "text": "Photographer Monthly's Annual Photography Contest\nTheme: Portraits\n\nPhotographer Monthly will be holding its annual photography contest this September. This year's theme is portrait photography. Submissions are due by September 30 and winners will be announced on October 31. Each photographer may submit a maximum of five photographs. The top ten photographs will each be showcased on their own page in the November issue of Photographer Monthly. The top four photographers will also receive a monetary prize:\n\nFirst place — $400\nSecond place — $300\nThird place — $200\nFourth place — $100\n\n———\n\nDear Ms. Ming,\n\nCongratulations! Your photo submission entitled Child in Rain has been chosen as one of our winners in Photographer Monthly's annual contest. We would like to include a short paragraph with biographical information about you and your photography interests/ career next to your photograph. We ask that you complete a brief questionnaire online by signing in to your Photographer Monthly web account.\n\nIn addition, we are mailing you a check for $200.00 USD. Thank you for your submission and your hard work as a photographer."
+          },
+          "vi": "Cuộc thi Nhiếp ảnh Thường niên của Photographer Monthly\nChủ đề: Chân dung\n\nPhotographer Monthly sẽ tổ chức cuộc thi nhiếp ảnh thường niên vào tháng Chín này. Chủ đề năm nay là ảnh chân dung. Hạn nộp bài là ngày 30 tháng 9 và người thắng giải sẽ được công bố vào ngày 31 tháng 10. Mỗi nhiếp ảnh gia được nộp tối đa năm bức ảnh. Mười bức ảnh xuất sắc nhất sẽ được giới thiệu, mỗi bức trên một trang riêng trong số tháng Mười Một của Photographer Monthly. Bốn nhiếp ảnh gia đứng đầu còn nhận giải thưởng bằng tiền:\n\nGiải nhất — 400 đô la\nGiải nhì — 300 đô la\nGiải ba — 200 đô la\nGiải tư — 100 đô la\n\n———\n\nThưa cô Ming,\n\nXin chúc mừng! Bức ảnh dự thi mang tên Child in Rain của cô đã được chọn là một trong những tác phẩm thắng giải trong cuộc thi thường niên của Photographer Monthly. Chúng tôi muốn đăng một đoạn ngắn giới thiệu tiểu sử của cô cùng sở thích/sự nghiệp nhiếp ảnh bên cạnh bức ảnh. Chúng tôi đề nghị cô hoàn thành một bảng câu hỏi ngắn trên mạng bằng cách đăng nhập vào tài khoản Photographer Monthly của cô.\n\nNgoài ra, chúng tôi đang gửi qua bưu điện cho cô một tấm séc trị giá 200 đô la Mỹ. Cảm ơn cô đã gửi bài dự thi và sự chăm chỉ của cô với vai trò một nhiếp ảnh gia.",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d27-read2",
+      "code": "read2",
+      "part": 7,
+      "kind": "choice",
+      "title": "Part 7 — Session 3 Unit 3: Compton Auto World notice and survey",
+      "subtitle": "Translate the passage, choose an answer, and find the supporting evidence.",
+      "sourceDocument": "D18 S3 UNIT3.pdf",
+      "sourcePages": [
+        2,
+        3
+      ],
+      "questions": [
+        {
+          "id": "d27-read-03",
+          "no": 1,
+          "text": "What is the purpose of the notice?",
+          "options": {
+            "A": "To advertise a company's relocation",
+            "B": "To publicize upcoming discounts",
+            "C": "To promote a type of vehicle",
+            "D": "To explain how to purchase a vehicle"
+          },
+          "answer": "B",
+          "explain": "“Annual Sales Event on Saturday, October 19 … Lowest prices of the year!” → thông báo quảng bá đợt giảm giá sắp tới.",
+          "passage": {
+            "text": "Compton Auto World\nGreat Cars and Great Prices\n741 Gray Hills Avenue\n\nAnnual Sales Event on Saturday, October 19\n10:00 A.M. to 9:00 P.M.\n\nLowest prices of the year!\nMany financing options available!\n\nOur sales office will not be open on Friday, October 18, so that we can prepare our inventory of over 800 new and used vehicles. We carry all the top brands of cars, trucks, and vans.\n\nFor more details on our inventory, visit our Web site: www.comptonauto.com.\n\nThe service department will be open during its normal hours of 7:30 A.M. to 8:00 P.M. on both Friday and Saturday.\n\n———\n\nCompton Auto World\nCustomer Satisfaction Survey\n\nName: Ji-hun Park    Date of service: October 18\n\n1. On your most recent visit to Compton Auto World, what type of service did you have done?\n___ Routine maintenance\n___ Body shop repairs\n___ Repairs covered by warranty\n_X_ Other: Replacement of front brake pads, tire rotation\n\n2. How satisfied were you with the service you received?\n___ Very satisfied\n_X_ Satisfied\n___ Dissatisfied\n\n3. After your service, did someone from the service department contact you to see if you were satisfied?\n___ Yes\n_X_ No\n\n4. Please use the space below for comments.\nI arrived right when the service department was supposed to open. Although I had an appointment, I had to wait almost 30 minutes before someone started working on my car. However, the technician completed the repairs in a short amount of time, and the car has been running smoothly since."
+          },
+          "vi": "Compton Auto World\nXe tốt và giá tốt\n741 đại lộ Gray Hills\n\nSự kiện bán hàng thường niên vào thứ Bảy, ngày 19 tháng 10\nTừ 10 giờ sáng đến 9 giờ tối\n\nGiá thấp nhất trong năm!\nNhiều lựa chọn trả góp!\n\nPhòng kinh doanh của chúng tôi sẽ không mở cửa vào thứ Sáu, ngày 18 tháng 10, để chúng tôi chuẩn bị kho hơn 800 xe mới và xe đã qua sử dụng. Chúng tôi có đủ các thương hiệu hàng đầu về xe hơi, xe tải và xe van.\n\nĐể biết thêm chi tiết về các xe hiện có, hãy truy cập Web site của chúng tôi: www.comptonauto.com.\n\nBộ phận dịch vụ vẫn mở cửa theo giờ bình thường từ 7 giờ 30 sáng đến 8 giờ tối vào cả thứ Sáu và thứ Bảy.\n\n———\n\nCompton Auto World\nPhiếu khảo sát mức độ hài lòng của khách hàng\n\nTên: Ji-hun Park    Ngày sử dụng dịch vụ: 18 tháng 10\n\n1. Trong lần gần nhất đến Compton Auto World, quý khách đã sử dụng loại dịch vụ nào?\n___ Bảo dưỡng định kỳ\n___ Sửa chữa thân vỏ\n___ Sửa chữa được bảo hành\n_X_ Khác: Thay má phanh trước, đảo lốp\n\n2. Quý khách hài lòng thế nào với dịch vụ đã nhận?\n___ Rất hài lòng\n_X_ Hài lòng\n___ Không hài lòng\n\n3. Sau khi làm dịch vụ, có ai ở bộ phận dịch vụ liên lạc để hỏi quý khách có hài lòng không?\n___ Có\n_X_ Không\n\n4. Vui lòng ghi nhận xét vào chỗ trống bên dưới.\nTôi đến đúng lúc bộ phận dịch vụ lẽ ra mở cửa. Dù đã đặt lịch hẹn, tôi vẫn phải chờ gần 30 phút mới có người bắt đầu làm xe cho tôi. Tuy nhiên, kỹ thuật viên đã sửa xong trong thời gian ngắn, và xe chạy êm từ đó đến nay.",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-read-04",
+          "no": 2,
+          "text": "What will happen on October 18 at Compton Auto World?",
+          "options": {
+            "A": "Vehicles will be removed from the showroom.",
+            "B": "The service department will extend its hours.",
+            "C": "The sales department will be closed.",
+            "D": "New sales employees will be trained."
+          },
+          "answer": "C",
+          "explain": "“Our sales office will not be open on Friday, October 18” → phòng kinh doanh đóng cửa. Bộ phận dịch vụ vẫn làm giờ bình thường (B sai).",
+          "passage": {
+            "text": "Compton Auto World\nGreat Cars and Great Prices\n741 Gray Hills Avenue\n\nAnnual Sales Event on Saturday, October 19\n10:00 A.M. to 9:00 P.M.\n\nLowest prices of the year!\nMany financing options available!\n\nOur sales office will not be open on Friday, October 18, so that we can prepare our inventory of over 800 new and used vehicles. We carry all the top brands of cars, trucks, and vans.\n\nFor more details on our inventory, visit our Web site: www.comptonauto.com.\n\nThe service department will be open during its normal hours of 7:30 A.M. to 8:00 P.M. on both Friday and Saturday.\n\n———\n\nCompton Auto World\nCustomer Satisfaction Survey\n\nName: Ji-hun Park    Date of service: October 18\n\n1. On your most recent visit to Compton Auto World, what type of service did you have done?\n___ Routine maintenance\n___ Body shop repairs\n___ Repairs covered by warranty\n_X_ Other: Replacement of front brake pads, tire rotation\n\n2. How satisfied were you with the service you received?\n___ Very satisfied\n_X_ Satisfied\n___ Dissatisfied\n\n3. After your service, did someone from the service department contact you to see if you were satisfied?\n___ Yes\n_X_ No\n\n4. Please use the space below for comments.\nI arrived right when the service department was supposed to open. Although I had an appointment, I had to wait almost 30 minutes before someone started working on my car. However, the technician completed the repairs in a short amount of time, and the car has been running smoothly since."
+          },
+          "vi": "Compton Auto World\nXe tốt và giá tốt\n741 đại lộ Gray Hills\n\nSự kiện bán hàng thường niên vào thứ Bảy, ngày 19 tháng 10\nTừ 10 giờ sáng đến 9 giờ tối\n\nGiá thấp nhất trong năm!\nNhiều lựa chọn trả góp!\n\nPhòng kinh doanh của chúng tôi sẽ không mở cửa vào thứ Sáu, ngày 18 tháng 10, để chúng tôi chuẩn bị kho hơn 800 xe mới và xe đã qua sử dụng. Chúng tôi có đủ các thương hiệu hàng đầu về xe hơi, xe tải và xe van.\n\nĐể biết thêm chi tiết về các xe hiện có, hãy truy cập Web site của chúng tôi: www.comptonauto.com.\n\nBộ phận dịch vụ vẫn mở cửa theo giờ bình thường từ 7 giờ 30 sáng đến 8 giờ tối vào cả thứ Sáu và thứ Bảy.\n\n———\n\nCompton Auto World\nPhiếu khảo sát mức độ hài lòng của khách hàng\n\nTên: Ji-hun Park    Ngày sử dụng dịch vụ: 18 tháng 10\n\n1. Trong lần gần nhất đến Compton Auto World, quý khách đã sử dụng loại dịch vụ nào?\n___ Bảo dưỡng định kỳ\n___ Sửa chữa thân vỏ\n___ Sửa chữa được bảo hành\n_X_ Khác: Thay má phanh trước, đảo lốp\n\n2. Quý khách hài lòng thế nào với dịch vụ đã nhận?\n___ Rất hài lòng\n_X_ Hài lòng\n___ Không hài lòng\n\n3. Sau khi làm dịch vụ, có ai ở bộ phận dịch vụ liên lạc để hỏi quý khách có hài lòng không?\n___ Có\n_X_ Không\n\n4. Vui lòng ghi nhận xét vào chỗ trống bên dưới.\nTôi đến đúng lúc bộ phận dịch vụ lẽ ra mở cửa. Dù đã đặt lịch hẹn, tôi vẫn phải chờ gần 30 phút mới có người bắt đầu làm xe cho tôi. Tuy nhiên, kỹ thuật viên đã sửa xong trong thời gian ngắn, và xe chạy êm từ đó đến nay.",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-read-05",
+          "no": 3,
+          "text": "According to the notice, what can be found on the Compton Auto World Web site?",
+          "options": {
+            "A": "An explanation of payment options",
+            "B": "Information on available vehicles",
+            "C": "Directions to the dealership",
+            "D": "A list of sales associates"
+          },
+          "answer": "B",
+          "explain": "“For more details on our inventory, visit our Web site” → inventory = các xe hiện có trong kho.",
+          "passage": {
+            "text": "Compton Auto World\nGreat Cars and Great Prices\n741 Gray Hills Avenue\n\nAnnual Sales Event on Saturday, October 19\n10:00 A.M. to 9:00 P.M.\n\nLowest prices of the year!\nMany financing options available!\n\nOur sales office will not be open on Friday, October 18, so that we can prepare our inventory of over 800 new and used vehicles. We carry all the top brands of cars, trucks, and vans.\n\nFor more details on our inventory, visit our Web site: www.comptonauto.com.\n\nThe service department will be open during its normal hours of 7:30 A.M. to 8:00 P.M. on both Friday and Saturday.\n\n———\n\nCompton Auto World\nCustomer Satisfaction Survey\n\nName: Ji-hun Park    Date of service: October 18\n\n1. On your most recent visit to Compton Auto World, what type of service did you have done?\n___ Routine maintenance\n___ Body shop repairs\n___ Repairs covered by warranty\n_X_ Other: Replacement of front brake pads, tire rotation\n\n2. How satisfied were you with the service you received?\n___ Very satisfied\n_X_ Satisfied\n___ Dissatisfied\n\n3. After your service, did someone from the service department contact you to see if you were satisfied?\n___ Yes\n_X_ No\n\n4. Please use the space below for comments.\nI arrived right when the service department was supposed to open. Although I had an appointment, I had to wait almost 30 minutes before someone started working on my car. However, the technician completed the repairs in a short amount of time, and the car has been running smoothly since."
+          },
+          "vi": "Compton Auto World\nXe tốt và giá tốt\n741 đại lộ Gray Hills\n\nSự kiện bán hàng thường niên vào thứ Bảy, ngày 19 tháng 10\nTừ 10 giờ sáng đến 9 giờ tối\n\nGiá thấp nhất trong năm!\nNhiều lựa chọn trả góp!\n\nPhòng kinh doanh của chúng tôi sẽ không mở cửa vào thứ Sáu, ngày 18 tháng 10, để chúng tôi chuẩn bị kho hơn 800 xe mới và xe đã qua sử dụng. Chúng tôi có đủ các thương hiệu hàng đầu về xe hơi, xe tải và xe van.\n\nĐể biết thêm chi tiết về các xe hiện có, hãy truy cập Web site của chúng tôi: www.comptonauto.com.\n\nBộ phận dịch vụ vẫn mở cửa theo giờ bình thường từ 7 giờ 30 sáng đến 8 giờ tối vào cả thứ Sáu và thứ Bảy.\n\n———\n\nCompton Auto World\nPhiếu khảo sát mức độ hài lòng của khách hàng\n\nTên: Ji-hun Park    Ngày sử dụng dịch vụ: 18 tháng 10\n\n1. Trong lần gần nhất đến Compton Auto World, quý khách đã sử dụng loại dịch vụ nào?\n___ Bảo dưỡng định kỳ\n___ Sửa chữa thân vỏ\n___ Sửa chữa được bảo hành\n_X_ Khác: Thay má phanh trước, đảo lốp\n\n2. Quý khách hài lòng thế nào với dịch vụ đã nhận?\n___ Rất hài lòng\n_X_ Hài lòng\n___ Không hài lòng\n\n3. Sau khi làm dịch vụ, có ai ở bộ phận dịch vụ liên lạc để hỏi quý khách có hài lòng không?\n___ Có\n_X_ Không\n\n4. Vui lòng ghi nhận xét vào chỗ trống bên dưới.\nTôi đến đúng lúc bộ phận dịch vụ lẽ ra mở cửa. Dù đã đặt lịch hẹn, tôi vẫn phải chờ gần 30 phút mới có người bắt đầu làm xe cho tôi. Tuy nhiên, kỹ thuật viên đã sửa xong trong thời gian ngắn, và xe chạy êm từ đó đến nay.",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-read-06",
+          "no": 4,
+          "text": "When most likely did Mr. Park arrive at Compton Auto World?",
+          "options": {
+            "A": "At 7:30 A.M.",
+            "B": "At 10:00 A.M.",
+            "C": "At 8:00 P.M.",
+            "D": "At 9:00 P.M."
+          },
+          "answer": "A",
+          "explain": "Phiếu khảo sát: “I arrived right when the service department was supposed to open”, ngày dịch vụ là October 18 (thứ Sáu). Thông báo: bộ phận dịch vụ mở “7:30 A.M. to 8:00 P.M. on both Friday and Saturday” → ông Park đến lúc 7:30 sáng.",
+          "passage": {
+            "text": "Compton Auto World\nGreat Cars and Great Prices\n741 Gray Hills Avenue\n\nAnnual Sales Event on Saturday, October 19\n10:00 A.M. to 9:00 P.M.\n\nLowest prices of the year!\nMany financing options available!\n\nOur sales office will not be open on Friday, October 18, so that we can prepare our inventory of over 800 new and used vehicles. We carry all the top brands of cars, trucks, and vans.\n\nFor more details on our inventory, visit our Web site: www.comptonauto.com.\n\nThe service department will be open during its normal hours of 7:30 A.M. to 8:00 P.M. on both Friday and Saturday.\n\n———\n\nCompton Auto World\nCustomer Satisfaction Survey\n\nName: Ji-hun Park    Date of service: October 18\n\n1. On your most recent visit to Compton Auto World, what type of service did you have done?\n___ Routine maintenance\n___ Body shop repairs\n___ Repairs covered by warranty\n_X_ Other: Replacement of front brake pads, tire rotation\n\n2. How satisfied were you with the service you received?\n___ Very satisfied\n_X_ Satisfied\n___ Dissatisfied\n\n3. After your service, did someone from the service department contact you to see if you were satisfied?\n___ Yes\n_X_ No\n\n4. Please use the space below for comments.\nI arrived right when the service department was supposed to open. Although I had an appointment, I had to wait almost 30 minutes before someone started working on my car. However, the technician completed the repairs in a short amount of time, and the car has been running smoothly since."
+          },
+          "vi": "Compton Auto World\nXe tốt và giá tốt\n741 đại lộ Gray Hills\n\nSự kiện bán hàng thường niên vào thứ Bảy, ngày 19 tháng 10\nTừ 10 giờ sáng đến 9 giờ tối\n\nGiá thấp nhất trong năm!\nNhiều lựa chọn trả góp!\n\nPhòng kinh doanh của chúng tôi sẽ không mở cửa vào thứ Sáu, ngày 18 tháng 10, để chúng tôi chuẩn bị kho hơn 800 xe mới và xe đã qua sử dụng. Chúng tôi có đủ các thương hiệu hàng đầu về xe hơi, xe tải và xe van.\n\nĐể biết thêm chi tiết về các xe hiện có, hãy truy cập Web site của chúng tôi: www.comptonauto.com.\n\nBộ phận dịch vụ vẫn mở cửa theo giờ bình thường từ 7 giờ 30 sáng đến 8 giờ tối vào cả thứ Sáu và thứ Bảy.\n\n———\n\nCompton Auto World\nPhiếu khảo sát mức độ hài lòng của khách hàng\n\nTên: Ji-hun Park    Ngày sử dụng dịch vụ: 18 tháng 10\n\n1. Trong lần gần nhất đến Compton Auto World, quý khách đã sử dụng loại dịch vụ nào?\n___ Bảo dưỡng định kỳ\n___ Sửa chữa thân vỏ\n___ Sửa chữa được bảo hành\n_X_ Khác: Thay má phanh trước, đảo lốp\n\n2. Quý khách hài lòng thế nào với dịch vụ đã nhận?\n___ Rất hài lòng\n_X_ Hài lòng\n___ Không hài lòng\n\n3. Sau khi làm dịch vụ, có ai ở bộ phận dịch vụ liên lạc để hỏi quý khách có hài lòng không?\n___ Có\n_X_ Không\n\n4. Vui lòng ghi nhận xét vào chỗ trống bên dưới.\nTôi đến đúng lúc bộ phận dịch vụ lẽ ra mở cửa. Dù đã đặt lịch hẹn, tôi vẫn phải chờ gần 30 phút mới có người bắt đầu làm xe cho tôi. Tuy nhiên, kỹ thuật viên đã sửa xong trong thời gian ngắn, và xe chạy êm từ đó đến nay.",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-read-07",
+          "no": 5,
+          "text": "What is indicated about Mr. Park's repair service?",
+          "options": {
+            "A": "It cost more than estimated.",
+            "B": "It was covered by a warranty.",
+            "C": "It was done on a Friday.",
+            "D": "It took 30 minutes to complete."
+          },
+          "answer": "C",
+          "explain": "“Date of service: October 18” và thông báo ghi “Friday, October 18” → xe được sửa vào thứ Sáu. 30 phút là thời gian chờ, không phải thời gian sửa (D sai); ông không đánh dấu ô “Repairs covered by warranty” (B sai).",
+          "passage": {
+            "text": "Compton Auto World\nGreat Cars and Great Prices\n741 Gray Hills Avenue\n\nAnnual Sales Event on Saturday, October 19\n10:00 A.M. to 9:00 P.M.\n\nLowest prices of the year!\nMany financing options available!\n\nOur sales office will not be open on Friday, October 18, so that we can prepare our inventory of over 800 new and used vehicles. We carry all the top brands of cars, trucks, and vans.\n\nFor more details on our inventory, visit our Web site: www.comptonauto.com.\n\nThe service department will be open during its normal hours of 7:30 A.M. to 8:00 P.M. on both Friday and Saturday.\n\n———\n\nCompton Auto World\nCustomer Satisfaction Survey\n\nName: Ji-hun Park    Date of service: October 18\n\n1. On your most recent visit to Compton Auto World, what type of service did you have done?\n___ Routine maintenance\n___ Body shop repairs\n___ Repairs covered by warranty\n_X_ Other: Replacement of front brake pads, tire rotation\n\n2. How satisfied were you with the service you received?\n___ Very satisfied\n_X_ Satisfied\n___ Dissatisfied\n\n3. After your service, did someone from the service department contact you to see if you were satisfied?\n___ Yes\n_X_ No\n\n4. Please use the space below for comments.\nI arrived right when the service department was supposed to open. Although I had an appointment, I had to wait almost 30 minutes before someone started working on my car. However, the technician completed the repairs in a short amount of time, and the car has been running smoothly since."
+          },
+          "vi": "Compton Auto World\nXe tốt và giá tốt\n741 đại lộ Gray Hills\n\nSự kiện bán hàng thường niên vào thứ Bảy, ngày 19 tháng 10\nTừ 10 giờ sáng đến 9 giờ tối\n\nGiá thấp nhất trong năm!\nNhiều lựa chọn trả góp!\n\nPhòng kinh doanh của chúng tôi sẽ không mở cửa vào thứ Sáu, ngày 18 tháng 10, để chúng tôi chuẩn bị kho hơn 800 xe mới và xe đã qua sử dụng. Chúng tôi có đủ các thương hiệu hàng đầu về xe hơi, xe tải và xe van.\n\nĐể biết thêm chi tiết về các xe hiện có, hãy truy cập Web site của chúng tôi: www.comptonauto.com.\n\nBộ phận dịch vụ vẫn mở cửa theo giờ bình thường từ 7 giờ 30 sáng đến 8 giờ tối vào cả thứ Sáu và thứ Bảy.\n\n———\n\nCompton Auto World\nPhiếu khảo sát mức độ hài lòng của khách hàng\n\nTên: Ji-hun Park    Ngày sử dụng dịch vụ: 18 tháng 10\n\n1. Trong lần gần nhất đến Compton Auto World, quý khách đã sử dụng loại dịch vụ nào?\n___ Bảo dưỡng định kỳ\n___ Sửa chữa thân vỏ\n___ Sửa chữa được bảo hành\n_X_ Khác: Thay má phanh trước, đảo lốp\n\n2. Quý khách hài lòng thế nào với dịch vụ đã nhận?\n___ Rất hài lòng\n_X_ Hài lòng\n___ Không hài lòng\n\n3. Sau khi làm dịch vụ, có ai ở bộ phận dịch vụ liên lạc để hỏi quý khách có hài lòng không?\n___ Có\n_X_ Không\n\n4. Vui lòng ghi nhận xét vào chỗ trống bên dưới.\nTôi đến đúng lúc bộ phận dịch vụ lẽ ra mở cửa. Dù đã đặt lịch hẹn, tôi vẫn phải chờ gần 30 phút mới có người bắt đầu làm xe cho tôi. Tuy nhiên, kỹ thuật viên đã sửa xong trong thời gian ngắn, và xe chạy êm từ đó đến nay.",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d27-read3",
+      "code": "read3",
+      "part": 7,
+      "kind": "choice",
+      "title": "Part 7 — Session 3 Unit 3: Telecommunications papers announcement and e-mail",
+      "subtitle": "Translate the passage, choose an answer, and find the supporting evidence.",
+      "sourceDocument": "D18 S3 UNIT3.pdf",
+      "sourcePages": [
+        4,
+        5
+      ],
+      "questions": [
+        {
+          "id": "d27-read-08",
+          "no": 6,
+          "text": "According to the announcement, what is NOT required on the cover page?",
+          "options": {
+            "A": "The author's address",
+            "B": "The length of the article",
+            "C": "The title of the article",
+            "D": "The author's telephone number"
+          },
+          "answer": "B",
+          "explain": "Trang bìa cần “article title, author's name, professional affiliation if any, address, and phone number” → không có độ dài bài viết.",
+          "passage": {
+            "text": "TELECOMMUNICATIONS PAPERS\n\nThe editors of the Journal of Telecommunications are currently accepting previously unpublished research papers related to wireless personal communication systems and networks. Articles submitted to the journal should be no longer than 7,000 words. Each paper must include an abstract of no more than 200 words. Three printed copies of the manuscript must be submitted, and manuscripts cannot contain any obvious reference to the author. A separate cover page should be provided with the following information: article title, author's name, professional affiliation if any, address, and phone number. If the author is being sponsored for the research, the name of the sponsor should also be included on the cover page.\n\nManuscripts should be sent to:\nDr. Tim Davis, Chief Editor\n525 West 48th Street\nSydney, NSW 2006, Australia\n\nA current subscription to the journal is required of all authors at the time of submission. If you wish to subscribe to the journal, please contact Mario Ellis (mellis@jotc.org) for more details. Please note that the deadline for submission is April 10. Your paper will be reviewed by the members of our editorial board, and you will receive official notification regarding acceptance by June 8. Questions concerning submissions can be directed to Carla Gonzales (cgonzales@jotc.org).\n\n———\n\nDate: Monday, June 15 19:21\nFrom: Yoshiko Kawasaki <ykawasaki@ibaraki.com>\nTo: Carla Gonzales <cgonzales@jotc.org>\nCc: Noriko Nagai <nnagai@ibaraki.com>\nSubject: Acceptance notification?\n\nDear Ms. Gonzales,\n\nI am an engineer at Ibaraki Telecommunication Laboratory in Japan. My coauthor, Noriko Nagai, and I sent our manuscript to the chief editor of your journal on March 30. According to your announcement, we should have been notified by last week as to whether our paper was accepted or not; however, we have not received any news.\n\nWe would be grateful if you could let us know the status of our paper. Thank you in advance for your assistance.\n\nBest,\nYoshiko Kawasaki"
+          },
+          "vi": "BÀI NGHIÊN CỨU VỀ VIỄN THÔNG\n\nBan biên tập Tạp chí Viễn thông hiện đang nhận các bài nghiên cứu chưa từng được công bố liên quan đến các hệ thống và mạng liên lạc cá nhân không dây. Bài gửi cho tạp chí không được dài quá 7.000 từ. Mỗi bài phải có một bản tóm tắt không quá 200 từ. Phải nộp ba bản in của bản thảo, và bản thảo không được chứa bất kỳ chi tiết nào lộ rõ tác giả. Cần có một trang bìa riêng ghi các thông tin sau: tên bài, tên tác giả, đơn vị công tác (nếu có), địa chỉ và số điện thoại. Nếu tác giả được tài trợ cho nghiên cứu, tên nhà tài trợ cũng phải ghi trên trang bìa.\n\nBản thảo xin gửi tới:\nTiến sĩ Tim Davis, Tổng biên tập\n525 phố West 48th\nSydney, NSW 2006, Úc\n\nTất cả tác giả phải đang đăng ký đặt mua tạp chí vào thời điểm nộp bài. Nếu muốn đặt mua tạp chí, vui lòng liên hệ Mario Ellis (mellis@jotc.org) để biết thêm chi tiết. Xin lưu ý hạn nộp bài là ngày 10 tháng 4. Bài của bạn sẽ được các thành viên ban biên tập xem xét, và bạn sẽ nhận thông báo chính thức về việc có được chấp nhận hay không trước ngày 8 tháng 6. Mọi câu hỏi về việc nộp bài xin gửi tới Carla Gonzales (cgonzales@jotc.org).\n\n———\n\nNgày: Thứ Hai, 15 tháng 6, 19:21\nTừ: Yoshiko Kawasaki\nĐến: Carla Gonzales\nĐồng gửi: Noriko Nagai\nTiêu đề: Thông báo chấp nhận bài?\n\nThưa bà Gonzales,\n\nTôi là kỹ sư tại Phòng thí nghiệm Viễn thông Ibaraki ở Nhật Bản. Đồng tác giả của tôi, Noriko Nagai, và tôi đã gửi bản thảo cho tổng biên tập của tạp chí vào ngày 30 tháng 3. Theo thông báo của quý tạp chí, lẽ ra chúng tôi đã phải được báo trước tuần trước về việc bài có được chấp nhận hay không; tuy nhiên, chúng tôi chưa nhận được tin gì.\n\nChúng tôi sẽ rất biết ơn nếu bà có thể cho biết tình trạng bài của chúng tôi. Xin cảm ơn trước sự giúp đỡ của bà.\n\nTrân trọng,\nYoshiko Kawasaki",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-read-09",
+          "no": 7,
+          "text": "What does the announcement say about people who submit papers?",
+          "options": {
+            "A": "They must subscribe to the journal.",
+            "B": "They must have already published articles.",
+            "C": "They must hold a degree in a related field.",
+            "D": "They must be members of a telecommunications club."
+          },
+          "answer": "A",
+          "explain": "“A current subscription to the journal is required of all authors at the time of submission” → người nộp bài phải đặt mua tạp chí.",
+          "passage": {
+            "text": "TELECOMMUNICATIONS PAPERS\n\nThe editors of the Journal of Telecommunications are currently accepting previously unpublished research papers related to wireless personal communication systems and networks. Articles submitted to the journal should be no longer than 7,000 words. Each paper must include an abstract of no more than 200 words. Three printed copies of the manuscript must be submitted, and manuscripts cannot contain any obvious reference to the author. A separate cover page should be provided with the following information: article title, author's name, professional affiliation if any, address, and phone number. If the author is being sponsored for the research, the name of the sponsor should also be included on the cover page.\n\nManuscripts should be sent to:\nDr. Tim Davis, Chief Editor\n525 West 48th Street\nSydney, NSW 2006, Australia\n\nA current subscription to the journal is required of all authors at the time of submission. If you wish to subscribe to the journal, please contact Mario Ellis (mellis@jotc.org) for more details. Please note that the deadline for submission is April 10. Your paper will be reviewed by the members of our editorial board, and you will receive official notification regarding acceptance by June 8. Questions concerning submissions can be directed to Carla Gonzales (cgonzales@jotc.org).\n\n———\n\nDate: Monday, June 15 19:21\nFrom: Yoshiko Kawasaki <ykawasaki@ibaraki.com>\nTo: Carla Gonzales <cgonzales@jotc.org>\nCc: Noriko Nagai <nnagai@ibaraki.com>\nSubject: Acceptance notification?\n\nDear Ms. Gonzales,\n\nI am an engineer at Ibaraki Telecommunication Laboratory in Japan. My coauthor, Noriko Nagai, and I sent our manuscript to the chief editor of your journal on March 30. According to your announcement, we should have been notified by last week as to whether our paper was accepted or not; however, we have not received any news.\n\nWe would be grateful if you could let us know the status of our paper. Thank you in advance for your assistance.\n\nBest,\nYoshiko Kawasaki"
+          },
+          "vi": "BÀI NGHIÊN CỨU VỀ VIỄN THÔNG\n\nBan biên tập Tạp chí Viễn thông hiện đang nhận các bài nghiên cứu chưa từng được công bố liên quan đến các hệ thống và mạng liên lạc cá nhân không dây. Bài gửi cho tạp chí không được dài quá 7.000 từ. Mỗi bài phải có một bản tóm tắt không quá 200 từ. Phải nộp ba bản in của bản thảo, và bản thảo không được chứa bất kỳ chi tiết nào lộ rõ tác giả. Cần có một trang bìa riêng ghi các thông tin sau: tên bài, tên tác giả, đơn vị công tác (nếu có), địa chỉ và số điện thoại. Nếu tác giả được tài trợ cho nghiên cứu, tên nhà tài trợ cũng phải ghi trên trang bìa.\n\nBản thảo xin gửi tới:\nTiến sĩ Tim Davis, Tổng biên tập\n525 phố West 48th\nSydney, NSW 2006, Úc\n\nTất cả tác giả phải đang đăng ký đặt mua tạp chí vào thời điểm nộp bài. Nếu muốn đặt mua tạp chí, vui lòng liên hệ Mario Ellis (mellis@jotc.org) để biết thêm chi tiết. Xin lưu ý hạn nộp bài là ngày 10 tháng 4. Bài của bạn sẽ được các thành viên ban biên tập xem xét, và bạn sẽ nhận thông báo chính thức về việc có được chấp nhận hay không trước ngày 8 tháng 6. Mọi câu hỏi về việc nộp bài xin gửi tới Carla Gonzales (cgonzales@jotc.org).\n\n———\n\nNgày: Thứ Hai, 15 tháng 6, 19:21\nTừ: Yoshiko Kawasaki\nĐến: Carla Gonzales\nĐồng gửi: Noriko Nagai\nTiêu đề: Thông báo chấp nhận bài?\n\nThưa bà Gonzales,\n\nTôi là kỹ sư tại Phòng thí nghiệm Viễn thông Ibaraki ở Nhật Bản. Đồng tác giả của tôi, Noriko Nagai, và tôi đã gửi bản thảo cho tổng biên tập của tạp chí vào ngày 30 tháng 3. Theo thông báo của quý tạp chí, lẽ ra chúng tôi đã phải được báo trước tuần trước về việc bài có được chấp nhận hay không; tuy nhiên, chúng tôi chưa nhận được tin gì.\n\nChúng tôi sẽ rất biết ơn nếu bà có thể cho biết tình trạng bài của chúng tôi. Xin cảm ơn trước sự giúp đỡ của bà.\n\nTrân trọng,\nYoshiko Kawasaki",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-read-10",
+          "no": 8,
+          "text": "What is the purpose of the announcement?",
+          "options": {
+            "A": "To offer subscriptions to a journal",
+            "B": "To notify authors of article acceptance",
+            "C": "To request journal articles",
+            "D": "To invite people to review manuscripts"
+          },
+          "answer": "C",
+          "explain": "“The editors … are currently accepting previously unpublished research papers” → thông báo kêu gọi gửi bài cho tạp chí.",
+          "passage": {
+            "text": "TELECOMMUNICATIONS PAPERS\n\nThe editors of the Journal of Telecommunications are currently accepting previously unpublished research papers related to wireless personal communication systems and networks. Articles submitted to the journal should be no longer than 7,000 words. Each paper must include an abstract of no more than 200 words. Three printed copies of the manuscript must be submitted, and manuscripts cannot contain any obvious reference to the author. A separate cover page should be provided with the following information: article title, author's name, professional affiliation if any, address, and phone number. If the author is being sponsored for the research, the name of the sponsor should also be included on the cover page.\n\nManuscripts should be sent to:\nDr. Tim Davis, Chief Editor\n525 West 48th Street\nSydney, NSW 2006, Australia\n\nA current subscription to the journal is required of all authors at the time of submission. If you wish to subscribe to the journal, please contact Mario Ellis (mellis@jotc.org) for more details. Please note that the deadline for submission is April 10. Your paper will be reviewed by the members of our editorial board, and you will receive official notification regarding acceptance by June 8. Questions concerning submissions can be directed to Carla Gonzales (cgonzales@jotc.org).\n\n———\n\nDate: Monday, June 15 19:21\nFrom: Yoshiko Kawasaki <ykawasaki@ibaraki.com>\nTo: Carla Gonzales <cgonzales@jotc.org>\nCc: Noriko Nagai <nnagai@ibaraki.com>\nSubject: Acceptance notification?\n\nDear Ms. Gonzales,\n\nI am an engineer at Ibaraki Telecommunication Laboratory in Japan. My coauthor, Noriko Nagai, and I sent our manuscript to the chief editor of your journal on March 30. According to your announcement, we should have been notified by last week as to whether our paper was accepted or not; however, we have not received any news.\n\nWe would be grateful if you could let us know the status of our paper. Thank you in advance for your assistance.\n\nBest,\nYoshiko Kawasaki"
+          },
+          "vi": "BÀI NGHIÊN CỨU VỀ VIỄN THÔNG\n\nBan biên tập Tạp chí Viễn thông hiện đang nhận các bài nghiên cứu chưa từng được công bố liên quan đến các hệ thống và mạng liên lạc cá nhân không dây. Bài gửi cho tạp chí không được dài quá 7.000 từ. Mỗi bài phải có một bản tóm tắt không quá 200 từ. Phải nộp ba bản in của bản thảo, và bản thảo không được chứa bất kỳ chi tiết nào lộ rõ tác giả. Cần có một trang bìa riêng ghi các thông tin sau: tên bài, tên tác giả, đơn vị công tác (nếu có), địa chỉ và số điện thoại. Nếu tác giả được tài trợ cho nghiên cứu, tên nhà tài trợ cũng phải ghi trên trang bìa.\n\nBản thảo xin gửi tới:\nTiến sĩ Tim Davis, Tổng biên tập\n525 phố West 48th\nSydney, NSW 2006, Úc\n\nTất cả tác giả phải đang đăng ký đặt mua tạp chí vào thời điểm nộp bài. Nếu muốn đặt mua tạp chí, vui lòng liên hệ Mario Ellis (mellis@jotc.org) để biết thêm chi tiết. Xin lưu ý hạn nộp bài là ngày 10 tháng 4. Bài của bạn sẽ được các thành viên ban biên tập xem xét, và bạn sẽ nhận thông báo chính thức về việc có được chấp nhận hay không trước ngày 8 tháng 6. Mọi câu hỏi về việc nộp bài xin gửi tới Carla Gonzales (cgonzales@jotc.org).\n\n———\n\nNgày: Thứ Hai, 15 tháng 6, 19:21\nTừ: Yoshiko Kawasaki\nĐến: Carla Gonzales\nĐồng gửi: Noriko Nagai\nTiêu đề: Thông báo chấp nhận bài?\n\nThưa bà Gonzales,\n\nTôi là kỹ sư tại Phòng thí nghiệm Viễn thông Ibaraki ở Nhật Bản. Đồng tác giả của tôi, Noriko Nagai, và tôi đã gửi bản thảo cho tổng biên tập của tạp chí vào ngày 30 tháng 3. Theo thông báo của quý tạp chí, lẽ ra chúng tôi đã phải được báo trước tuần trước về việc bài có được chấp nhận hay không; tuy nhiên, chúng tôi chưa nhận được tin gì.\n\nChúng tôi sẽ rất biết ơn nếu bà có thể cho biết tình trạng bài của chúng tôi. Xin cảm ơn trước sự giúp đỡ của bà.\n\nTrân trọng,\nYoshiko Kawasaki",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-read-11",
+          "no": 9,
+          "text": "To whom did Ms. Kawasaki previously send a document?",
+          "options": {
+            "A": "Tim Davis",
+            "B": "Mario Ellis",
+            "C": "Noriko Nagai",
+            "D": "Carla Gonzales"
+          },
+          "answer": "A",
+          "explain": "E-mail: “we sent our manuscript to the chief editor of your journal on March 30”. Thông báo: “Dr. Tim Davis, Chief Editor” → cô đã gửi bản thảo cho Tim Davis.",
+          "passage": {
+            "text": "TELECOMMUNICATIONS PAPERS\n\nThe editors of the Journal of Telecommunications are currently accepting previously unpublished research papers related to wireless personal communication systems and networks. Articles submitted to the journal should be no longer than 7,000 words. Each paper must include an abstract of no more than 200 words. Three printed copies of the manuscript must be submitted, and manuscripts cannot contain any obvious reference to the author. A separate cover page should be provided with the following information: article title, author's name, professional affiliation if any, address, and phone number. If the author is being sponsored for the research, the name of the sponsor should also be included on the cover page.\n\nManuscripts should be sent to:\nDr. Tim Davis, Chief Editor\n525 West 48th Street\nSydney, NSW 2006, Australia\n\nA current subscription to the journal is required of all authors at the time of submission. If you wish to subscribe to the journal, please contact Mario Ellis (mellis@jotc.org) for more details. Please note that the deadline for submission is April 10. Your paper will be reviewed by the members of our editorial board, and you will receive official notification regarding acceptance by June 8. Questions concerning submissions can be directed to Carla Gonzales (cgonzales@jotc.org).\n\n———\n\nDate: Monday, June 15 19:21\nFrom: Yoshiko Kawasaki <ykawasaki@ibaraki.com>\nTo: Carla Gonzales <cgonzales@jotc.org>\nCc: Noriko Nagai <nnagai@ibaraki.com>\nSubject: Acceptance notification?\n\nDear Ms. Gonzales,\n\nI am an engineer at Ibaraki Telecommunication Laboratory in Japan. My coauthor, Noriko Nagai, and I sent our manuscript to the chief editor of your journal on March 30. According to your announcement, we should have been notified by last week as to whether our paper was accepted or not; however, we have not received any news.\n\nWe would be grateful if you could let us know the status of our paper. Thank you in advance for your assistance.\n\nBest,\nYoshiko Kawasaki"
+          },
+          "vi": "BÀI NGHIÊN CỨU VỀ VIỄN THÔNG\n\nBan biên tập Tạp chí Viễn thông hiện đang nhận các bài nghiên cứu chưa từng được công bố liên quan đến các hệ thống và mạng liên lạc cá nhân không dây. Bài gửi cho tạp chí không được dài quá 7.000 từ. Mỗi bài phải có một bản tóm tắt không quá 200 từ. Phải nộp ba bản in của bản thảo, và bản thảo không được chứa bất kỳ chi tiết nào lộ rõ tác giả. Cần có một trang bìa riêng ghi các thông tin sau: tên bài, tên tác giả, đơn vị công tác (nếu có), địa chỉ và số điện thoại. Nếu tác giả được tài trợ cho nghiên cứu, tên nhà tài trợ cũng phải ghi trên trang bìa.\n\nBản thảo xin gửi tới:\nTiến sĩ Tim Davis, Tổng biên tập\n525 phố West 48th\nSydney, NSW 2006, Úc\n\nTất cả tác giả phải đang đăng ký đặt mua tạp chí vào thời điểm nộp bài. Nếu muốn đặt mua tạp chí, vui lòng liên hệ Mario Ellis (mellis@jotc.org) để biết thêm chi tiết. Xin lưu ý hạn nộp bài là ngày 10 tháng 4. Bài của bạn sẽ được các thành viên ban biên tập xem xét, và bạn sẽ nhận thông báo chính thức về việc có được chấp nhận hay không trước ngày 8 tháng 6. Mọi câu hỏi về việc nộp bài xin gửi tới Carla Gonzales (cgonzales@jotc.org).\n\n———\n\nNgày: Thứ Hai, 15 tháng 6, 19:21\nTừ: Yoshiko Kawasaki\nĐến: Carla Gonzales\nĐồng gửi: Noriko Nagai\nTiêu đề: Thông báo chấp nhận bài?\n\nThưa bà Gonzales,\n\nTôi là kỹ sư tại Phòng thí nghiệm Viễn thông Ibaraki ở Nhật Bản. Đồng tác giả của tôi, Noriko Nagai, và tôi đã gửi bản thảo cho tổng biên tập của tạp chí vào ngày 30 tháng 3. Theo thông báo của quý tạp chí, lẽ ra chúng tôi đã phải được báo trước tuần trước về việc bài có được chấp nhận hay không; tuy nhiên, chúng tôi chưa nhận được tin gì.\n\nChúng tôi sẽ rất biết ơn nếu bà có thể cho biết tình trạng bài của chúng tôi. Xin cảm ơn trước sự giúp đỡ của bà.\n\nTrân trọng,\nYoshiko Kawasaki",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-read-12",
+          "no": 10,
+          "text": "What is the purpose of Ms. Kawasaki's e-mail?",
+          "options": {
+            "A": "To solicit a paper",
+            "B": "To subscribe to a journal",
+            "C": "To apply for an editing job",
+            "D": "To learn the status of a manuscript"
+          },
+          "answer": "D",
+          "explain": "“We would be grateful if you could let us know the status of our paper” → hỏi tình trạng bản thảo.",
+          "passage": {
+            "text": "TELECOMMUNICATIONS PAPERS\n\nThe editors of the Journal of Telecommunications are currently accepting previously unpublished research papers related to wireless personal communication systems and networks. Articles submitted to the journal should be no longer than 7,000 words. Each paper must include an abstract of no more than 200 words. Three printed copies of the manuscript must be submitted, and manuscripts cannot contain any obvious reference to the author. A separate cover page should be provided with the following information: article title, author's name, professional affiliation if any, address, and phone number. If the author is being sponsored for the research, the name of the sponsor should also be included on the cover page.\n\nManuscripts should be sent to:\nDr. Tim Davis, Chief Editor\n525 West 48th Street\nSydney, NSW 2006, Australia\n\nA current subscription to the journal is required of all authors at the time of submission. If you wish to subscribe to the journal, please contact Mario Ellis (mellis@jotc.org) for more details. Please note that the deadline for submission is April 10. Your paper will be reviewed by the members of our editorial board, and you will receive official notification regarding acceptance by June 8. Questions concerning submissions can be directed to Carla Gonzales (cgonzales@jotc.org).\n\n———\n\nDate: Monday, June 15 19:21\nFrom: Yoshiko Kawasaki <ykawasaki@ibaraki.com>\nTo: Carla Gonzales <cgonzales@jotc.org>\nCc: Noriko Nagai <nnagai@ibaraki.com>\nSubject: Acceptance notification?\n\nDear Ms. Gonzales,\n\nI am an engineer at Ibaraki Telecommunication Laboratory in Japan. My coauthor, Noriko Nagai, and I sent our manuscript to the chief editor of your journal on March 30. According to your announcement, we should have been notified by last week as to whether our paper was accepted or not; however, we have not received any news.\n\nWe would be grateful if you could let us know the status of our paper. Thank you in advance for your assistance.\n\nBest,\nYoshiko Kawasaki"
+          },
+          "vi": "BÀI NGHIÊN CỨU VỀ VIỄN THÔNG\n\nBan biên tập Tạp chí Viễn thông hiện đang nhận các bài nghiên cứu chưa từng được công bố liên quan đến các hệ thống và mạng liên lạc cá nhân không dây. Bài gửi cho tạp chí không được dài quá 7.000 từ. Mỗi bài phải có một bản tóm tắt không quá 200 từ. Phải nộp ba bản in của bản thảo, và bản thảo không được chứa bất kỳ chi tiết nào lộ rõ tác giả. Cần có một trang bìa riêng ghi các thông tin sau: tên bài, tên tác giả, đơn vị công tác (nếu có), địa chỉ và số điện thoại. Nếu tác giả được tài trợ cho nghiên cứu, tên nhà tài trợ cũng phải ghi trên trang bìa.\n\nBản thảo xin gửi tới:\nTiến sĩ Tim Davis, Tổng biên tập\n525 phố West 48th\nSydney, NSW 2006, Úc\n\nTất cả tác giả phải đang đăng ký đặt mua tạp chí vào thời điểm nộp bài. Nếu muốn đặt mua tạp chí, vui lòng liên hệ Mario Ellis (mellis@jotc.org) để biết thêm chi tiết. Xin lưu ý hạn nộp bài là ngày 10 tháng 4. Bài của bạn sẽ được các thành viên ban biên tập xem xét, và bạn sẽ nhận thông báo chính thức về việc có được chấp nhận hay không trước ngày 8 tháng 6. Mọi câu hỏi về việc nộp bài xin gửi tới Carla Gonzales (cgonzales@jotc.org).\n\n———\n\nNgày: Thứ Hai, 15 tháng 6, 19:21\nTừ: Yoshiko Kawasaki\nĐến: Carla Gonzales\nĐồng gửi: Noriko Nagai\nTiêu đề: Thông báo chấp nhận bài?\n\nThưa bà Gonzales,\n\nTôi là kỹ sư tại Phòng thí nghiệm Viễn thông Ibaraki ở Nhật Bản. Đồng tác giả của tôi, Noriko Nagai, và tôi đã gửi bản thảo cho tổng biên tập của tạp chí vào ngày 30 tháng 3. Theo thông báo của quý tạp chí, lẽ ra chúng tôi đã phải được báo trước tuần trước về việc bài có được chấp nhận hay không; tuy nhiên, chúng tôi chưa nhận được tin gì.\n\nChúng tôi sẽ rất biết ơn nếu bà có thể cho biết tình trạng bài của chúng tôi. Xin cảm ơn trước sự giúp đỡ của bà.\n\nTrân trọng,\nYoshiko Kawasaki",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d27-read4",
+      "code": "read4",
+      "part": 7,
+      "kind": "choice",
+      "title": "Part 7 — Session 3 Unit 3: Second Street Art Space notice and e-mail",
+      "subtitle": "Translate the passage, choose an answer, and find the supporting evidence.",
+      "sourceDocument": "D18 S3 UNIT3.pdf",
+      "sourcePages": [
+        6,
+        7
+      ],
+      "questions": [
+        {
+          "id": "d27-read-13",
+          "no": 11,
+          "text": "What is the purpose of the notice?",
+          "options": {
+            "A": "To advertise a museum exhibit",
+            "B": "To announce a new art gallery",
+            "C": "To recruit volunteers for an event",
+            "D": "To promote a conference for artists"
+          },
+          "answer": "B",
+          "explain": "“Grand Opening Celebration … Frederick Portman is opening his own gallery” → thông báo khai trương một phòng tranh mới.",
+          "passage": {
+            "text": "Grand Opening Celebration\nSecond Street Art Space\n325 Second Street\nSan Francisco, CA 94132\n\nCelebrated watercolorist and California native Frederick Portman is opening his own gallery, which will feature a permanent exhibit of his early works. Mr. Portman's current works will also be available for purchase through the gallery. The grand opening festivities will run from March 8 through March 11.\n\nDate | Event | Time | Cost\nMarch 8 | Opening Reception | 8:00 P.M.–11:00 P.M. | $40\nMarch 9 | Print and Portrait Signing | 10:00 A.M.–11:30 A.M. | $10\nMarch 10 | Watercolor Painting Class | 1:00 P.M.–4:30 P.M. | $50\nMarch 11 | Artist's Talk: “New York Landscapes” | 7:00 P.M.–9:00 P.M. | $15\n\nSpace is limited for these events. If you would like to reserve tickets, send an e-mail to Sonya Arroyo at sonya@secondstreetart.net. If you cannot attend the festivities, we hope you will visit the gallery soon!\n\n———\n\nTo: toddchernock@bexonline.net\nFrom: sonya@secondstreetart.net\nDate: March 4\nRe: Tickets\n\nDear Mr. Chernock:\n\nI received your e-mail dated March 3 indicating that you would like to purchase tickets for the event scheduled March 11 at Second Street Art Space. Unfortunately, tickets for this event are sold out. There are still a few tickets remaining for the painting class that Mr. Portman will be teaching on March 10. If you would like to purchase tickets for this class, please call me at 415-555-0025 as soon as possible.\n\nI am sorry that we were not able to accommodate your initial request, and hope that you will visit our gallery in the near future.\n\nSincerely,\nSonya Arroyo, Manager\nSecond Street Art Space"
+          },
+          "vi": "Lễ khai trương\nSecond Street Art Space\n325 phố Second\nSan Francisco, CA 94132\n\nHọa sĩ màu nước nổi tiếng, người gốc California Frederick Portman sắp mở phòng tranh riêng, nơi sẽ trưng bày cố định các tác phẩm thời kỳ đầu của ông. Các tác phẩm hiện tại của ông Portman cũng sẽ được bán qua phòng tranh. Các hoạt động khai trương sẽ diễn ra từ ngày 8 đến ngày 11 tháng 3.\n\nNgày | Sự kiện | Giờ | Giá\n8/3 | Tiệc khai mạc | 8:00–11:00 tối | 40 đô la\n9/3 | Ký tặng tranh in và chân dung | 10:00–11:30 sáng | 10 đô la\n10/3 | Lớp vẽ màu nước | 1:00–4:30 chiều | 50 đô la\n11/3 | Buổi nói chuyện của họa sĩ: “Phong cảnh New York” | 7:00–9:00 tối | 15 đô la\n\nSố chỗ cho các sự kiện có hạn. Nếu muốn đặt vé, hãy gửi e-mail cho Sonya Arroyo theo địa chỉ sonya@secondstreetart.net. Nếu không thể tham dự lễ khai trương, chúng tôi mong bạn sớm ghé thăm phòng tranh!\n\n———\n\nĐến: toddchernock@bexonline.net\nTừ: sonya@secondstreetart.net\nNgày: 4 tháng 3\nV/v: Vé\n\nThưa ông Chernock:\n\nTôi đã nhận được e-mail ngày 3 tháng 3 của ông cho biết ông muốn mua vé cho sự kiện ngày 11 tháng 3 tại Second Street Art Space. Rất tiếc, vé cho sự kiện này đã bán hết. Vẫn còn một ít vé cho lớp vẽ mà ông Portman sẽ dạy vào ngày 10 tháng 3. Nếu ông muốn mua vé lớp này, vui lòng gọi cho tôi theo số 415-555-0025 càng sớm càng tốt.\n\nTôi rất tiếc vì không đáp ứng được yêu cầu ban đầu của ông, và mong ông sẽ ghé thăm phòng tranh của chúng tôi trong thời gian tới.\n\nTrân trọng,\nSonya Arroyo, Quản lý\nSecond Street Art Space",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-read-14",
+          "no": 12,
+          "text": "What is suggested about Mr. Portman?",
+          "options": {
+            "A": "He no longer paints.",
+            "B": "He will not attend the reception.",
+            "C": "He sells some of his paintings.",
+            "D": "He was born in New York."
+          },
+          "answer": "C",
+          "explain": "“Mr. Portman's current works will also be available for purchase through the gallery” → ông bán một số tranh của mình. Ông là “California native” (D sai).",
+          "passage": {
+            "text": "Grand Opening Celebration\nSecond Street Art Space\n325 Second Street\nSan Francisco, CA 94132\n\nCelebrated watercolorist and California native Frederick Portman is opening his own gallery, which will feature a permanent exhibit of his early works. Mr. Portman's current works will also be available for purchase through the gallery. The grand opening festivities will run from March 8 through March 11.\n\nDate | Event | Time | Cost\nMarch 8 | Opening Reception | 8:00 P.M.–11:00 P.M. | $40\nMarch 9 | Print and Portrait Signing | 10:00 A.M.–11:30 A.M. | $10\nMarch 10 | Watercolor Painting Class | 1:00 P.M.–4:30 P.M. | $50\nMarch 11 | Artist's Talk: “New York Landscapes” | 7:00 P.M.–9:00 P.M. | $15\n\nSpace is limited for these events. If you would like to reserve tickets, send an e-mail to Sonya Arroyo at sonya@secondstreetart.net. If you cannot attend the festivities, we hope you will visit the gallery soon!\n\n———\n\nTo: toddchernock@bexonline.net\nFrom: sonya@secondstreetart.net\nDate: March 4\nRe: Tickets\n\nDear Mr. Chernock:\n\nI received your e-mail dated March 3 indicating that you would like to purchase tickets for the event scheduled March 11 at Second Street Art Space. Unfortunately, tickets for this event are sold out. There are still a few tickets remaining for the painting class that Mr. Portman will be teaching on March 10. If you would like to purchase tickets for this class, please call me at 415-555-0025 as soon as possible.\n\nI am sorry that we were not able to accommodate your initial request, and hope that you will visit our gallery in the near future.\n\nSincerely,\nSonya Arroyo, Manager\nSecond Street Art Space"
+          },
+          "vi": "Lễ khai trương\nSecond Street Art Space\n325 phố Second\nSan Francisco, CA 94132\n\nHọa sĩ màu nước nổi tiếng, người gốc California Frederick Portman sắp mở phòng tranh riêng, nơi sẽ trưng bày cố định các tác phẩm thời kỳ đầu của ông. Các tác phẩm hiện tại của ông Portman cũng sẽ được bán qua phòng tranh. Các hoạt động khai trương sẽ diễn ra từ ngày 8 đến ngày 11 tháng 3.\n\nNgày | Sự kiện | Giờ | Giá\n8/3 | Tiệc khai mạc | 8:00–11:00 tối | 40 đô la\n9/3 | Ký tặng tranh in và chân dung | 10:00–11:30 sáng | 10 đô la\n10/3 | Lớp vẽ màu nước | 1:00–4:30 chiều | 50 đô la\n11/3 | Buổi nói chuyện của họa sĩ: “Phong cảnh New York” | 7:00–9:00 tối | 15 đô la\n\nSố chỗ cho các sự kiện có hạn. Nếu muốn đặt vé, hãy gửi e-mail cho Sonya Arroyo theo địa chỉ sonya@secondstreetart.net. Nếu không thể tham dự lễ khai trương, chúng tôi mong bạn sớm ghé thăm phòng tranh!\n\n———\n\nĐến: toddchernock@bexonline.net\nTừ: sonya@secondstreetart.net\nNgày: 4 tháng 3\nV/v: Vé\n\nThưa ông Chernock:\n\nTôi đã nhận được e-mail ngày 3 tháng 3 của ông cho biết ông muốn mua vé cho sự kiện ngày 11 tháng 3 tại Second Street Art Space. Rất tiếc, vé cho sự kiện này đã bán hết. Vẫn còn một ít vé cho lớp vẽ mà ông Portman sẽ dạy vào ngày 10 tháng 3. Nếu ông muốn mua vé lớp này, vui lòng gọi cho tôi theo số 415-555-0025 càng sớm càng tốt.\n\nTôi rất tiếc vì không đáp ứng được yêu cầu ban đầu của ông, và mong ông sẽ ghé thăm phòng tranh của chúng tôi trong thời gian tới.\n\nTrân trọng,\nSonya Arroyo, Quản lý\nSecond Street Art Space",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-read-15",
+          "no": 13,
+          "text": "In the notice, the word “run” in paragraph 1, line 4, is closest in meaning to",
+          "options": {
+            "A": "move",
+            "B": "function",
+            "C": "pursue",
+            "D": "continue"
+          },
+          "answer": "D",
+          "explain": "“The grand opening festivities will run from March 8 through March 11” → run = kéo dài, diễn ra liên tục (continue).",
+          "passage": {
+            "text": "Grand Opening Celebration\nSecond Street Art Space\n325 Second Street\nSan Francisco, CA 94132\n\nCelebrated watercolorist and California native Frederick Portman is opening his own gallery, which will feature a permanent exhibit of his early works. Mr. Portman's current works will also be available for purchase through the gallery. The grand opening festivities will run from March 8 through March 11.\n\nDate | Event | Time | Cost\nMarch 8 | Opening Reception | 8:00 P.M.–11:00 P.M. | $40\nMarch 9 | Print and Portrait Signing | 10:00 A.M.–11:30 A.M. | $10\nMarch 10 | Watercolor Painting Class | 1:00 P.M.–4:30 P.M. | $50\nMarch 11 | Artist's Talk: “New York Landscapes” | 7:00 P.M.–9:00 P.M. | $15\n\nSpace is limited for these events. If you would like to reserve tickets, send an e-mail to Sonya Arroyo at sonya@secondstreetart.net. If you cannot attend the festivities, we hope you will visit the gallery soon!\n\n———\n\nTo: toddchernock@bexonline.net\nFrom: sonya@secondstreetart.net\nDate: March 4\nRe: Tickets\n\nDear Mr. Chernock:\n\nI received your e-mail dated March 3 indicating that you would like to purchase tickets for the event scheduled March 11 at Second Street Art Space. Unfortunately, tickets for this event are sold out. There are still a few tickets remaining for the painting class that Mr. Portman will be teaching on March 10. If you would like to purchase tickets for this class, please call me at 415-555-0025 as soon as possible.\n\nI am sorry that we were not able to accommodate your initial request, and hope that you will visit our gallery in the near future.\n\nSincerely,\nSonya Arroyo, Manager\nSecond Street Art Space"
+          },
+          "vi": "Lễ khai trương\nSecond Street Art Space\n325 phố Second\nSan Francisco, CA 94132\n\nHọa sĩ màu nước nổi tiếng, người gốc California Frederick Portman sắp mở phòng tranh riêng, nơi sẽ trưng bày cố định các tác phẩm thời kỳ đầu của ông. Các tác phẩm hiện tại của ông Portman cũng sẽ được bán qua phòng tranh. Các hoạt động khai trương sẽ diễn ra từ ngày 8 đến ngày 11 tháng 3.\n\nNgày | Sự kiện | Giờ | Giá\n8/3 | Tiệc khai mạc | 8:00–11:00 tối | 40 đô la\n9/3 | Ký tặng tranh in và chân dung | 10:00–11:30 sáng | 10 đô la\n10/3 | Lớp vẽ màu nước | 1:00–4:30 chiều | 50 đô la\n11/3 | Buổi nói chuyện của họa sĩ: “Phong cảnh New York” | 7:00–9:00 tối | 15 đô la\n\nSố chỗ cho các sự kiện có hạn. Nếu muốn đặt vé, hãy gửi e-mail cho Sonya Arroyo theo địa chỉ sonya@secondstreetart.net. Nếu không thể tham dự lễ khai trương, chúng tôi mong bạn sớm ghé thăm phòng tranh!\n\n———\n\nĐến: toddchernock@bexonline.net\nTừ: sonya@secondstreetart.net\nNgày: 4 tháng 3\nV/v: Vé\n\nThưa ông Chernock:\n\nTôi đã nhận được e-mail ngày 3 tháng 3 của ông cho biết ông muốn mua vé cho sự kiện ngày 11 tháng 3 tại Second Street Art Space. Rất tiếc, vé cho sự kiện này đã bán hết. Vẫn còn một ít vé cho lớp vẽ mà ông Portman sẽ dạy vào ngày 10 tháng 3. Nếu ông muốn mua vé lớp này, vui lòng gọi cho tôi theo số 415-555-0025 càng sớm càng tốt.\n\nTôi rất tiếc vì không đáp ứng được yêu cầu ban đầu của ông, và mong ông sẽ ghé thăm phòng tranh của chúng tôi trong thời gian tới.\n\nTrân trọng,\nSonya Arroyo, Quản lý\nSecond Street Art Space",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-read-16",
+          "no": 14,
+          "text": "When did Mr. Chernock initially contact Ms. Arroyo?",
+          "options": {
+            "A": "On March 3",
+            "B": "On March 4",
+            "C": "On March 8",
+            "D": "On March 10"
+          },
+          "answer": "A",
+          "explain": "“I received your e-mail dated March 3” → ông Chernock liên hệ lần đầu ngày 3/3. Ngày 4/3 là ngày bà Arroyo trả lời (B sai).",
+          "passage": {
+            "text": "Grand Opening Celebration\nSecond Street Art Space\n325 Second Street\nSan Francisco, CA 94132\n\nCelebrated watercolorist and California native Frederick Portman is opening his own gallery, which will feature a permanent exhibit of his early works. Mr. Portman's current works will also be available for purchase through the gallery. The grand opening festivities will run from March 8 through March 11.\n\nDate | Event | Time | Cost\nMarch 8 | Opening Reception | 8:00 P.M.–11:00 P.M. | $40\nMarch 9 | Print and Portrait Signing | 10:00 A.M.–11:30 A.M. | $10\nMarch 10 | Watercolor Painting Class | 1:00 P.M.–4:30 P.M. | $50\nMarch 11 | Artist's Talk: “New York Landscapes” | 7:00 P.M.–9:00 P.M. | $15\n\nSpace is limited for these events. If you would like to reserve tickets, send an e-mail to Sonya Arroyo at sonya@secondstreetart.net. If you cannot attend the festivities, we hope you will visit the gallery soon!\n\n———\n\nTo: toddchernock@bexonline.net\nFrom: sonya@secondstreetart.net\nDate: March 4\nRe: Tickets\n\nDear Mr. Chernock:\n\nI received your e-mail dated March 3 indicating that you would like to purchase tickets for the event scheduled March 11 at Second Street Art Space. Unfortunately, tickets for this event are sold out. There are still a few tickets remaining for the painting class that Mr. Portman will be teaching on March 10. If you would like to purchase tickets for this class, please call me at 415-555-0025 as soon as possible.\n\nI am sorry that we were not able to accommodate your initial request, and hope that you will visit our gallery in the near future.\n\nSincerely,\nSonya Arroyo, Manager\nSecond Street Art Space"
+          },
+          "vi": "Lễ khai trương\nSecond Street Art Space\n325 phố Second\nSan Francisco, CA 94132\n\nHọa sĩ màu nước nổi tiếng, người gốc California Frederick Portman sắp mở phòng tranh riêng, nơi sẽ trưng bày cố định các tác phẩm thời kỳ đầu của ông. Các tác phẩm hiện tại của ông Portman cũng sẽ được bán qua phòng tranh. Các hoạt động khai trương sẽ diễn ra từ ngày 8 đến ngày 11 tháng 3.\n\nNgày | Sự kiện | Giờ | Giá\n8/3 | Tiệc khai mạc | 8:00–11:00 tối | 40 đô la\n9/3 | Ký tặng tranh in và chân dung | 10:00–11:30 sáng | 10 đô la\n10/3 | Lớp vẽ màu nước | 1:00–4:30 chiều | 50 đô la\n11/3 | Buổi nói chuyện của họa sĩ: “Phong cảnh New York” | 7:00–9:00 tối | 15 đô la\n\nSố chỗ cho các sự kiện có hạn. Nếu muốn đặt vé, hãy gửi e-mail cho Sonya Arroyo theo địa chỉ sonya@secondstreetart.net. Nếu không thể tham dự lễ khai trương, chúng tôi mong bạn sớm ghé thăm phòng tranh!\n\n———\n\nĐến: toddchernock@bexonline.net\nTừ: sonya@secondstreetart.net\nNgày: 4 tháng 3\nV/v: Vé\n\nThưa ông Chernock:\n\nTôi đã nhận được e-mail ngày 3 tháng 3 của ông cho biết ông muốn mua vé cho sự kiện ngày 11 tháng 3 tại Second Street Art Space. Rất tiếc, vé cho sự kiện này đã bán hết. Vẫn còn một ít vé cho lớp vẽ mà ông Portman sẽ dạy vào ngày 10 tháng 3. Nếu ông muốn mua vé lớp này, vui lòng gọi cho tôi theo số 415-555-0025 càng sớm càng tốt.\n\nTôi rất tiếc vì không đáp ứng được yêu cầu ban đầu của ông, và mong ông sẽ ghé thăm phòng tranh của chúng tôi trong thời gian tới.\n\nTrân trọng,\nSonya Arroyo, Quản lý\nSecond Street Art Space",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-read-17",
+          "no": 15,
+          "text": "What event did Mr. Chernock hope to attend?",
+          "options": {
+            "A": "The reception",
+            "B": "The signing",
+            "C": "The class",
+            "D": "The talk"
+          },
+          "answer": "D",
+          "explain": "E-mail: ông muốn mua vé “for the event scheduled March 11”. Bảng lịch: March 11 là “Artist's Talk: ‘New York Landscapes’” → buổi nói chuyện.",
+          "passage": {
+            "text": "Grand Opening Celebration\nSecond Street Art Space\n325 Second Street\nSan Francisco, CA 94132\n\nCelebrated watercolorist and California native Frederick Portman is opening his own gallery, which will feature a permanent exhibit of his early works. Mr. Portman's current works will also be available for purchase through the gallery. The grand opening festivities will run from March 8 through March 11.\n\nDate | Event | Time | Cost\nMarch 8 | Opening Reception | 8:00 P.M.–11:00 P.M. | $40\nMarch 9 | Print and Portrait Signing | 10:00 A.M.–11:30 A.M. | $10\nMarch 10 | Watercolor Painting Class | 1:00 P.M.–4:30 P.M. | $50\nMarch 11 | Artist's Talk: “New York Landscapes” | 7:00 P.M.–9:00 P.M. | $15\n\nSpace is limited for these events. If you would like to reserve tickets, send an e-mail to Sonya Arroyo at sonya@secondstreetart.net. If you cannot attend the festivities, we hope you will visit the gallery soon!\n\n———\n\nTo: toddchernock@bexonline.net\nFrom: sonya@secondstreetart.net\nDate: March 4\nRe: Tickets\n\nDear Mr. Chernock:\n\nI received your e-mail dated March 3 indicating that you would like to purchase tickets for the event scheduled March 11 at Second Street Art Space. Unfortunately, tickets for this event are sold out. There are still a few tickets remaining for the painting class that Mr. Portman will be teaching on March 10. If you would like to purchase tickets for this class, please call me at 415-555-0025 as soon as possible.\n\nI am sorry that we were not able to accommodate your initial request, and hope that you will visit our gallery in the near future.\n\nSincerely,\nSonya Arroyo, Manager\nSecond Street Art Space"
+          },
+          "vi": "Lễ khai trương\nSecond Street Art Space\n325 phố Second\nSan Francisco, CA 94132\n\nHọa sĩ màu nước nổi tiếng, người gốc California Frederick Portman sắp mở phòng tranh riêng, nơi sẽ trưng bày cố định các tác phẩm thời kỳ đầu của ông. Các tác phẩm hiện tại của ông Portman cũng sẽ được bán qua phòng tranh. Các hoạt động khai trương sẽ diễn ra từ ngày 8 đến ngày 11 tháng 3.\n\nNgày | Sự kiện | Giờ | Giá\n8/3 | Tiệc khai mạc | 8:00–11:00 tối | 40 đô la\n9/3 | Ký tặng tranh in và chân dung | 10:00–11:30 sáng | 10 đô la\n10/3 | Lớp vẽ màu nước | 1:00–4:30 chiều | 50 đô la\n11/3 | Buổi nói chuyện của họa sĩ: “Phong cảnh New York” | 7:00–9:00 tối | 15 đô la\n\nSố chỗ cho các sự kiện có hạn. Nếu muốn đặt vé, hãy gửi e-mail cho Sonya Arroyo theo địa chỉ sonya@secondstreetart.net. Nếu không thể tham dự lễ khai trương, chúng tôi mong bạn sớm ghé thăm phòng tranh!\n\n———\n\nĐến: toddchernock@bexonline.net\nTừ: sonya@secondstreetart.net\nNgày: 4 tháng 3\nV/v: Vé\n\nThưa ông Chernock:\n\nTôi đã nhận được e-mail ngày 3 tháng 3 của ông cho biết ông muốn mua vé cho sự kiện ngày 11 tháng 3 tại Second Street Art Space. Rất tiếc, vé cho sự kiện này đã bán hết. Vẫn còn một ít vé cho lớp vẽ mà ông Portman sẽ dạy vào ngày 10 tháng 3. Nếu ông muốn mua vé lớp này, vui lòng gọi cho tôi theo số 415-555-0025 càng sớm càng tốt.\n\nTôi rất tiếc vì không đáp ứng được yêu cầu ban đầu của ông, và mong ông sẽ ghé thăm phòng tranh của chúng tôi trong thời gian tới.\n\nTrân trọng,\nSonya Arroyo, Quản lý\nSecond Street Art Space",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d27-read5",
+      "code": "read5",
+      "part": 7,
+      "kind": "choice",
+      "title": "Part 7 — Session 3 Unit 3: Wytell travel expense memo and report",
+      "subtitle": "Translate the passage, choose an answer, and find the supporting evidence.",
+      "sourceDocument": "D18 S3 UNIT3.pdf",
+      "sourcePages": [
+        8,
+        9
+      ],
+      "questions": [
+        {
+          "id": "d27-read-18",
+          "no": 16,
+          "text": "According to the memo, why did Wytell, Inc., start requiring travel expense reports?",
+          "options": {
+            "A": "Government regulations changed.",
+            "B": "Some employees had not been reimbursed.",
+            "C": "The company had a new owner.",
+            "D": "The company became larger."
+          },
+          "answer": "D",
+          "explain": "“The decision was made as the company began to expand beyond a size where reimbursement could be managed informally” → vì công ty lớn hơn.",
+          "passage": {
+            "text": "From: Lance Shelly, Vice President – Accounting\nTo: Managers, Wytell, Inc.\nDate: September 25\n\nAttention all managers:\n\nThank you for your diligent efforts in tracking the travel expenses of the employees you supervise. As you know, we only began this practice in the last year. The decision was made as the company began to expand beyond a size where reimbursement could be managed informally.\n\nWe are implementing the following changes and ask that you communicate them to your department. First, it has come to our attention that many employees do not feel that the current daily amount allowed for food expenses is enough. We are going to increase this allowance to $50 a day beginning on October 1. Second, we wish to trim expenses by requiring that employees make advance copies here at the office of any paperwork they will need while on business trips. When employees use commercial vendors to make copies, it tends to cost the company more than is necessary. As of November 1, we ask that you not approve any such expenses.\n\nThank you for your assistance in this matter.\n\nLance Shelly\nVice President, Accounting\n\n———\n\nTravel Expense Report\nEmployee Name: Krit Suttirat    Date Submitted: October 15\nEmployee Number: 184926    Department: Human Resources–Recruiting\n\nPlease enter both the amount for each category and a description of what the expense was.\n\nDate | Oct 5 | Oct 6 | Oct 10 | Oct 11 | Oct 12\nLocation | Los Angeles | Los Angeles | Sacramento | Sacramento | Sacramento\nTransport | $40 Car rental | $51 Car rental, Gas | $4 Bus | $35 Car rental | $43 Car rental, Gas\nLodging | $165 Hotel–1 night | — | $280 Hotel–2 nights | — | —\nFood | $35 2 meals | $40 3 meals | $32 2 meals | $38 2 meals | $36 2 meals\nSupplies | $52 Brochure copies | — | — | $8 Pencils | $8 Pencils\nTotal | $292 | $91 | $316 | $81 | $87\n\nGrand Total: $867\n\nEmployee Signature: Krit Suttirat\nSupervisor Signature: Sheila M. Kearns"
+          },
+          "vi": "Từ: Lance Shelly, Phó chủ tịch – Kế toán\nĐến: Các quản lý, Công ty Wytell\nNgày: 25 tháng 9\n\nGửi tất cả các quản lý:\n\nCảm ơn các anh chị đã nỗ lực theo dõi chi phí công tác của nhân viên mình phụ trách. Như các anh chị biết, chúng ta mới bắt đầu làm việc này từ năm ngoái. Quyết định được đưa ra khi công ty bắt đầu mở rộng vượt quá quy mô có thể quản lý việc hoàn tiền một cách không chính thức.\n\nChúng tôi đang áp dụng những thay đổi sau và đề nghị các anh chị thông báo cho bộ phận của mình. Thứ nhất, chúng tôi nhận thấy nhiều nhân viên cho rằng mức tiền ăn được phép mỗi ngày hiện nay là không đủ. Chúng tôi sẽ tăng mức này lên 50 đô la một ngày bắt đầu từ ngày 1 tháng 10. Thứ hai, chúng tôi muốn cắt giảm chi phí bằng cách yêu cầu nhân viên photo trước tại văn phòng mọi giấy tờ họ cần khi đi công tác. Khi nhân viên dùng dịch vụ photo bên ngoài, công ty thường phải trả nhiều hơn mức cần thiết. Kể từ ngày 1 tháng 11, đề nghị các anh chị không duyệt bất kỳ khoản chi nào như vậy.\n\nCảm ơn sự hỗ trợ của các anh chị trong việc này.\n\nLance Shelly\nPhó chủ tịch, Kế toán\n\n———\n\nBáo cáo chi phí công tác\nTên nhân viên: Krit Suttirat    Ngày nộp: 15 tháng 10\nMã nhân viên: 184926    Bộ phận: Nhân sự – Tuyển dụng\n\nVui lòng ghi cả số tiền của từng mục và mô tả khoản chi đó.\n\nNgày | 5/10 | 6/10 | 10/10 | 11/10 | 12/10\nĐịa điểm | Los Angeles | Los Angeles | Sacramento | Sacramento | Sacramento\nĐi lại | 40 đô la thuê xe | 51 đô la thuê xe, xăng | 4 đô la xe buýt | 35 đô la thuê xe | 43 đô la thuê xe, xăng\nChỗ ở | 165 đô la khách sạn 1 đêm | — | 280 đô la khách sạn 2 đêm | — | —\nĂn uống | 35 đô la 2 bữa | 40 đô la 3 bữa | 32 đô la 2 bữa | 38 đô la 2 bữa | 36 đô la 2 bữa\nVật dụng | 52 đô la photo tờ rơi | — | — | 8 đô la bút chì | 8 đô la bút chì\nTổng | 292 | 91 | 316 | 81 | 87 đô la\n\nTổng cộng: 867 đô la\n\nChữ ký nhân viên: Krit Suttirat\nChữ ký người giám sát: Sheila M. Kearns",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-read-19",
+          "no": 17,
+          "text": "What is stated about the food allowance?",
+          "options": {
+            "A": "It is adequate to cover employee expenses.",
+            "B": "It requires a separate form.",
+            "C": "It will be increased in October.",
+            "D": "It requires copies of receipts."
+          },
+          "answer": "C",
+          "explain": "“We are going to increase this allowance to $50 a day beginning on October 1” → tiền ăn sẽ tăng từ tháng 10. Nhân viên cho rằng mức cũ không đủ (A sai).",
+          "passage": {
+            "text": "From: Lance Shelly, Vice President – Accounting\nTo: Managers, Wytell, Inc.\nDate: September 25\n\nAttention all managers:\n\nThank you for your diligent efforts in tracking the travel expenses of the employees you supervise. As you know, we only began this practice in the last year. The decision was made as the company began to expand beyond a size where reimbursement could be managed informally.\n\nWe are implementing the following changes and ask that you communicate them to your department. First, it has come to our attention that many employees do not feel that the current daily amount allowed for food expenses is enough. We are going to increase this allowance to $50 a day beginning on October 1. Second, we wish to trim expenses by requiring that employees make advance copies here at the office of any paperwork they will need while on business trips. When employees use commercial vendors to make copies, it tends to cost the company more than is necessary. As of November 1, we ask that you not approve any such expenses.\n\nThank you for your assistance in this matter.\n\nLance Shelly\nVice President, Accounting\n\n———\n\nTravel Expense Report\nEmployee Name: Krit Suttirat    Date Submitted: October 15\nEmployee Number: 184926    Department: Human Resources–Recruiting\n\nPlease enter both the amount for each category and a description of what the expense was.\n\nDate | Oct 5 | Oct 6 | Oct 10 | Oct 11 | Oct 12\nLocation | Los Angeles | Los Angeles | Sacramento | Sacramento | Sacramento\nTransport | $40 Car rental | $51 Car rental, Gas | $4 Bus | $35 Car rental | $43 Car rental, Gas\nLodging | $165 Hotel–1 night | — | $280 Hotel–2 nights | — | —\nFood | $35 2 meals | $40 3 meals | $32 2 meals | $38 2 meals | $36 2 meals\nSupplies | $52 Brochure copies | — | — | $8 Pencils | $8 Pencils\nTotal | $292 | $91 | $316 | $81 | $87\n\nGrand Total: $867\n\nEmployee Signature: Krit Suttirat\nSupervisor Signature: Sheila M. Kearns"
+          },
+          "vi": "Từ: Lance Shelly, Phó chủ tịch – Kế toán\nĐến: Các quản lý, Công ty Wytell\nNgày: 25 tháng 9\n\nGửi tất cả các quản lý:\n\nCảm ơn các anh chị đã nỗ lực theo dõi chi phí công tác của nhân viên mình phụ trách. Như các anh chị biết, chúng ta mới bắt đầu làm việc này từ năm ngoái. Quyết định được đưa ra khi công ty bắt đầu mở rộng vượt quá quy mô có thể quản lý việc hoàn tiền một cách không chính thức.\n\nChúng tôi đang áp dụng những thay đổi sau và đề nghị các anh chị thông báo cho bộ phận của mình. Thứ nhất, chúng tôi nhận thấy nhiều nhân viên cho rằng mức tiền ăn được phép mỗi ngày hiện nay là không đủ. Chúng tôi sẽ tăng mức này lên 50 đô la một ngày bắt đầu từ ngày 1 tháng 10. Thứ hai, chúng tôi muốn cắt giảm chi phí bằng cách yêu cầu nhân viên photo trước tại văn phòng mọi giấy tờ họ cần khi đi công tác. Khi nhân viên dùng dịch vụ photo bên ngoài, công ty thường phải trả nhiều hơn mức cần thiết. Kể từ ngày 1 tháng 11, đề nghị các anh chị không duyệt bất kỳ khoản chi nào như vậy.\n\nCảm ơn sự hỗ trợ của các anh chị trong việc này.\n\nLance Shelly\nPhó chủ tịch, Kế toán\n\n———\n\nBáo cáo chi phí công tác\nTên nhân viên: Krit Suttirat    Ngày nộp: 15 tháng 10\nMã nhân viên: 184926    Bộ phận: Nhân sự – Tuyển dụng\n\nVui lòng ghi cả số tiền của từng mục và mô tả khoản chi đó.\n\nNgày | 5/10 | 6/10 | 10/10 | 11/10 | 12/10\nĐịa điểm | Los Angeles | Los Angeles | Sacramento | Sacramento | Sacramento\nĐi lại | 40 đô la thuê xe | 51 đô la thuê xe, xăng | 4 đô la xe buýt | 35 đô la thuê xe | 43 đô la thuê xe, xăng\nChỗ ở | 165 đô la khách sạn 1 đêm | — | 280 đô la khách sạn 2 đêm | — | —\nĂn uống | 35 đô la 2 bữa | 40 đô la 3 bữa | 32 đô la 2 bữa | 38 đô la 2 bữa | 36 đô la 2 bữa\nVật dụng | 52 đô la photo tờ rơi | — | — | 8 đô la bút chì | 8 đô la bút chì\nTổng | 292 | 91 | 316 | 81 | 87 đô la\n\nTổng cộng: 867 đô la\n\nChữ ký nhân viên: Krit Suttirat\nChữ ký người giám sát: Sheila M. Kearns",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-read-20",
+          "no": 18,
+          "text": "What is Ms. Suttirat's position?",
+          "options": {
+            "A": "Accounting assistant",
+            "B": "Employee recruiter",
+            "C": "Human resources supervisor",
+            "D": "Sales manager"
+          },
+          "answer": "B",
+          "explain": "Báo cáo: “Department: Human Resources–Recruiting” → cô làm tuyển dụng nhân sự. Người giám sát là Sheila M. Kearns, không phải cô (C sai).",
+          "passage": {
+            "text": "From: Lance Shelly, Vice President – Accounting\nTo: Managers, Wytell, Inc.\nDate: September 25\n\nAttention all managers:\n\nThank you for your diligent efforts in tracking the travel expenses of the employees you supervise. As you know, we only began this practice in the last year. The decision was made as the company began to expand beyond a size where reimbursement could be managed informally.\n\nWe are implementing the following changes and ask that you communicate them to your department. First, it has come to our attention that many employees do not feel that the current daily amount allowed for food expenses is enough. We are going to increase this allowance to $50 a day beginning on October 1. Second, we wish to trim expenses by requiring that employees make advance copies here at the office of any paperwork they will need while on business trips. When employees use commercial vendors to make copies, it tends to cost the company more than is necessary. As of November 1, we ask that you not approve any such expenses.\n\nThank you for your assistance in this matter.\n\nLance Shelly\nVice President, Accounting\n\n———\n\nTravel Expense Report\nEmployee Name: Krit Suttirat    Date Submitted: October 15\nEmployee Number: 184926    Department: Human Resources–Recruiting\n\nPlease enter both the amount for each category and a description of what the expense was.\n\nDate | Oct 5 | Oct 6 | Oct 10 | Oct 11 | Oct 12\nLocation | Los Angeles | Los Angeles | Sacramento | Sacramento | Sacramento\nTransport | $40 Car rental | $51 Car rental, Gas | $4 Bus | $35 Car rental | $43 Car rental, Gas\nLodging | $165 Hotel–1 night | — | $280 Hotel–2 nights | — | —\nFood | $35 2 meals | $40 3 meals | $32 2 meals | $38 2 meals | $36 2 meals\nSupplies | $52 Brochure copies | — | — | $8 Pencils | $8 Pencils\nTotal | $292 | $91 | $316 | $81 | $87\n\nGrand Total: $867\n\nEmployee Signature: Krit Suttirat\nSupervisor Signature: Sheila M. Kearns"
+          },
+          "vi": "Từ: Lance Shelly, Phó chủ tịch – Kế toán\nĐến: Các quản lý, Công ty Wytell\nNgày: 25 tháng 9\n\nGửi tất cả các quản lý:\n\nCảm ơn các anh chị đã nỗ lực theo dõi chi phí công tác của nhân viên mình phụ trách. Như các anh chị biết, chúng ta mới bắt đầu làm việc này từ năm ngoái. Quyết định được đưa ra khi công ty bắt đầu mở rộng vượt quá quy mô có thể quản lý việc hoàn tiền một cách không chính thức.\n\nChúng tôi đang áp dụng những thay đổi sau và đề nghị các anh chị thông báo cho bộ phận của mình. Thứ nhất, chúng tôi nhận thấy nhiều nhân viên cho rằng mức tiền ăn được phép mỗi ngày hiện nay là không đủ. Chúng tôi sẽ tăng mức này lên 50 đô la một ngày bắt đầu từ ngày 1 tháng 10. Thứ hai, chúng tôi muốn cắt giảm chi phí bằng cách yêu cầu nhân viên photo trước tại văn phòng mọi giấy tờ họ cần khi đi công tác. Khi nhân viên dùng dịch vụ photo bên ngoài, công ty thường phải trả nhiều hơn mức cần thiết. Kể từ ngày 1 tháng 11, đề nghị các anh chị không duyệt bất kỳ khoản chi nào như vậy.\n\nCảm ơn sự hỗ trợ của các anh chị trong việc này.\n\nLance Shelly\nPhó chủ tịch, Kế toán\n\n———\n\nBáo cáo chi phí công tác\nTên nhân viên: Krit Suttirat    Ngày nộp: 15 tháng 10\nMã nhân viên: 184926    Bộ phận: Nhân sự – Tuyển dụng\n\nVui lòng ghi cả số tiền của từng mục và mô tả khoản chi đó.\n\nNgày | 5/10 | 6/10 | 10/10 | 11/10 | 12/10\nĐịa điểm | Los Angeles | Los Angeles | Sacramento | Sacramento | Sacramento\nĐi lại | 40 đô la thuê xe | 51 đô la thuê xe, xăng | 4 đô la xe buýt | 35 đô la thuê xe | 43 đô la thuê xe, xăng\nChỗ ở | 165 đô la khách sạn 1 đêm | — | 280 đô la khách sạn 2 đêm | — | —\nĂn uống | 35 đô la 2 bữa | 40 đô la 3 bữa | 32 đô la 2 bữa | 38 đô la 2 bữa | 36 đô la 2 bữa\nVật dụng | 52 đô la photo tờ rơi | — | — | 8 đô la bút chì | 8 đô la bút chì\nTổng | 292 | 91 | 316 | 81 | 87 đô la\n\nTổng cộng: 867 đô la\n\nChữ ký nhân viên: Krit Suttirat\nChữ ký người giám sát: Sheila M. Kearns",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-read-21",
+          "no": 19,
+          "text": "What is indicated about Ms. Suttirat?",
+          "options": {
+            "A": "She traveled to two cities in October.",
+            "B": "She traveled by train.",
+            "C": "She spent two nights in Los Angeles.",
+            "D": "She submitted her expense report late."
+          },
+          "answer": "A",
+          "explain": "Dòng Location: Los Angeles (5–6/10) và Sacramento (10–12/10) → cô đi hai thành phố trong tháng 10. Cô đi xe thuê và xe buýt (B sai); khách sạn ở Los Angeles chỉ 1 đêm (C sai).",
+          "passage": {
+            "text": "From: Lance Shelly, Vice President – Accounting\nTo: Managers, Wytell, Inc.\nDate: September 25\n\nAttention all managers:\n\nThank you for your diligent efforts in tracking the travel expenses of the employees you supervise. As you know, we only began this practice in the last year. The decision was made as the company began to expand beyond a size where reimbursement could be managed informally.\n\nWe are implementing the following changes and ask that you communicate them to your department. First, it has come to our attention that many employees do not feel that the current daily amount allowed for food expenses is enough. We are going to increase this allowance to $50 a day beginning on October 1. Second, we wish to trim expenses by requiring that employees make advance copies here at the office of any paperwork they will need while on business trips. When employees use commercial vendors to make copies, it tends to cost the company more than is necessary. As of November 1, we ask that you not approve any such expenses.\n\nThank you for your assistance in this matter.\n\nLance Shelly\nVice President, Accounting\n\n———\n\nTravel Expense Report\nEmployee Name: Krit Suttirat    Date Submitted: October 15\nEmployee Number: 184926    Department: Human Resources–Recruiting\n\nPlease enter both the amount for each category and a description of what the expense was.\n\nDate | Oct 5 | Oct 6 | Oct 10 | Oct 11 | Oct 12\nLocation | Los Angeles | Los Angeles | Sacramento | Sacramento | Sacramento\nTransport | $40 Car rental | $51 Car rental, Gas | $4 Bus | $35 Car rental | $43 Car rental, Gas\nLodging | $165 Hotel–1 night | — | $280 Hotel–2 nights | — | —\nFood | $35 2 meals | $40 3 meals | $32 2 meals | $38 2 meals | $36 2 meals\nSupplies | $52 Brochure copies | — | — | $8 Pencils | $8 Pencils\nTotal | $292 | $91 | $316 | $81 | $87\n\nGrand Total: $867\n\nEmployee Signature: Krit Suttirat\nSupervisor Signature: Sheila M. Kearns"
+          },
+          "vi": "Từ: Lance Shelly, Phó chủ tịch – Kế toán\nĐến: Các quản lý, Công ty Wytell\nNgày: 25 tháng 9\n\nGửi tất cả các quản lý:\n\nCảm ơn các anh chị đã nỗ lực theo dõi chi phí công tác của nhân viên mình phụ trách. Như các anh chị biết, chúng ta mới bắt đầu làm việc này từ năm ngoái. Quyết định được đưa ra khi công ty bắt đầu mở rộng vượt quá quy mô có thể quản lý việc hoàn tiền một cách không chính thức.\n\nChúng tôi đang áp dụng những thay đổi sau và đề nghị các anh chị thông báo cho bộ phận của mình. Thứ nhất, chúng tôi nhận thấy nhiều nhân viên cho rằng mức tiền ăn được phép mỗi ngày hiện nay là không đủ. Chúng tôi sẽ tăng mức này lên 50 đô la một ngày bắt đầu từ ngày 1 tháng 10. Thứ hai, chúng tôi muốn cắt giảm chi phí bằng cách yêu cầu nhân viên photo trước tại văn phòng mọi giấy tờ họ cần khi đi công tác. Khi nhân viên dùng dịch vụ photo bên ngoài, công ty thường phải trả nhiều hơn mức cần thiết. Kể từ ngày 1 tháng 11, đề nghị các anh chị không duyệt bất kỳ khoản chi nào như vậy.\n\nCảm ơn sự hỗ trợ của các anh chị trong việc này.\n\nLance Shelly\nPhó chủ tịch, Kế toán\n\n———\n\nBáo cáo chi phí công tác\nTên nhân viên: Krit Suttirat    Ngày nộp: 15 tháng 10\nMã nhân viên: 184926    Bộ phận: Nhân sự – Tuyển dụng\n\nVui lòng ghi cả số tiền của từng mục và mô tả khoản chi đó.\n\nNgày | 5/10 | 6/10 | 10/10 | 11/10 | 12/10\nĐịa điểm | Los Angeles | Los Angeles | Sacramento | Sacramento | Sacramento\nĐi lại | 40 đô la thuê xe | 51 đô la thuê xe, xăng | 4 đô la xe buýt | 35 đô la thuê xe | 43 đô la thuê xe, xăng\nChỗ ở | 165 đô la khách sạn 1 đêm | — | 280 đô la khách sạn 2 đêm | — | —\nĂn uống | 35 đô la 2 bữa | 40 đô la 3 bữa | 32 đô la 2 bữa | 38 đô la 2 bữa | 36 đô la 2 bữa\nVật dụng | 52 đô la photo tờ rơi | — | — | 8 đô la bút chì | 8 đô la bút chì\nTổng | 292 | 91 | 316 | 81 | 87 đô la\n\nTổng cộng: 867 đô la\n\nChữ ký nhân viên: Krit Suttirat\nChữ ký người giám sát: Sheila M. Kearns",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-read-22",
+          "no": 20,
+          "text": "Which of Ms. Suttirat's charges would not be approved after November 1?",
+          "options": {
+            "A": "$40",
+            "B": "$51",
+            "C": "$52",
+            "D": "$165"
+          },
+          "answer": "C",
+          "explain": "Bản ghi nhớ: từ 1/11 không duyệt chi phí photo ở dịch vụ bên ngoài. Báo cáo: “$52 Brochure copies” → khoản 52 đô la sẽ không được duyệt.",
+          "passage": {
+            "text": "From: Lance Shelly, Vice President – Accounting\nTo: Managers, Wytell, Inc.\nDate: September 25\n\nAttention all managers:\n\nThank you for your diligent efforts in tracking the travel expenses of the employees you supervise. As you know, we only began this practice in the last year. The decision was made as the company began to expand beyond a size where reimbursement could be managed informally.\n\nWe are implementing the following changes and ask that you communicate them to your department. First, it has come to our attention that many employees do not feel that the current daily amount allowed for food expenses is enough. We are going to increase this allowance to $50 a day beginning on October 1. Second, we wish to trim expenses by requiring that employees make advance copies here at the office of any paperwork they will need while on business trips. When employees use commercial vendors to make copies, it tends to cost the company more than is necessary. As of November 1, we ask that you not approve any such expenses.\n\nThank you for your assistance in this matter.\n\nLance Shelly\nVice President, Accounting\n\n———\n\nTravel Expense Report\nEmployee Name: Krit Suttirat    Date Submitted: October 15\nEmployee Number: 184926    Department: Human Resources–Recruiting\n\nPlease enter both the amount for each category and a description of what the expense was.\n\nDate | Oct 5 | Oct 6 | Oct 10 | Oct 11 | Oct 12\nLocation | Los Angeles | Los Angeles | Sacramento | Sacramento | Sacramento\nTransport | $40 Car rental | $51 Car rental, Gas | $4 Bus | $35 Car rental | $43 Car rental, Gas\nLodging | $165 Hotel–1 night | — | $280 Hotel–2 nights | — | —\nFood | $35 2 meals | $40 3 meals | $32 2 meals | $38 2 meals | $36 2 meals\nSupplies | $52 Brochure copies | — | — | $8 Pencils | $8 Pencils\nTotal | $292 | $91 | $316 | $81 | $87\n\nGrand Total: $867\n\nEmployee Signature: Krit Suttirat\nSupervisor Signature: Sheila M. Kearns"
+          },
+          "vi": "Từ: Lance Shelly, Phó chủ tịch – Kế toán\nĐến: Các quản lý, Công ty Wytell\nNgày: 25 tháng 9\n\nGửi tất cả các quản lý:\n\nCảm ơn các anh chị đã nỗ lực theo dõi chi phí công tác của nhân viên mình phụ trách. Như các anh chị biết, chúng ta mới bắt đầu làm việc này từ năm ngoái. Quyết định được đưa ra khi công ty bắt đầu mở rộng vượt quá quy mô có thể quản lý việc hoàn tiền một cách không chính thức.\n\nChúng tôi đang áp dụng những thay đổi sau và đề nghị các anh chị thông báo cho bộ phận của mình. Thứ nhất, chúng tôi nhận thấy nhiều nhân viên cho rằng mức tiền ăn được phép mỗi ngày hiện nay là không đủ. Chúng tôi sẽ tăng mức này lên 50 đô la một ngày bắt đầu từ ngày 1 tháng 10. Thứ hai, chúng tôi muốn cắt giảm chi phí bằng cách yêu cầu nhân viên photo trước tại văn phòng mọi giấy tờ họ cần khi đi công tác. Khi nhân viên dùng dịch vụ photo bên ngoài, công ty thường phải trả nhiều hơn mức cần thiết. Kể từ ngày 1 tháng 11, đề nghị các anh chị không duyệt bất kỳ khoản chi nào như vậy.\n\nCảm ơn sự hỗ trợ của các anh chị trong việc này.\n\nLance Shelly\nPhó chủ tịch, Kế toán\n\n———\n\nBáo cáo chi phí công tác\nTên nhân viên: Krit Suttirat    Ngày nộp: 15 tháng 10\nMã nhân viên: 184926    Bộ phận: Nhân sự – Tuyển dụng\n\nVui lòng ghi cả số tiền của từng mục và mô tả khoản chi đó.\n\nNgày | 5/10 | 6/10 | 10/10 | 11/10 | 12/10\nĐịa điểm | Los Angeles | Los Angeles | Sacramento | Sacramento | Sacramento\nĐi lại | 40 đô la thuê xe | 51 đô la thuê xe, xăng | 4 đô la xe buýt | 35 đô la thuê xe | 43 đô la thuê xe, xăng\nChỗ ở | 165 đô la khách sạn 1 đêm | — | 280 đô la khách sạn 2 đêm | — | —\nĂn uống | 35 đô la 2 bữa | 40 đô la 3 bữa | 32 đô la 2 bữa | 38 đô la 2 bữa | 36 đô la 2 bữa\nVật dụng | 52 đô la photo tờ rơi | — | — | 8 đô la bút chì | 8 đô la bút chì\nTổng | 292 | 91 | 316 | 81 | 87 đô la\n\nTổng cộng: 867 đô la\n\nChữ ký nhân viên: Krit Suttirat\nChữ ký người giám sát: Sheila M. Kearns",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d27-read6",
+      "code": "read6",
+      "part": 7,
+      "kind": "choice",
+      "title": "Part 7 — Session 3 Unit 3: Andovar newsletter memo, e-mail and article",
+      "subtitle": "Translate the passage, choose an answer, and find the supporting evidence.",
+      "sourceDocument": "D18 S3 UNIT3.pdf",
+      "sourcePages": [
+        10,
+        11
+      ],
+      "questions": [
+        {
+          "id": "d27-read-23",
+          "no": 21,
+          "text": "What is the purpose of the memo?",
+          "options": {
+            "A": "To give congratulations for an award",
+            "B": "To seek feedback on a logo",
+            "C": "To inform of a decision",
+            "D": "To welcome new staff"
+          },
+          "answer": "C",
+          "explain": "“The budget department reviewed our funding request for a monthly company newsletter, and their response was positive” → bản ghi nhớ báo tin về quyết định cấp kinh phí cho bản tin.",
+          "passage": {
+            "text": "MEMORANDUM\n\nFrom: Megan Hill, Employee Affairs\nTo: All Andovar Supply Ltd. staff\n\nGood news! The budget department reviewed our funding request for a monthly company newsletter, and their response was positive. Though each issue will be made public via our Web site, our main focus will be on internal news not marketing. I am now forming a Planning Committee for the newsletter; see me if you would like to join.\n\nBut first we need a title for the publication. Please submit your ideas for a title no later than June 7th. My committee will then make a shortlist of suggestions, and the winning title will be chosen by a company-wide vote.\n\n———\n\nFrom: Megan Hill (meg-hill@andovarsupplyltd via group-send.com)\nSubject: Shortlist\nDate: June 21\n\nDear All,\n\nI apologize for not compiling our shortlist of newsletter titles sooner. The entire sales team was attending a 3-day conference around deadline time, so my committee allowed them to e-mail title ideas a few days late. We got many great suggestions. You have all mastered the trick of coming up with catchy titles for a publication!\n\nHere is the shortlist of title suggestions to choose from:\nTitle — Submitted by\nIn Action — Dina Augustine\nCommunity Chat — Jenna Nguyen\nMonthly Mentor — Ray Morton\nAndovar Connections — Ismael Gomez\n\nA vote to choose the best title will be held via company e-mail on the 28th. Many thanks again for the submissions.\n\n———\n\nCommunity Chat    Volume 1, Issue 1\n\nWelcome to the first issue of Community Chat, our monthly company newsletter. Our goal is to keep you informed on all the great things the Andovar Supply Ltd. family is up to. Throughout the year, we will bring you stories and updates from our headquarters in Toronto and our branch offices in Mexico, the UK, and Poland. We always welcome story ideas for upcoming issues. Let's support each other and grow together!"
+          },
+          "vi": "BẢN GHI NHỚ\n\nTừ: Megan Hill, Phòng Công tác nhân viên\nĐến: Toàn thể nhân viên Andovar Supply Ltd.\n\nTin vui! Phòng ngân sách đã xem xét đề nghị cấp kinh phí cho bản tin hằng tháng của công ty, và họ đã đồng ý. Dù mỗi số sẽ được đăng công khai trên Web site, trọng tâm chính của chúng ta là tin tức nội bộ chứ không phải tiếp thị. Tôi đang thành lập Ban kế hoạch cho bản tin; ai muốn tham gia hãy gặp tôi.\n\nNhưng trước hết chúng ta cần một cái tên cho ấn phẩm. Vui lòng gửi ý tưởng đặt tên chậm nhất ngày 7 tháng 6. Ban của tôi sẽ lập danh sách rút gọn các đề xuất, và tên thắng cuộc sẽ được chọn qua bỏ phiếu toàn công ty.\n\n———\n\nTừ: Megan Hill\nTiêu đề: Danh sách rút gọn\nNgày: 21 tháng 6\n\nChào mọi người,\n\nTôi xin lỗi vì đã không tổng hợp danh sách rút gọn tên bản tin sớm hơn. Cả đội kinh doanh dự một hội nghị 3 ngày đúng vào thời điểm hết hạn, nên ban của tôi cho phép họ gửi e-mail ý tưởng muộn vài ngày. Chúng tôi nhận được rất nhiều gợi ý hay. Mọi người đều đã nắm vững bí quyết nghĩ ra những cái tên hấp dẫn cho một ấn phẩm!\n\nĐây là danh sách rút gọn các tên được đề xuất để lựa chọn:\nTên — Người đề xuất\nIn Action — Dina Augustine\nCommunity Chat — Jenna Nguyen\nMonthly Mentor — Ray Morton\nAndovar Connections — Ismael Gomez\n\nCuộc bỏ phiếu chọn tên hay nhất sẽ diễn ra qua e-mail công ty vào ngày 28. Một lần nữa cảm ơn mọi người đã gửi đề xuất.\n\n———\n\nCommunity Chat    Tập 1, Số 1\n\nChào mừng đến với số đầu tiên của Community Chat, bản tin hằng tháng của công ty chúng ta. Mục tiêu của chúng tôi là giúp bạn cập nhật mọi điều tuyệt vời mà đại gia đình Andovar Supply Ltd. đang làm. Trong suốt năm, chúng tôi sẽ mang đến cho bạn những câu chuyện và tin tức mới từ trụ sở chính ở Toronto và các văn phòng chi nhánh ở Mexico, Anh và Ba Lan. Chúng tôi luôn chào đón ý tưởng bài viết cho các số sắp tới. Hãy cùng hỗ trợ nhau và cùng phát triển!",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-read-24",
+          "no": 22,
+          "text": "What is suggested about the sales team?",
+          "options": {
+            "A": "They are a division of the planning team.",
+            "B": "They requested a larger travel budget.",
+            "C": "They helped redesign the company's Web site.",
+            "D": "They suggested titles for a newsletter after June 7th."
+          },
+          "answer": "D",
+          "explain": "Bản ghi nhớ: hạn nộp tên là “no later than June 7th”. E-mail: “my committee allowed them to e-mail title ideas a few days late” → đội kinh doanh gửi tên sau ngày 7/6.",
+          "passage": {
+            "text": "MEMORANDUM\n\nFrom: Megan Hill, Employee Affairs\nTo: All Andovar Supply Ltd. staff\n\nGood news! The budget department reviewed our funding request for a monthly company newsletter, and their response was positive. Though each issue will be made public via our Web site, our main focus will be on internal news not marketing. I am now forming a Planning Committee for the newsletter; see me if you would like to join.\n\nBut first we need a title for the publication. Please submit your ideas for a title no later than June 7th. My committee will then make a shortlist of suggestions, and the winning title will be chosen by a company-wide vote.\n\n———\n\nFrom: Megan Hill (meg-hill@andovarsupplyltd via group-send.com)\nSubject: Shortlist\nDate: June 21\n\nDear All,\n\nI apologize for not compiling our shortlist of newsletter titles sooner. The entire sales team was attending a 3-day conference around deadline time, so my committee allowed them to e-mail title ideas a few days late. We got many great suggestions. You have all mastered the trick of coming up with catchy titles for a publication!\n\nHere is the shortlist of title suggestions to choose from:\nTitle — Submitted by\nIn Action — Dina Augustine\nCommunity Chat — Jenna Nguyen\nMonthly Mentor — Ray Morton\nAndovar Connections — Ismael Gomez\n\nA vote to choose the best title will be held via company e-mail on the 28th. Many thanks again for the submissions.\n\n———\n\nCommunity Chat    Volume 1, Issue 1\n\nWelcome to the first issue of Community Chat, our monthly company newsletter. Our goal is to keep you informed on all the great things the Andovar Supply Ltd. family is up to. Throughout the year, we will bring you stories and updates from our headquarters in Toronto and our branch offices in Mexico, the UK, and Poland. We always welcome story ideas for upcoming issues. Let's support each other and grow together!"
+          },
+          "vi": "BẢN GHI NHỚ\n\nTừ: Megan Hill, Phòng Công tác nhân viên\nĐến: Toàn thể nhân viên Andovar Supply Ltd.\n\nTin vui! Phòng ngân sách đã xem xét đề nghị cấp kinh phí cho bản tin hằng tháng của công ty, và họ đã đồng ý. Dù mỗi số sẽ được đăng công khai trên Web site, trọng tâm chính của chúng ta là tin tức nội bộ chứ không phải tiếp thị. Tôi đang thành lập Ban kế hoạch cho bản tin; ai muốn tham gia hãy gặp tôi.\n\nNhưng trước hết chúng ta cần một cái tên cho ấn phẩm. Vui lòng gửi ý tưởng đặt tên chậm nhất ngày 7 tháng 6. Ban của tôi sẽ lập danh sách rút gọn các đề xuất, và tên thắng cuộc sẽ được chọn qua bỏ phiếu toàn công ty.\n\n———\n\nTừ: Megan Hill\nTiêu đề: Danh sách rút gọn\nNgày: 21 tháng 6\n\nChào mọi người,\n\nTôi xin lỗi vì đã không tổng hợp danh sách rút gọn tên bản tin sớm hơn. Cả đội kinh doanh dự một hội nghị 3 ngày đúng vào thời điểm hết hạn, nên ban của tôi cho phép họ gửi e-mail ý tưởng muộn vài ngày. Chúng tôi nhận được rất nhiều gợi ý hay. Mọi người đều đã nắm vững bí quyết nghĩ ra những cái tên hấp dẫn cho một ấn phẩm!\n\nĐây là danh sách rút gọn các tên được đề xuất để lựa chọn:\nTên — Người đề xuất\nIn Action — Dina Augustine\nCommunity Chat — Jenna Nguyen\nMonthly Mentor — Ray Morton\nAndovar Connections — Ismael Gomez\n\nCuộc bỏ phiếu chọn tên hay nhất sẽ diễn ra qua e-mail công ty vào ngày 28. Một lần nữa cảm ơn mọi người đã gửi đề xuất.\n\n———\n\nCommunity Chat    Tập 1, Số 1\n\nChào mừng đến với số đầu tiên của Community Chat, bản tin hằng tháng của công ty chúng ta. Mục tiêu của chúng tôi là giúp bạn cập nhật mọi điều tuyệt vời mà đại gia đình Andovar Supply Ltd. đang làm. Trong suốt năm, chúng tôi sẽ mang đến cho bạn những câu chuyện và tin tức mới từ trụ sở chính ở Toronto và các văn phòng chi nhánh ở Mexico, Anh và Ba Lan. Chúng tôi luôn chào đón ý tưởng bài viết cho các số sắp tới. Hãy cùng hỗ trợ nhau và cùng phát triển!",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-read-25",
+          "no": 23,
+          "text": "In the e-mail, the word “trick” in paragraph 1, line 4, is closest in meaning to",
+          "options": {
+            "A": "visual illusion",
+            "B": "special skill",
+            "C": "false statement",
+            "D": "amusing action"
+          },
+          "answer": "B",
+          "explain": "“You have all mastered the trick of coming up with catchy titles” → trick = bí quyết, kỹ năng đặc biệt (special skill).",
+          "passage": {
+            "text": "MEMORANDUM\n\nFrom: Megan Hill, Employee Affairs\nTo: All Andovar Supply Ltd. staff\n\nGood news! The budget department reviewed our funding request for a monthly company newsletter, and their response was positive. Though each issue will be made public via our Web site, our main focus will be on internal news not marketing. I am now forming a Planning Committee for the newsletter; see me if you would like to join.\n\nBut first we need a title for the publication. Please submit your ideas for a title no later than June 7th. My committee will then make a shortlist of suggestions, and the winning title will be chosen by a company-wide vote.\n\n———\n\nFrom: Megan Hill (meg-hill@andovarsupplyltd via group-send.com)\nSubject: Shortlist\nDate: June 21\n\nDear All,\n\nI apologize for not compiling our shortlist of newsletter titles sooner. The entire sales team was attending a 3-day conference around deadline time, so my committee allowed them to e-mail title ideas a few days late. We got many great suggestions. You have all mastered the trick of coming up with catchy titles for a publication!\n\nHere is the shortlist of title suggestions to choose from:\nTitle — Submitted by\nIn Action — Dina Augustine\nCommunity Chat — Jenna Nguyen\nMonthly Mentor — Ray Morton\nAndovar Connections — Ismael Gomez\n\nA vote to choose the best title will be held via company e-mail on the 28th. Many thanks again for the submissions.\n\n———\n\nCommunity Chat    Volume 1, Issue 1\n\nWelcome to the first issue of Community Chat, our monthly company newsletter. Our goal is to keep you informed on all the great things the Andovar Supply Ltd. family is up to. Throughout the year, we will bring you stories and updates from our headquarters in Toronto and our branch offices in Mexico, the UK, and Poland. We always welcome story ideas for upcoming issues. Let's support each other and grow together!"
+          },
+          "vi": "BẢN GHI NHỚ\n\nTừ: Megan Hill, Phòng Công tác nhân viên\nĐến: Toàn thể nhân viên Andovar Supply Ltd.\n\nTin vui! Phòng ngân sách đã xem xét đề nghị cấp kinh phí cho bản tin hằng tháng của công ty, và họ đã đồng ý. Dù mỗi số sẽ được đăng công khai trên Web site, trọng tâm chính của chúng ta là tin tức nội bộ chứ không phải tiếp thị. Tôi đang thành lập Ban kế hoạch cho bản tin; ai muốn tham gia hãy gặp tôi.\n\nNhưng trước hết chúng ta cần một cái tên cho ấn phẩm. Vui lòng gửi ý tưởng đặt tên chậm nhất ngày 7 tháng 6. Ban của tôi sẽ lập danh sách rút gọn các đề xuất, và tên thắng cuộc sẽ được chọn qua bỏ phiếu toàn công ty.\n\n———\n\nTừ: Megan Hill\nTiêu đề: Danh sách rút gọn\nNgày: 21 tháng 6\n\nChào mọi người,\n\nTôi xin lỗi vì đã không tổng hợp danh sách rút gọn tên bản tin sớm hơn. Cả đội kinh doanh dự một hội nghị 3 ngày đúng vào thời điểm hết hạn, nên ban của tôi cho phép họ gửi e-mail ý tưởng muộn vài ngày. Chúng tôi nhận được rất nhiều gợi ý hay. Mọi người đều đã nắm vững bí quyết nghĩ ra những cái tên hấp dẫn cho một ấn phẩm!\n\nĐây là danh sách rút gọn các tên được đề xuất để lựa chọn:\nTên — Người đề xuất\nIn Action — Dina Augustine\nCommunity Chat — Jenna Nguyen\nMonthly Mentor — Ray Morton\nAndovar Connections — Ismael Gomez\n\nCuộc bỏ phiếu chọn tên hay nhất sẽ diễn ra qua e-mail công ty vào ngày 28. Một lần nữa cảm ơn mọi người đã gửi đề xuất.\n\n———\n\nCommunity Chat    Tập 1, Số 1\n\nChào mừng đến với số đầu tiên của Community Chat, bản tin hằng tháng của công ty chúng ta. Mục tiêu của chúng tôi là giúp bạn cập nhật mọi điều tuyệt vời mà đại gia đình Andovar Supply Ltd. đang làm. Trong suốt năm, chúng tôi sẽ mang đến cho bạn những câu chuyện và tin tức mới từ trụ sở chính ở Toronto và các văn phòng chi nhánh ở Mexico, Anh và Ba Lan. Chúng tôi luôn chào đón ý tưởng bài viết cho các số sắp tới. Hãy cùng hỗ trợ nhau và cùng phát triển!",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-read-26",
+          "no": 24,
+          "text": "Whose title was chosen for the newsletter?",
+          "options": {
+            "A": "Dina Augustine's",
+            "B": "Jenna Nguyen's",
+            "C": "Ray Morton's",
+            "D": "Ismael Gomez's"
+          },
+          "answer": "B",
+          "explain": "Bài báo: “Welcome to the first issue of Community Chat”. Danh sách: “Community Chat — Jenna Nguyen” → tên của Jenna Nguyen được chọn.",
+          "passage": {
+            "text": "MEMORANDUM\n\nFrom: Megan Hill, Employee Affairs\nTo: All Andovar Supply Ltd. staff\n\nGood news! The budget department reviewed our funding request for a monthly company newsletter, and their response was positive. Though each issue will be made public via our Web site, our main focus will be on internal news not marketing. I am now forming a Planning Committee for the newsletter; see me if you would like to join.\n\nBut first we need a title for the publication. Please submit your ideas for a title no later than June 7th. My committee will then make a shortlist of suggestions, and the winning title will be chosen by a company-wide vote.\n\n———\n\nFrom: Megan Hill (meg-hill@andovarsupplyltd via group-send.com)\nSubject: Shortlist\nDate: June 21\n\nDear All,\n\nI apologize for not compiling our shortlist of newsletter titles sooner. The entire sales team was attending a 3-day conference around deadline time, so my committee allowed them to e-mail title ideas a few days late. We got many great suggestions. You have all mastered the trick of coming up with catchy titles for a publication!\n\nHere is the shortlist of title suggestions to choose from:\nTitle — Submitted by\nIn Action — Dina Augustine\nCommunity Chat — Jenna Nguyen\nMonthly Mentor — Ray Morton\nAndovar Connections — Ismael Gomez\n\nA vote to choose the best title will be held via company e-mail on the 28th. Many thanks again for the submissions.\n\n———\n\nCommunity Chat    Volume 1, Issue 1\n\nWelcome to the first issue of Community Chat, our monthly company newsletter. Our goal is to keep you informed on all the great things the Andovar Supply Ltd. family is up to. Throughout the year, we will bring you stories and updates from our headquarters in Toronto and our branch offices in Mexico, the UK, and Poland. We always welcome story ideas for upcoming issues. Let's support each other and grow together!"
+          },
+          "vi": "BẢN GHI NHỚ\n\nTừ: Megan Hill, Phòng Công tác nhân viên\nĐến: Toàn thể nhân viên Andovar Supply Ltd.\n\nTin vui! Phòng ngân sách đã xem xét đề nghị cấp kinh phí cho bản tin hằng tháng của công ty, và họ đã đồng ý. Dù mỗi số sẽ được đăng công khai trên Web site, trọng tâm chính của chúng ta là tin tức nội bộ chứ không phải tiếp thị. Tôi đang thành lập Ban kế hoạch cho bản tin; ai muốn tham gia hãy gặp tôi.\n\nNhưng trước hết chúng ta cần một cái tên cho ấn phẩm. Vui lòng gửi ý tưởng đặt tên chậm nhất ngày 7 tháng 6. Ban của tôi sẽ lập danh sách rút gọn các đề xuất, và tên thắng cuộc sẽ được chọn qua bỏ phiếu toàn công ty.\n\n———\n\nTừ: Megan Hill\nTiêu đề: Danh sách rút gọn\nNgày: 21 tháng 6\n\nChào mọi người,\n\nTôi xin lỗi vì đã không tổng hợp danh sách rút gọn tên bản tin sớm hơn. Cả đội kinh doanh dự một hội nghị 3 ngày đúng vào thời điểm hết hạn, nên ban của tôi cho phép họ gửi e-mail ý tưởng muộn vài ngày. Chúng tôi nhận được rất nhiều gợi ý hay. Mọi người đều đã nắm vững bí quyết nghĩ ra những cái tên hấp dẫn cho một ấn phẩm!\n\nĐây là danh sách rút gọn các tên được đề xuất để lựa chọn:\nTên — Người đề xuất\nIn Action — Dina Augustine\nCommunity Chat — Jenna Nguyen\nMonthly Mentor — Ray Morton\nAndovar Connections — Ismael Gomez\n\nCuộc bỏ phiếu chọn tên hay nhất sẽ diễn ra qua e-mail công ty vào ngày 28. Một lần nữa cảm ơn mọi người đã gửi đề xuất.\n\n———\n\nCommunity Chat    Tập 1, Số 1\n\nChào mừng đến với số đầu tiên của Community Chat, bản tin hằng tháng của công ty chúng ta. Mục tiêu của chúng tôi là giúp bạn cập nhật mọi điều tuyệt vời mà đại gia đình Andovar Supply Ltd. đang làm. Trong suốt năm, chúng tôi sẽ mang đến cho bạn những câu chuyện và tin tức mới từ trụ sở chính ở Toronto và các văn phòng chi nhánh ở Mexico, Anh và Ba Lan. Chúng tôi luôn chào đón ý tưởng bài viết cho các số sắp tới. Hãy cùng hỗ trợ nhau và cùng phát triển!",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-read-27",
+          "no": 25,
+          "text": "What is indicated about Andovar Supply Ltd.?",
+          "options": {
+            "A": "It recently surpassed sales expectations.",
+            "B": "It will soon be sold to another company.",
+            "C": "It has international branch offices.",
+            "D": "It plans to move its headquarters."
+          },
+          "answer": "C",
+          "explain": "“our headquarters in Toronto and our branch offices in Mexico, the UK, and Poland” → công ty có chi nhánh ở nước ngoài.",
+          "passage": {
+            "text": "MEMORANDUM\n\nFrom: Megan Hill, Employee Affairs\nTo: All Andovar Supply Ltd. staff\n\nGood news! The budget department reviewed our funding request for a monthly company newsletter, and their response was positive. Though each issue will be made public via our Web site, our main focus will be on internal news not marketing. I am now forming a Planning Committee for the newsletter; see me if you would like to join.\n\nBut first we need a title for the publication. Please submit your ideas for a title no later than June 7th. My committee will then make a shortlist of suggestions, and the winning title will be chosen by a company-wide vote.\n\n———\n\nFrom: Megan Hill (meg-hill@andovarsupplyltd via group-send.com)\nSubject: Shortlist\nDate: June 21\n\nDear All,\n\nI apologize for not compiling our shortlist of newsletter titles sooner. The entire sales team was attending a 3-day conference around deadline time, so my committee allowed them to e-mail title ideas a few days late. We got many great suggestions. You have all mastered the trick of coming up with catchy titles for a publication!\n\nHere is the shortlist of title suggestions to choose from:\nTitle — Submitted by\nIn Action — Dina Augustine\nCommunity Chat — Jenna Nguyen\nMonthly Mentor — Ray Morton\nAndovar Connections — Ismael Gomez\n\nA vote to choose the best title will be held via company e-mail on the 28th. Many thanks again for the submissions.\n\n———\n\nCommunity Chat    Volume 1, Issue 1\n\nWelcome to the first issue of Community Chat, our monthly company newsletter. Our goal is to keep you informed on all the great things the Andovar Supply Ltd. family is up to. Throughout the year, we will bring you stories and updates from our headquarters in Toronto and our branch offices in Mexico, the UK, and Poland. We always welcome story ideas for upcoming issues. Let's support each other and grow together!"
+          },
+          "vi": "BẢN GHI NHỚ\n\nTừ: Megan Hill, Phòng Công tác nhân viên\nĐến: Toàn thể nhân viên Andovar Supply Ltd.\n\nTin vui! Phòng ngân sách đã xem xét đề nghị cấp kinh phí cho bản tin hằng tháng của công ty, và họ đã đồng ý. Dù mỗi số sẽ được đăng công khai trên Web site, trọng tâm chính của chúng ta là tin tức nội bộ chứ không phải tiếp thị. Tôi đang thành lập Ban kế hoạch cho bản tin; ai muốn tham gia hãy gặp tôi.\n\nNhưng trước hết chúng ta cần một cái tên cho ấn phẩm. Vui lòng gửi ý tưởng đặt tên chậm nhất ngày 7 tháng 6. Ban của tôi sẽ lập danh sách rút gọn các đề xuất, và tên thắng cuộc sẽ được chọn qua bỏ phiếu toàn công ty.\n\n———\n\nTừ: Megan Hill\nTiêu đề: Danh sách rút gọn\nNgày: 21 tháng 6\n\nChào mọi người,\n\nTôi xin lỗi vì đã không tổng hợp danh sách rút gọn tên bản tin sớm hơn. Cả đội kinh doanh dự một hội nghị 3 ngày đúng vào thời điểm hết hạn, nên ban của tôi cho phép họ gửi e-mail ý tưởng muộn vài ngày. Chúng tôi nhận được rất nhiều gợi ý hay. Mọi người đều đã nắm vững bí quyết nghĩ ra những cái tên hấp dẫn cho một ấn phẩm!\n\nĐây là danh sách rút gọn các tên được đề xuất để lựa chọn:\nTên — Người đề xuất\nIn Action — Dina Augustine\nCommunity Chat — Jenna Nguyen\nMonthly Mentor — Ray Morton\nAndovar Connections — Ismael Gomez\n\nCuộc bỏ phiếu chọn tên hay nhất sẽ diễn ra qua e-mail công ty vào ngày 28. Một lần nữa cảm ơn mọi người đã gửi đề xuất.\n\n———\n\nCommunity Chat    Tập 1, Số 1\n\nChào mừng đến với số đầu tiên của Community Chat, bản tin hằng tháng của công ty chúng ta. Mục tiêu của chúng tôi là giúp bạn cập nhật mọi điều tuyệt vời mà đại gia đình Andovar Supply Ltd. đang làm. Trong suốt năm, chúng tôi sẽ mang đến cho bạn những câu chuyện và tin tức mới từ trụ sở chính ở Toronto và các văn phòng chi nhánh ở Mexico, Anh và Ba Lan. Chúng tôi luôn chào đón ý tưởng bài viết cho các số sắp tới. Hãy cùng hỗ trợ nhau và cùng phát triển!",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d27-read7",
+      "code": "read7",
+      "part": 7,
+      "kind": "choice",
+      "title": "Part 7 — Session 3 Unit 3: Waikiki Orchid Hotel notice, e-mail and comment form",
+      "subtitle": "Translate the passage, choose an answer, and find the supporting evidence.",
+      "sourceDocument": "D18 S3 UNIT3.pdf",
+      "sourcePages": [
+        12,
+        13
+      ],
+      "questions": [
+        {
+          "id": "d27-read-28",
+          "no": 26,
+          "text": "What activity can be customized?",
+          "options": {
+            "A": "Monday's activity",
+            "B": "Tuesday's activity",
+            "C": "Wednesday's activity",
+            "D": "Thursday's activity"
+          },
+          "answer": "D",
+          "explain": "Thứ Năm (lớp nấu ăn): “Lesson can be tailored to include vegetarian recipes only” → tailored = có thể điều chỉnh theo yêu cầu.",
+          "passage": {
+            "text": "Waikiki Orchid Hotel\nScheduled guest activities in February\nAll activities begin at 10:00 A.M. at the Guest Services desk in the lobby.\n\nActivity and instructor/guide | Description\nEvery Monday — Surfing lesson — Conducted by Kekoa Kalena | Learn to surf the waves of Waikiki. Must be a good swimmer. $50 per person. Participants must be at least 12 years old.\nEvery Tuesday — Hawaiian flower crafts — Conducted by Jessica Agbayani | Your instructor will guide you in the making of a lei: a beautiful Hawaiian flower garland or necklace. All supplies included. $10 per person.\nEvery Wednesday — History tour — Conducted by Lani Okimoto | In this 90-minute walking tour, participants will learn the history of Waikiki. No charge.\nEvery Thursday — Hawaiian cookery class — Conducted by head chef Sarah Wang | Learn how to cook traditional local Hawaiian dishes. (Lesson can be tailored to include vegetarian recipes only.) Participants must be at least 12 years old. $20 per person.\n\nGo to the Guest Services desk for further information and to sign up.\n\n———\n\nTo: Guest Services Staff <gsstaff@waikikiorchidhotel.com>\nFrom: Ji-Min Choi <jmchoi@waikikiorchidhotel.com>\nDate: February 7\nSubject: Update\n\nHi all,\n\nI need to update this month's program of guest activities. Jessica Agbayani and Sarah Wang will be away February 10–16. I will lead Jessica's activities and Tom Anaya will lead Sarah's. Everything will return to normal on February 17, when Jessica and Sarah both return.\n\nSincerely,\n\nJi-Min Choi\nGuest Services Director, Waikiki Orchid Hotel\n\n———\n\nhttps://www.waikikiorchidhotel.com/guest_comments\nWaikiki Orchid Hotel\n\nComments:\nMy family and I had a pleasurable stay at your hotel. We enjoyed the activities you had scheduled and I would like to give my compliments to all the instructors. I had to skip the activity led by Ms. Okimoto, but my family told me they learned a lot from her. My daughter and I truly enjoyed learning how to make flower garlands, and my husband has already made some of the dishes he learned how to make in Mr. Anaya's class. Finally, my son and daughter both had great fun with Mr. Kalena. They are looking forward to putting his lessons to use when we travel on holiday to Morocco next year.\n\nName: Elina Toivanen    Today's date: 3 March\nNumber of guests: 4    Date of stay: 10-16 February"
+          },
+          "vi": "Khách sạn Waikiki Orchid\nCác hoạt động dành cho khách trong tháng Hai\nTất cả hoạt động bắt đầu lúc 10 giờ sáng tại quầy Dịch vụ khách hàng ở sảnh.\n\nHoạt động và người hướng dẫn | Mô tả\nThứ Hai hằng tuần — Học lướt sóng — Kekoa Kalena phụ trách | Học lướt những con sóng ở Waikiki. Phải bơi giỏi. 50 đô la mỗi người. Người tham gia phải từ 12 tuổi trở lên.\nThứ Ba hằng tuần — Làm đồ thủ công từ hoa Hawaii — Jessica Agbayani phụ trách | Người hướng dẫn sẽ chỉ bạn làm một chiếc lei: vòng hoa đeo cổ Hawaii xinh đẹp. Đã bao gồm mọi vật liệu. 10 đô la mỗi người.\nThứ Tư hằng tuần — Tham quan lịch sử — Lani Okimoto phụ trách | Trong chuyến đi bộ 90 phút này, người tham gia sẽ tìm hiểu lịch sử Waikiki. Miễn phí.\nThứ Năm hằng tuần — Lớp nấu ăn Hawaii — Bếp trưởng Sarah Wang phụ trách | Học nấu các món truyền thống địa phương của Hawaii. (Buổi học có thể điều chỉnh để chỉ gồm các món chay.) Người tham gia phải từ 12 tuổi trở lên. 20 đô la mỗi người.\n\nHãy đến quầy Dịch vụ khách hàng để biết thêm thông tin và đăng ký.\n\n———\n\nĐến: Nhân viên Dịch vụ khách hàng\nTừ: Ji-Min Choi\nNgày: 7 tháng 2\nTiêu đề: Cập nhật\n\nChào mọi người,\n\nTôi cần cập nhật chương trình hoạt động cho khách trong tháng này. Jessica Agbayani và Sarah Wang sẽ vắng mặt từ ngày 10 đến 16 tháng 2. Tôi sẽ phụ trách các hoạt động của Jessica và Tom Anaya sẽ phụ trách hoạt động của Sarah. Mọi thứ sẽ trở lại bình thường vào ngày 17 tháng 2, khi cả Jessica và Sarah quay lại.\n\nTrân trọng,\n\nJi-Min Choi\nGiám đốc Dịch vụ khách hàng, Khách sạn Waikiki Orchid\n\n———\n\nKhách sạn Waikiki Orchid — Ý kiến khách hàng\n\nÝ kiến:\nGia đình tôi đã có kỳ nghỉ rất vui ở khách sạn. Chúng tôi thích các hoạt động khách sạn tổ chức và tôi muốn gửi lời khen tới tất cả người hướng dẫn. Tôi phải bỏ lỡ hoạt động do cô Okimoto dẫn, nhưng gia đình kể rằng họ đã học được rất nhiều từ cô ấy. Con gái tôi và tôi thực sự thích học làm vòng hoa, còn chồng tôi đã nấu lại vài món anh ấy học được trong lớp của anh Anaya. Cuối cùng, con trai và con gái tôi đều rất vui khi học với anh Kalena. Các con mong được áp dụng những bài học của anh ấy khi gia đình đi nghỉ ở Morocco vào năm sau.\n\nTên: Elina Toivanen    Ngày viết: 3 tháng 3\nSố khách: 4    Thời gian lưu trú: 10–16 tháng 2",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-read-29",
+          "no": 27,
+          "text": "What is the purpose of the e-mail?",
+          "options": {
+            "A": "To introduce two new employees",
+            "B": "To respond to a guest inquiry",
+            "C": "To make changes to a schedule",
+            "D": "To arrange training courses for staff"
+          },
+          "answer": "C",
+          "explain": "“I need to update this month's program of guest activities … I will lead Jessica's activities and Tom Anaya will lead Sarah's” → thay đổi lịch phụ trách hoạt động.",
+          "passage": {
+            "text": "Waikiki Orchid Hotel\nScheduled guest activities in February\nAll activities begin at 10:00 A.M. at the Guest Services desk in the lobby.\n\nActivity and instructor/guide | Description\nEvery Monday — Surfing lesson — Conducted by Kekoa Kalena | Learn to surf the waves of Waikiki. Must be a good swimmer. $50 per person. Participants must be at least 12 years old.\nEvery Tuesday — Hawaiian flower crafts — Conducted by Jessica Agbayani | Your instructor will guide you in the making of a lei: a beautiful Hawaiian flower garland or necklace. All supplies included. $10 per person.\nEvery Wednesday — History tour — Conducted by Lani Okimoto | In this 90-minute walking tour, participants will learn the history of Waikiki. No charge.\nEvery Thursday — Hawaiian cookery class — Conducted by head chef Sarah Wang | Learn how to cook traditional local Hawaiian dishes. (Lesson can be tailored to include vegetarian recipes only.) Participants must be at least 12 years old. $20 per person.\n\nGo to the Guest Services desk for further information and to sign up.\n\n———\n\nTo: Guest Services Staff <gsstaff@waikikiorchidhotel.com>\nFrom: Ji-Min Choi <jmchoi@waikikiorchidhotel.com>\nDate: February 7\nSubject: Update\n\nHi all,\n\nI need to update this month's program of guest activities. Jessica Agbayani and Sarah Wang will be away February 10–16. I will lead Jessica's activities and Tom Anaya will lead Sarah's. Everything will return to normal on February 17, when Jessica and Sarah both return.\n\nSincerely,\n\nJi-Min Choi\nGuest Services Director, Waikiki Orchid Hotel\n\n———\n\nhttps://www.waikikiorchidhotel.com/guest_comments\nWaikiki Orchid Hotel\n\nComments:\nMy family and I had a pleasurable stay at your hotel. We enjoyed the activities you had scheduled and I would like to give my compliments to all the instructors. I had to skip the activity led by Ms. Okimoto, but my family told me they learned a lot from her. My daughter and I truly enjoyed learning how to make flower garlands, and my husband has already made some of the dishes he learned how to make in Mr. Anaya's class. Finally, my son and daughter both had great fun with Mr. Kalena. They are looking forward to putting his lessons to use when we travel on holiday to Morocco next year.\n\nName: Elina Toivanen    Today's date: 3 March\nNumber of guests: 4    Date of stay: 10-16 February"
+          },
+          "vi": "Khách sạn Waikiki Orchid\nCác hoạt động dành cho khách trong tháng Hai\nTất cả hoạt động bắt đầu lúc 10 giờ sáng tại quầy Dịch vụ khách hàng ở sảnh.\n\nHoạt động và người hướng dẫn | Mô tả\nThứ Hai hằng tuần — Học lướt sóng — Kekoa Kalena phụ trách | Học lướt những con sóng ở Waikiki. Phải bơi giỏi. 50 đô la mỗi người. Người tham gia phải từ 12 tuổi trở lên.\nThứ Ba hằng tuần — Làm đồ thủ công từ hoa Hawaii — Jessica Agbayani phụ trách | Người hướng dẫn sẽ chỉ bạn làm một chiếc lei: vòng hoa đeo cổ Hawaii xinh đẹp. Đã bao gồm mọi vật liệu. 10 đô la mỗi người.\nThứ Tư hằng tuần — Tham quan lịch sử — Lani Okimoto phụ trách | Trong chuyến đi bộ 90 phút này, người tham gia sẽ tìm hiểu lịch sử Waikiki. Miễn phí.\nThứ Năm hằng tuần — Lớp nấu ăn Hawaii — Bếp trưởng Sarah Wang phụ trách | Học nấu các món truyền thống địa phương của Hawaii. (Buổi học có thể điều chỉnh để chỉ gồm các món chay.) Người tham gia phải từ 12 tuổi trở lên. 20 đô la mỗi người.\n\nHãy đến quầy Dịch vụ khách hàng để biết thêm thông tin và đăng ký.\n\n———\n\nĐến: Nhân viên Dịch vụ khách hàng\nTừ: Ji-Min Choi\nNgày: 7 tháng 2\nTiêu đề: Cập nhật\n\nChào mọi người,\n\nTôi cần cập nhật chương trình hoạt động cho khách trong tháng này. Jessica Agbayani và Sarah Wang sẽ vắng mặt từ ngày 10 đến 16 tháng 2. Tôi sẽ phụ trách các hoạt động của Jessica và Tom Anaya sẽ phụ trách hoạt động của Sarah. Mọi thứ sẽ trở lại bình thường vào ngày 17 tháng 2, khi cả Jessica và Sarah quay lại.\n\nTrân trọng,\n\nJi-Min Choi\nGiám đốc Dịch vụ khách hàng, Khách sạn Waikiki Orchid\n\n———\n\nKhách sạn Waikiki Orchid — Ý kiến khách hàng\n\nÝ kiến:\nGia đình tôi đã có kỳ nghỉ rất vui ở khách sạn. Chúng tôi thích các hoạt động khách sạn tổ chức và tôi muốn gửi lời khen tới tất cả người hướng dẫn. Tôi phải bỏ lỡ hoạt động do cô Okimoto dẫn, nhưng gia đình kể rằng họ đã học được rất nhiều từ cô ấy. Con gái tôi và tôi thực sự thích học làm vòng hoa, còn chồng tôi đã nấu lại vài món anh ấy học được trong lớp của anh Anaya. Cuối cùng, con trai và con gái tôi đều rất vui khi học với anh Kalena. Các con mong được áp dụng những bài học của anh ấy khi gia đình đi nghỉ ở Morocco vào năm sau.\n\nTên: Elina Toivanen    Ngày viết: 3 tháng 3\nSố khách: 4    Thời gian lưu trú: 10–16 tháng 2",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-read-30",
+          "no": 28,
+          "text": "In the comment form, the word “skip” in paragraph 1, line 3, is closest in meaning to",
+          "options": {
+            "A": "jump",
+            "B": "miss",
+            "C": "pay for",
+            "D": "look over"
+          },
+          "answer": "B",
+          "explain": "“I had to skip the activity led by Ms. Okimoto, but my family told me they learned a lot from her” → skip = bỏ lỡ, không tham gia (miss).",
+          "passage": {
+            "text": "Waikiki Orchid Hotel\nScheduled guest activities in February\nAll activities begin at 10:00 A.M. at the Guest Services desk in the lobby.\n\nActivity and instructor/guide | Description\nEvery Monday — Surfing lesson — Conducted by Kekoa Kalena | Learn to surf the waves of Waikiki. Must be a good swimmer. $50 per person. Participants must be at least 12 years old.\nEvery Tuesday — Hawaiian flower crafts — Conducted by Jessica Agbayani | Your instructor will guide you in the making of a lei: a beautiful Hawaiian flower garland or necklace. All supplies included. $10 per person.\nEvery Wednesday — History tour — Conducted by Lani Okimoto | In this 90-minute walking tour, participants will learn the history of Waikiki. No charge.\nEvery Thursday — Hawaiian cookery class — Conducted by head chef Sarah Wang | Learn how to cook traditional local Hawaiian dishes. (Lesson can be tailored to include vegetarian recipes only.) Participants must be at least 12 years old. $20 per person.\n\nGo to the Guest Services desk for further information and to sign up.\n\n———\n\nTo: Guest Services Staff <gsstaff@waikikiorchidhotel.com>\nFrom: Ji-Min Choi <jmchoi@waikikiorchidhotel.com>\nDate: February 7\nSubject: Update\n\nHi all,\n\nI need to update this month's program of guest activities. Jessica Agbayani and Sarah Wang will be away February 10–16. I will lead Jessica's activities and Tom Anaya will lead Sarah's. Everything will return to normal on February 17, when Jessica and Sarah both return.\n\nSincerely,\n\nJi-Min Choi\nGuest Services Director, Waikiki Orchid Hotel\n\n———\n\nhttps://www.waikikiorchidhotel.com/guest_comments\nWaikiki Orchid Hotel\n\nComments:\nMy family and I had a pleasurable stay at your hotel. We enjoyed the activities you had scheduled and I would like to give my compliments to all the instructors. I had to skip the activity led by Ms. Okimoto, but my family told me they learned a lot from her. My daughter and I truly enjoyed learning how to make flower garlands, and my husband has already made some of the dishes he learned how to make in Mr. Anaya's class. Finally, my son and daughter both had great fun with Mr. Kalena. They are looking forward to putting his lessons to use when we travel on holiday to Morocco next year.\n\nName: Elina Toivanen    Today's date: 3 March\nNumber of guests: 4    Date of stay: 10-16 February"
+          },
+          "vi": "Khách sạn Waikiki Orchid\nCác hoạt động dành cho khách trong tháng Hai\nTất cả hoạt động bắt đầu lúc 10 giờ sáng tại quầy Dịch vụ khách hàng ở sảnh.\n\nHoạt động và người hướng dẫn | Mô tả\nThứ Hai hằng tuần — Học lướt sóng — Kekoa Kalena phụ trách | Học lướt những con sóng ở Waikiki. Phải bơi giỏi. 50 đô la mỗi người. Người tham gia phải từ 12 tuổi trở lên.\nThứ Ba hằng tuần — Làm đồ thủ công từ hoa Hawaii — Jessica Agbayani phụ trách | Người hướng dẫn sẽ chỉ bạn làm một chiếc lei: vòng hoa đeo cổ Hawaii xinh đẹp. Đã bao gồm mọi vật liệu. 10 đô la mỗi người.\nThứ Tư hằng tuần — Tham quan lịch sử — Lani Okimoto phụ trách | Trong chuyến đi bộ 90 phút này, người tham gia sẽ tìm hiểu lịch sử Waikiki. Miễn phí.\nThứ Năm hằng tuần — Lớp nấu ăn Hawaii — Bếp trưởng Sarah Wang phụ trách | Học nấu các món truyền thống địa phương của Hawaii. (Buổi học có thể điều chỉnh để chỉ gồm các món chay.) Người tham gia phải từ 12 tuổi trở lên. 20 đô la mỗi người.\n\nHãy đến quầy Dịch vụ khách hàng để biết thêm thông tin và đăng ký.\n\n———\n\nĐến: Nhân viên Dịch vụ khách hàng\nTừ: Ji-Min Choi\nNgày: 7 tháng 2\nTiêu đề: Cập nhật\n\nChào mọi người,\n\nTôi cần cập nhật chương trình hoạt động cho khách trong tháng này. Jessica Agbayani và Sarah Wang sẽ vắng mặt từ ngày 10 đến 16 tháng 2. Tôi sẽ phụ trách các hoạt động của Jessica và Tom Anaya sẽ phụ trách hoạt động của Sarah. Mọi thứ sẽ trở lại bình thường vào ngày 17 tháng 2, khi cả Jessica và Sarah quay lại.\n\nTrân trọng,\n\nJi-Min Choi\nGiám đốc Dịch vụ khách hàng, Khách sạn Waikiki Orchid\n\n———\n\nKhách sạn Waikiki Orchid — Ý kiến khách hàng\n\nÝ kiến:\nGia đình tôi đã có kỳ nghỉ rất vui ở khách sạn. Chúng tôi thích các hoạt động khách sạn tổ chức và tôi muốn gửi lời khen tới tất cả người hướng dẫn. Tôi phải bỏ lỡ hoạt động do cô Okimoto dẫn, nhưng gia đình kể rằng họ đã học được rất nhiều từ cô ấy. Con gái tôi và tôi thực sự thích học làm vòng hoa, còn chồng tôi đã nấu lại vài món anh ấy học được trong lớp của anh Anaya. Cuối cùng, con trai và con gái tôi đều rất vui khi học với anh Kalena. Các con mong được áp dụng những bài học của anh ấy khi gia đình đi nghỉ ở Morocco vào năm sau.\n\nTên: Elina Toivanen    Ngày viết: 3 tháng 3\nSố khách: 4    Thời gian lưu trú: 10–16 tháng 2",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-read-31",
+          "no": 29,
+          "text": "Who taught the course enjoyed by Ms. Toivanen and her daughter?",
+          "options": {
+            "A": "Ms. Agbayani",
+            "B": "Ms. Choi",
+            "C": "Ms. Okimoto",
+            "D": "Ms. Wang"
+          },
+          "answer": "B",
+          "explain": "Hai mẹ con thích “learning how to make flower garlands” = lớp thủ công hoa của Jessica Agbayani. Nhưng họ ở từ 10–16/2, đúng lúc e-mail báo “I will lead Jessica's activities” (Ji-Min Choi) → người dạy là bà Choi.",
+          "passage": {
+            "text": "Waikiki Orchid Hotel\nScheduled guest activities in February\nAll activities begin at 10:00 A.M. at the Guest Services desk in the lobby.\n\nActivity and instructor/guide | Description\nEvery Monday — Surfing lesson — Conducted by Kekoa Kalena | Learn to surf the waves of Waikiki. Must be a good swimmer. $50 per person. Participants must be at least 12 years old.\nEvery Tuesday — Hawaiian flower crafts — Conducted by Jessica Agbayani | Your instructor will guide you in the making of a lei: a beautiful Hawaiian flower garland or necklace. All supplies included. $10 per person.\nEvery Wednesday — History tour — Conducted by Lani Okimoto | In this 90-minute walking tour, participants will learn the history of Waikiki. No charge.\nEvery Thursday — Hawaiian cookery class — Conducted by head chef Sarah Wang | Learn how to cook traditional local Hawaiian dishes. (Lesson can be tailored to include vegetarian recipes only.) Participants must be at least 12 years old. $20 per person.\n\nGo to the Guest Services desk for further information and to sign up.\n\n———\n\nTo: Guest Services Staff <gsstaff@waikikiorchidhotel.com>\nFrom: Ji-Min Choi <jmchoi@waikikiorchidhotel.com>\nDate: February 7\nSubject: Update\n\nHi all,\n\nI need to update this month's program of guest activities. Jessica Agbayani and Sarah Wang will be away February 10–16. I will lead Jessica's activities and Tom Anaya will lead Sarah's. Everything will return to normal on February 17, when Jessica and Sarah both return.\n\nSincerely,\n\nJi-Min Choi\nGuest Services Director, Waikiki Orchid Hotel\n\n———\n\nhttps://www.waikikiorchidhotel.com/guest_comments\nWaikiki Orchid Hotel\n\nComments:\nMy family and I had a pleasurable stay at your hotel. We enjoyed the activities you had scheduled and I would like to give my compliments to all the instructors. I had to skip the activity led by Ms. Okimoto, but my family told me they learned a lot from her. My daughter and I truly enjoyed learning how to make flower garlands, and my husband has already made some of the dishes he learned how to make in Mr. Anaya's class. Finally, my son and daughter both had great fun with Mr. Kalena. They are looking forward to putting his lessons to use when we travel on holiday to Morocco next year.\n\nName: Elina Toivanen    Today's date: 3 March\nNumber of guests: 4    Date of stay: 10-16 February"
+          },
+          "vi": "Khách sạn Waikiki Orchid\nCác hoạt động dành cho khách trong tháng Hai\nTất cả hoạt động bắt đầu lúc 10 giờ sáng tại quầy Dịch vụ khách hàng ở sảnh.\n\nHoạt động và người hướng dẫn | Mô tả\nThứ Hai hằng tuần — Học lướt sóng — Kekoa Kalena phụ trách | Học lướt những con sóng ở Waikiki. Phải bơi giỏi. 50 đô la mỗi người. Người tham gia phải từ 12 tuổi trở lên.\nThứ Ba hằng tuần — Làm đồ thủ công từ hoa Hawaii — Jessica Agbayani phụ trách | Người hướng dẫn sẽ chỉ bạn làm một chiếc lei: vòng hoa đeo cổ Hawaii xinh đẹp. Đã bao gồm mọi vật liệu. 10 đô la mỗi người.\nThứ Tư hằng tuần — Tham quan lịch sử — Lani Okimoto phụ trách | Trong chuyến đi bộ 90 phút này, người tham gia sẽ tìm hiểu lịch sử Waikiki. Miễn phí.\nThứ Năm hằng tuần — Lớp nấu ăn Hawaii — Bếp trưởng Sarah Wang phụ trách | Học nấu các món truyền thống địa phương của Hawaii. (Buổi học có thể điều chỉnh để chỉ gồm các món chay.) Người tham gia phải từ 12 tuổi trở lên. 20 đô la mỗi người.\n\nHãy đến quầy Dịch vụ khách hàng để biết thêm thông tin và đăng ký.\n\n———\n\nĐến: Nhân viên Dịch vụ khách hàng\nTừ: Ji-Min Choi\nNgày: 7 tháng 2\nTiêu đề: Cập nhật\n\nChào mọi người,\n\nTôi cần cập nhật chương trình hoạt động cho khách trong tháng này. Jessica Agbayani và Sarah Wang sẽ vắng mặt từ ngày 10 đến 16 tháng 2. Tôi sẽ phụ trách các hoạt động của Jessica và Tom Anaya sẽ phụ trách hoạt động của Sarah. Mọi thứ sẽ trở lại bình thường vào ngày 17 tháng 2, khi cả Jessica và Sarah quay lại.\n\nTrân trọng,\n\nJi-Min Choi\nGiám đốc Dịch vụ khách hàng, Khách sạn Waikiki Orchid\n\n———\n\nKhách sạn Waikiki Orchid — Ý kiến khách hàng\n\nÝ kiến:\nGia đình tôi đã có kỳ nghỉ rất vui ở khách sạn. Chúng tôi thích các hoạt động khách sạn tổ chức và tôi muốn gửi lời khen tới tất cả người hướng dẫn. Tôi phải bỏ lỡ hoạt động do cô Okimoto dẫn, nhưng gia đình kể rằng họ đã học được rất nhiều từ cô ấy. Con gái tôi và tôi thực sự thích học làm vòng hoa, còn chồng tôi đã nấu lại vài món anh ấy học được trong lớp của anh Anaya. Cuối cùng, con trai và con gái tôi đều rất vui khi học với anh Kalena. Các con mong được áp dụng những bài học của anh ấy khi gia đình đi nghỉ ở Morocco vào năm sau.\n\nTên: Elina Toivanen    Ngày viết: 3 tháng 3\nSố khách: 4    Thời gian lưu trú: 10–16 tháng 2",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-read-32",
+          "no": 30,
+          "text": "What are Ms. Toivanen's children planning to do in Morocco?",
+          "options": {
+            "A": "Go surfing",
+            "B": "Learn Moroccan crafts",
+            "C": "Take a tour",
+            "D": "Make Moroccan food"
+          },
+          "answer": "A",
+          "explain": "“my son and daughter both had great fun with Mr. Kalena. They are looking forward to putting his lessons to use when we travel on holiday to Morocco” và Kekoa Kalena dạy lướt sóng → các con định đi lướt sóng.",
+          "passage": {
+            "text": "Waikiki Orchid Hotel\nScheduled guest activities in February\nAll activities begin at 10:00 A.M. at the Guest Services desk in the lobby.\n\nActivity and instructor/guide | Description\nEvery Monday — Surfing lesson — Conducted by Kekoa Kalena | Learn to surf the waves of Waikiki. Must be a good swimmer. $50 per person. Participants must be at least 12 years old.\nEvery Tuesday — Hawaiian flower crafts — Conducted by Jessica Agbayani | Your instructor will guide you in the making of a lei: a beautiful Hawaiian flower garland or necklace. All supplies included. $10 per person.\nEvery Wednesday — History tour — Conducted by Lani Okimoto | In this 90-minute walking tour, participants will learn the history of Waikiki. No charge.\nEvery Thursday — Hawaiian cookery class — Conducted by head chef Sarah Wang | Learn how to cook traditional local Hawaiian dishes. (Lesson can be tailored to include vegetarian recipes only.) Participants must be at least 12 years old. $20 per person.\n\nGo to the Guest Services desk for further information and to sign up.\n\n———\n\nTo: Guest Services Staff <gsstaff@waikikiorchidhotel.com>\nFrom: Ji-Min Choi <jmchoi@waikikiorchidhotel.com>\nDate: February 7\nSubject: Update\n\nHi all,\n\nI need to update this month's program of guest activities. Jessica Agbayani and Sarah Wang will be away February 10–16. I will lead Jessica's activities and Tom Anaya will lead Sarah's. Everything will return to normal on February 17, when Jessica and Sarah both return.\n\nSincerely,\n\nJi-Min Choi\nGuest Services Director, Waikiki Orchid Hotel\n\n———\n\nhttps://www.waikikiorchidhotel.com/guest_comments\nWaikiki Orchid Hotel\n\nComments:\nMy family and I had a pleasurable stay at your hotel. We enjoyed the activities you had scheduled and I would like to give my compliments to all the instructors. I had to skip the activity led by Ms. Okimoto, but my family told me they learned a lot from her. My daughter and I truly enjoyed learning how to make flower garlands, and my husband has already made some of the dishes he learned how to make in Mr. Anaya's class. Finally, my son and daughter both had great fun with Mr. Kalena. They are looking forward to putting his lessons to use when we travel on holiday to Morocco next year.\n\nName: Elina Toivanen    Today's date: 3 March\nNumber of guests: 4    Date of stay: 10-16 February"
+          },
+          "vi": "Khách sạn Waikiki Orchid\nCác hoạt động dành cho khách trong tháng Hai\nTất cả hoạt động bắt đầu lúc 10 giờ sáng tại quầy Dịch vụ khách hàng ở sảnh.\n\nHoạt động và người hướng dẫn | Mô tả\nThứ Hai hằng tuần — Học lướt sóng — Kekoa Kalena phụ trách | Học lướt những con sóng ở Waikiki. Phải bơi giỏi. 50 đô la mỗi người. Người tham gia phải từ 12 tuổi trở lên.\nThứ Ba hằng tuần — Làm đồ thủ công từ hoa Hawaii — Jessica Agbayani phụ trách | Người hướng dẫn sẽ chỉ bạn làm một chiếc lei: vòng hoa đeo cổ Hawaii xinh đẹp. Đã bao gồm mọi vật liệu. 10 đô la mỗi người.\nThứ Tư hằng tuần — Tham quan lịch sử — Lani Okimoto phụ trách | Trong chuyến đi bộ 90 phút này, người tham gia sẽ tìm hiểu lịch sử Waikiki. Miễn phí.\nThứ Năm hằng tuần — Lớp nấu ăn Hawaii — Bếp trưởng Sarah Wang phụ trách | Học nấu các món truyền thống địa phương của Hawaii. (Buổi học có thể điều chỉnh để chỉ gồm các món chay.) Người tham gia phải từ 12 tuổi trở lên. 20 đô la mỗi người.\n\nHãy đến quầy Dịch vụ khách hàng để biết thêm thông tin và đăng ký.\n\n———\n\nĐến: Nhân viên Dịch vụ khách hàng\nTừ: Ji-Min Choi\nNgày: 7 tháng 2\nTiêu đề: Cập nhật\n\nChào mọi người,\n\nTôi cần cập nhật chương trình hoạt động cho khách trong tháng này. Jessica Agbayani và Sarah Wang sẽ vắng mặt từ ngày 10 đến 16 tháng 2. Tôi sẽ phụ trách các hoạt động của Jessica và Tom Anaya sẽ phụ trách hoạt động của Sarah. Mọi thứ sẽ trở lại bình thường vào ngày 17 tháng 2, khi cả Jessica và Sarah quay lại.\n\nTrân trọng,\n\nJi-Min Choi\nGiám đốc Dịch vụ khách hàng, Khách sạn Waikiki Orchid\n\n———\n\nKhách sạn Waikiki Orchid — Ý kiến khách hàng\n\nÝ kiến:\nGia đình tôi đã có kỳ nghỉ rất vui ở khách sạn. Chúng tôi thích các hoạt động khách sạn tổ chức và tôi muốn gửi lời khen tới tất cả người hướng dẫn. Tôi phải bỏ lỡ hoạt động do cô Okimoto dẫn, nhưng gia đình kể rằng họ đã học được rất nhiều từ cô ấy. Con gái tôi và tôi thực sự thích học làm vòng hoa, còn chồng tôi đã nấu lại vài món anh ấy học được trong lớp của anh Anaya. Cuối cùng, con trai và con gái tôi đều rất vui khi học với anh Kalena. Các con mong được áp dụng những bài học của anh ấy khi gia đình đi nghỉ ở Morocco vào năm sau.\n\nTên: Elina Toivanen    Ngày viết: 3 tháng 3\nSố khách: 4    Thời gian lưu trú: 10–16 tháng 2",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d27-read8",
+      "code": "read8",
+      "part": 7,
+      "kind": "choice",
+      "title": "Part 7 — Session 3 Unit 3: San Aldo University Press instructions, letter and text message",
+      "subtitle": "Translate the passage, choose an answer, and find the supporting evidence.",
+      "sourceDocument": "D18 S3 UNIT3.pdf",
+      "sourcePages": [
+        14,
+        15
+      ],
+      "questions": [
+        {
+          "id": "d27-read-33",
+          "no": 31,
+          "text": "According to the instructions, what must authors do?",
+          "options": {
+            "A": "Approve an editorial schedule",
+            "B": "Complete a checklist review",
+            "C": "Submit their final manuscript over the Internet",
+            "D": "Include all tables and charts in one file"
+          },
+          "answer": "C",
+          "explain": "“Please e-mail all these documents directly to your San Aldo University Press editor” → tác giả nộp bản thảo qua e-mail, tức là qua Internet. Bảng, biểu đồ phải lưu “as individual files” (D sai). Lưu ý: hướng dẫn cũng có “Review the author checklist”, nên (B) dễ gây nhầm; (B) chỉ lặp lại từ trong bài nên em chọn (C), cần đối chiếu đáp án lớp.",
+          "passage": {
+            "text": "Instructions for San Aldo University Press Authors\n\nSan Aldo University Press is pleased to be publishing your forthcoming book. Carefully follow these instructions for preparing and submitting your manuscript. Failure to do so may result in book production delays or increased production fees.\n\n• The text file of your manuscript should include all content from the title page to the list of references.\n• If applicable, save and supply digital artwork, tables, and charts as individual files.\n• If applicable, obtain signed permissions for digital artwork; permission forms can be obtained from www.saupress.sau.edu/author.\n• Review the author checklist, downloadable from www.saupress.sau.edu/author.\n\nPlease e-mail all these documents directly to your San Aldo University Press editor.\n\n———\n\nSan Aldo University Press\n130 Oceanside Way\nSan Aldo, California 95523\nsaupress.sau.edu\n\nJanuary 12\n\nKwon Tae-Hwan\n16 Yeonsan 4(sa)-dong\nYeonje-gu, Busan\nSouth Korea\n\nDear Dr. Kwon,\n\nYour coauthor just e-mailed the remainder of your permission forms to me, and I now have all materials needed to begin the production phase for The Economics of Simple Living. A production schedule is enclosed; we are still on track for a July release. Please review and make note of important dates that require action from you and your coauthor. In the meantime, should you have any editorial questions, please contact me, as usual.\n\nI look forward to your visit at the end of August, when we will have the kickoff of your promotional tour at San Aldo University's bookstore.\n\nBest regards,\n\nZahera Sadik\nEditor, Economics & Political Science\n650-555-0179 ext. 11\nzahera@saupress.sau.edu\n\n———\n\nFrom: Kwon Tae-Hwan\nReceived: February 20, 1:14 P.M.\nTo: Talia Burstein\n\nTalia, I shared our edits to the book jacket with Zahera and Eugene. They will e-mail the updated text for the book cover later today. We will need to provide immediate feedback, so keep checking your e-mail throughout the evening. Thanks."
+          },
+          "vi": "Hướng dẫn dành cho tác giả của Nhà xuất bản Đại học San Aldo\n\nNhà xuất bản Đại học San Aldo rất vui được xuất bản cuốn sách sắp ra mắt của bạn. Hãy làm theo cẩn thận các hướng dẫn sau khi chuẩn bị và nộp bản thảo. Nếu không làm đúng, việc sản xuất sách có thể bị chậm hoặc phí sản xuất có thể tăng.\n\n• Tệp văn bản của bản thảo phải gồm toàn bộ nội dung từ trang tên sách đến danh mục tài liệu tham khảo.\n• Nếu có, hãy lưu và gửi hình minh họa kỹ thuật số, bảng và biểu đồ thành từng tệp riêng.\n• Nếu có, hãy xin giấy phép có chữ ký cho hình minh họa kỹ thuật số; mẫu giấy phép có tại www.saupress.sau.edu/author.\n• Xem lại danh mục kiểm tra dành cho tác giả, tải tại www.saupress.sau.edu/author.\n\nVui lòng gửi e-mail tất cả các tài liệu này trực tiếp cho biên tập viên của bạn tại Nhà xuất bản Đại học San Aldo.\n\n———\n\nNhà xuất bản Đại học San Aldo\n130 Oceanside Way\nSan Aldo, California 95523\n\nNgày 12 tháng 1\n\nKwon Tae-Hwan\nBusan, Hàn Quốc\n\nThưa Tiến sĩ Kwon,\n\nĐồng tác giả của ông vừa gửi e-mail cho tôi phần còn lại của các mẫu giấy phép, và giờ tôi đã có đủ tài liệu để bắt đầu giai đoạn sản xuất cuốn The Economics of Simple Living. Kèm theo thư là lịch sản xuất; chúng ta vẫn đúng tiến độ để phát hành vào tháng 7. Vui lòng xem và ghi lại những ngày quan trọng cần ông và đồng tác giả xử lý. Trong thời gian này, nếu có câu hỏi gì về biên tập, xin cứ liên hệ với tôi như thường lệ.\n\nTôi mong được đón ông vào cuối tháng 8, khi chúng ta khởi động chuyến quảng bá sách của ông tại hiệu sách của Đại học San Aldo.\n\nTrân trọng,\n\nZahera Sadik\nBiên tập viên, Kinh tế & Khoa học Chính trị\n\n———\n\nTừ: Kwon Tae-Hwan\nNhận lúc: 20 tháng 2, 1:14 chiều\nĐến: Talia Burstein\n\nTalia, tôi đã gửi các chỉnh sửa của chúng ta cho bìa áo sách tới Zahera và Eugene. Họ sẽ gửi e-mail bản chữ cập nhật cho bìa sách trong hôm nay. Chúng ta cần phản hồi ngay, nên hãy tiếp tục kiểm tra e-mail suốt buổi tối nhé. Cảm ơn.",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-read-34",
+          "no": 32,
+          "text": "What is true about The Economics of Simple Living?",
+          "options": {
+            "A": "It includes artwork.",
+            "B": "It is available in an electronic version.",
+            "C": "Its cost of production was high.",
+            "D": "Its publication was delayed."
+          },
+          "answer": "A",
+          "explain": "Thư: đồng tác giả đã gửi “the remainder of your permission forms”. Hướng dẫn: giấy phép là “signed permissions for digital artwork” → sách có hình minh họa. Sách vẫn “on track for a July release” (D sai).",
+          "passage": {
+            "text": "Instructions for San Aldo University Press Authors\n\nSan Aldo University Press is pleased to be publishing your forthcoming book. Carefully follow these instructions for preparing and submitting your manuscript. Failure to do so may result in book production delays or increased production fees.\n\n• The text file of your manuscript should include all content from the title page to the list of references.\n• If applicable, save and supply digital artwork, tables, and charts as individual files.\n• If applicable, obtain signed permissions for digital artwork; permission forms can be obtained from www.saupress.sau.edu/author.\n• Review the author checklist, downloadable from www.saupress.sau.edu/author.\n\nPlease e-mail all these documents directly to your San Aldo University Press editor.\n\n———\n\nSan Aldo University Press\n130 Oceanside Way\nSan Aldo, California 95523\nsaupress.sau.edu\n\nJanuary 12\n\nKwon Tae-Hwan\n16 Yeonsan 4(sa)-dong\nYeonje-gu, Busan\nSouth Korea\n\nDear Dr. Kwon,\n\nYour coauthor just e-mailed the remainder of your permission forms to me, and I now have all materials needed to begin the production phase for The Economics of Simple Living. A production schedule is enclosed; we are still on track for a July release. Please review and make note of important dates that require action from you and your coauthor. In the meantime, should you have any editorial questions, please contact me, as usual.\n\nI look forward to your visit at the end of August, when we will have the kickoff of your promotional tour at San Aldo University's bookstore.\n\nBest regards,\n\nZahera Sadik\nEditor, Economics & Political Science\n650-555-0179 ext. 11\nzahera@saupress.sau.edu\n\n———\n\nFrom: Kwon Tae-Hwan\nReceived: February 20, 1:14 P.M.\nTo: Talia Burstein\n\nTalia, I shared our edits to the book jacket with Zahera and Eugene. They will e-mail the updated text for the book cover later today. We will need to provide immediate feedback, so keep checking your e-mail throughout the evening. Thanks."
+          },
+          "vi": "Hướng dẫn dành cho tác giả của Nhà xuất bản Đại học San Aldo\n\nNhà xuất bản Đại học San Aldo rất vui được xuất bản cuốn sách sắp ra mắt của bạn. Hãy làm theo cẩn thận các hướng dẫn sau khi chuẩn bị và nộp bản thảo. Nếu không làm đúng, việc sản xuất sách có thể bị chậm hoặc phí sản xuất có thể tăng.\n\n• Tệp văn bản của bản thảo phải gồm toàn bộ nội dung từ trang tên sách đến danh mục tài liệu tham khảo.\n• Nếu có, hãy lưu và gửi hình minh họa kỹ thuật số, bảng và biểu đồ thành từng tệp riêng.\n• Nếu có, hãy xin giấy phép có chữ ký cho hình minh họa kỹ thuật số; mẫu giấy phép có tại www.saupress.sau.edu/author.\n• Xem lại danh mục kiểm tra dành cho tác giả, tải tại www.saupress.sau.edu/author.\n\nVui lòng gửi e-mail tất cả các tài liệu này trực tiếp cho biên tập viên của bạn tại Nhà xuất bản Đại học San Aldo.\n\n———\n\nNhà xuất bản Đại học San Aldo\n130 Oceanside Way\nSan Aldo, California 95523\n\nNgày 12 tháng 1\n\nKwon Tae-Hwan\nBusan, Hàn Quốc\n\nThưa Tiến sĩ Kwon,\n\nĐồng tác giả của ông vừa gửi e-mail cho tôi phần còn lại của các mẫu giấy phép, và giờ tôi đã có đủ tài liệu để bắt đầu giai đoạn sản xuất cuốn The Economics of Simple Living. Kèm theo thư là lịch sản xuất; chúng ta vẫn đúng tiến độ để phát hành vào tháng 7. Vui lòng xem và ghi lại những ngày quan trọng cần ông và đồng tác giả xử lý. Trong thời gian này, nếu có câu hỏi gì về biên tập, xin cứ liên hệ với tôi như thường lệ.\n\nTôi mong được đón ông vào cuối tháng 8, khi chúng ta khởi động chuyến quảng bá sách của ông tại hiệu sách của Đại học San Aldo.\n\nTrân trọng,\n\nZahera Sadik\nBiên tập viên, Kinh tế & Khoa học Chính trị\n\n———\n\nTừ: Kwon Tae-Hwan\nNhận lúc: 20 tháng 2, 1:14 chiều\nĐến: Talia Burstein\n\nTalia, tôi đã gửi các chỉnh sửa của chúng ta cho bìa áo sách tới Zahera và Eugene. Họ sẽ gửi e-mail bản chữ cập nhật cho bìa sách trong hôm nay. Chúng ta cần phản hồi ngay, nên hãy tiếp tục kiểm tra e-mail suốt buổi tối nhé. Cảm ơn.",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-read-35",
+          "no": 33,
+          "text": "According to the letter, what will happen in August?",
+          "options": {
+            "A": "A bookstore will offer a discount.",
+            "B": "A book will be published.",
+            "C": "Ms. Sadik will contact Dr. Kwon.",
+            "D": "Dr. Kwon will travel to California."
+          },
+          "answer": "D",
+          "explain": "“I look forward to your visit at the end of August … at San Aldo University's bookstore”. Tiến sĩ Kwon ở Hàn Quốc, nhà xuất bản ở San Aldo, California → ông sẽ sang California. Sách phát hành tháng 7 (B sai).",
+          "passage": {
+            "text": "Instructions for San Aldo University Press Authors\n\nSan Aldo University Press is pleased to be publishing your forthcoming book. Carefully follow these instructions for preparing and submitting your manuscript. Failure to do so may result in book production delays or increased production fees.\n\n• The text file of your manuscript should include all content from the title page to the list of references.\n• If applicable, save and supply digital artwork, tables, and charts as individual files.\n• If applicable, obtain signed permissions for digital artwork; permission forms can be obtained from www.saupress.sau.edu/author.\n• Review the author checklist, downloadable from www.saupress.sau.edu/author.\n\nPlease e-mail all these documents directly to your San Aldo University Press editor.\n\n———\n\nSan Aldo University Press\n130 Oceanside Way\nSan Aldo, California 95523\nsaupress.sau.edu\n\nJanuary 12\n\nKwon Tae-Hwan\n16 Yeonsan 4(sa)-dong\nYeonje-gu, Busan\nSouth Korea\n\nDear Dr. Kwon,\n\nYour coauthor just e-mailed the remainder of your permission forms to me, and I now have all materials needed to begin the production phase for The Economics of Simple Living. A production schedule is enclosed; we are still on track for a July release. Please review and make note of important dates that require action from you and your coauthor. In the meantime, should you have any editorial questions, please contact me, as usual.\n\nI look forward to your visit at the end of August, when we will have the kickoff of your promotional tour at San Aldo University's bookstore.\n\nBest regards,\n\nZahera Sadik\nEditor, Economics & Political Science\n650-555-0179 ext. 11\nzahera@saupress.sau.edu\n\n———\n\nFrom: Kwon Tae-Hwan\nReceived: February 20, 1:14 P.M.\nTo: Talia Burstein\n\nTalia, I shared our edits to the book jacket with Zahera and Eugene. They will e-mail the updated text for the book cover later today. We will need to provide immediate feedback, so keep checking your e-mail throughout the evening. Thanks."
+          },
+          "vi": "Hướng dẫn dành cho tác giả của Nhà xuất bản Đại học San Aldo\n\nNhà xuất bản Đại học San Aldo rất vui được xuất bản cuốn sách sắp ra mắt của bạn. Hãy làm theo cẩn thận các hướng dẫn sau khi chuẩn bị và nộp bản thảo. Nếu không làm đúng, việc sản xuất sách có thể bị chậm hoặc phí sản xuất có thể tăng.\n\n• Tệp văn bản của bản thảo phải gồm toàn bộ nội dung từ trang tên sách đến danh mục tài liệu tham khảo.\n• Nếu có, hãy lưu và gửi hình minh họa kỹ thuật số, bảng và biểu đồ thành từng tệp riêng.\n• Nếu có, hãy xin giấy phép có chữ ký cho hình minh họa kỹ thuật số; mẫu giấy phép có tại www.saupress.sau.edu/author.\n• Xem lại danh mục kiểm tra dành cho tác giả, tải tại www.saupress.sau.edu/author.\n\nVui lòng gửi e-mail tất cả các tài liệu này trực tiếp cho biên tập viên của bạn tại Nhà xuất bản Đại học San Aldo.\n\n———\n\nNhà xuất bản Đại học San Aldo\n130 Oceanside Way\nSan Aldo, California 95523\n\nNgày 12 tháng 1\n\nKwon Tae-Hwan\nBusan, Hàn Quốc\n\nThưa Tiến sĩ Kwon,\n\nĐồng tác giả của ông vừa gửi e-mail cho tôi phần còn lại của các mẫu giấy phép, và giờ tôi đã có đủ tài liệu để bắt đầu giai đoạn sản xuất cuốn The Economics of Simple Living. Kèm theo thư là lịch sản xuất; chúng ta vẫn đúng tiến độ để phát hành vào tháng 7. Vui lòng xem và ghi lại những ngày quan trọng cần ông và đồng tác giả xử lý. Trong thời gian này, nếu có câu hỏi gì về biên tập, xin cứ liên hệ với tôi như thường lệ.\n\nTôi mong được đón ông vào cuối tháng 8, khi chúng ta khởi động chuyến quảng bá sách của ông tại hiệu sách của Đại học San Aldo.\n\nTrân trọng,\n\nZahera Sadik\nBiên tập viên, Kinh tế & Khoa học Chính trị\n\n———\n\nTừ: Kwon Tae-Hwan\nNhận lúc: 20 tháng 2, 1:14 chiều\nĐến: Talia Burstein\n\nTalia, tôi đã gửi các chỉnh sửa của chúng ta cho bìa áo sách tới Zahera và Eugene. Họ sẽ gửi e-mail bản chữ cập nhật cho bìa sách trong hôm nay. Chúng ta cần phản hồi ngay, nên hãy tiếp tục kiểm tra e-mail suốt buổi tối nhé. Cảm ơn.",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-read-36",
+          "no": 34,
+          "text": "Who most likely is Ms. Burstein?",
+          "options": {
+            "A": "Dr. Kwon's coauthor",
+            "B": "Dr. Kwon's editor",
+            "C": "Ms. Sadik's manager",
+            "D": "Ms. Sadik's assistant"
+          },
+          "answer": "A",
+          "explain": "Tin nhắn: “Talia, I shared our edits to the book jacket with Zahera and Eugene … We will need to provide immediate feedback” → Talia cùng ông Kwon sửa và phản hồi về sách, nên là đồng tác giả. Biên tập viên là Zahera Sadik (B sai).",
+          "passage": {
+            "text": "Instructions for San Aldo University Press Authors\n\nSan Aldo University Press is pleased to be publishing your forthcoming book. Carefully follow these instructions for preparing and submitting your manuscript. Failure to do so may result in book production delays or increased production fees.\n\n• The text file of your manuscript should include all content from the title page to the list of references.\n• If applicable, save and supply digital artwork, tables, and charts as individual files.\n• If applicable, obtain signed permissions for digital artwork; permission forms can be obtained from www.saupress.sau.edu/author.\n• Review the author checklist, downloadable from www.saupress.sau.edu/author.\n\nPlease e-mail all these documents directly to your San Aldo University Press editor.\n\n———\n\nSan Aldo University Press\n130 Oceanside Way\nSan Aldo, California 95523\nsaupress.sau.edu\n\nJanuary 12\n\nKwon Tae-Hwan\n16 Yeonsan 4(sa)-dong\nYeonje-gu, Busan\nSouth Korea\n\nDear Dr. Kwon,\n\nYour coauthor just e-mailed the remainder of your permission forms to me, and I now have all materials needed to begin the production phase for The Economics of Simple Living. A production schedule is enclosed; we are still on track for a July release. Please review and make note of important dates that require action from you and your coauthor. In the meantime, should you have any editorial questions, please contact me, as usual.\n\nI look forward to your visit at the end of August, when we will have the kickoff of your promotional tour at San Aldo University's bookstore.\n\nBest regards,\n\nZahera Sadik\nEditor, Economics & Political Science\n650-555-0179 ext. 11\nzahera@saupress.sau.edu\n\n———\n\nFrom: Kwon Tae-Hwan\nReceived: February 20, 1:14 P.M.\nTo: Talia Burstein\n\nTalia, I shared our edits to the book jacket with Zahera and Eugene. They will e-mail the updated text for the book cover later today. We will need to provide immediate feedback, so keep checking your e-mail throughout the evening. Thanks."
+          },
+          "vi": "Hướng dẫn dành cho tác giả của Nhà xuất bản Đại học San Aldo\n\nNhà xuất bản Đại học San Aldo rất vui được xuất bản cuốn sách sắp ra mắt của bạn. Hãy làm theo cẩn thận các hướng dẫn sau khi chuẩn bị và nộp bản thảo. Nếu không làm đúng, việc sản xuất sách có thể bị chậm hoặc phí sản xuất có thể tăng.\n\n• Tệp văn bản của bản thảo phải gồm toàn bộ nội dung từ trang tên sách đến danh mục tài liệu tham khảo.\n• Nếu có, hãy lưu và gửi hình minh họa kỹ thuật số, bảng và biểu đồ thành từng tệp riêng.\n• Nếu có, hãy xin giấy phép có chữ ký cho hình minh họa kỹ thuật số; mẫu giấy phép có tại www.saupress.sau.edu/author.\n• Xem lại danh mục kiểm tra dành cho tác giả, tải tại www.saupress.sau.edu/author.\n\nVui lòng gửi e-mail tất cả các tài liệu này trực tiếp cho biên tập viên của bạn tại Nhà xuất bản Đại học San Aldo.\n\n———\n\nNhà xuất bản Đại học San Aldo\n130 Oceanside Way\nSan Aldo, California 95523\n\nNgày 12 tháng 1\n\nKwon Tae-Hwan\nBusan, Hàn Quốc\n\nThưa Tiến sĩ Kwon,\n\nĐồng tác giả của ông vừa gửi e-mail cho tôi phần còn lại của các mẫu giấy phép, và giờ tôi đã có đủ tài liệu để bắt đầu giai đoạn sản xuất cuốn The Economics of Simple Living. Kèm theo thư là lịch sản xuất; chúng ta vẫn đúng tiến độ để phát hành vào tháng 7. Vui lòng xem và ghi lại những ngày quan trọng cần ông và đồng tác giả xử lý. Trong thời gian này, nếu có câu hỏi gì về biên tập, xin cứ liên hệ với tôi như thường lệ.\n\nTôi mong được đón ông vào cuối tháng 8, khi chúng ta khởi động chuyến quảng bá sách của ông tại hiệu sách của Đại học San Aldo.\n\nTrân trọng,\n\nZahera Sadik\nBiên tập viên, Kinh tế & Khoa học Chính trị\n\n———\n\nTừ: Kwon Tae-Hwan\nNhận lúc: 20 tháng 2, 1:14 chiều\nĐến: Talia Burstein\n\nTalia, tôi đã gửi các chỉnh sửa của chúng ta cho bìa áo sách tới Zahera và Eugene. Họ sẽ gửi e-mail bản chữ cập nhật cho bìa sách trong hôm nay. Chúng ta cần phản hồi ngay, nên hãy tiếp tục kiểm tra e-mail suốt buổi tối nhé. Cảm ơn.",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        },
+        {
+          "id": "d27-read-37",
+          "no": 35,
+          "text": "In the text message, the word \"keep\" in paragraph 1, line 6, is closest in meaning to",
+          "options": {
+            "A": "consider",
+            "B": "withhold",
+            "C": "continue",
+            "D": "reserve"
+          },
+          "answer": "C",
+          "explain": "“keep checking your e-mail throughout the evening” → keep + V-ing = tiếp tục làm gì (continue).",
+          "passage": {
+            "text": "Instructions for San Aldo University Press Authors\n\nSan Aldo University Press is pleased to be publishing your forthcoming book. Carefully follow these instructions for preparing and submitting your manuscript. Failure to do so may result in book production delays or increased production fees.\n\n• The text file of your manuscript should include all content from the title page to the list of references.\n• If applicable, save and supply digital artwork, tables, and charts as individual files.\n• If applicable, obtain signed permissions for digital artwork; permission forms can be obtained from www.saupress.sau.edu/author.\n• Review the author checklist, downloadable from www.saupress.sau.edu/author.\n\nPlease e-mail all these documents directly to your San Aldo University Press editor.\n\n———\n\nSan Aldo University Press\n130 Oceanside Way\nSan Aldo, California 95523\nsaupress.sau.edu\n\nJanuary 12\n\nKwon Tae-Hwan\n16 Yeonsan 4(sa)-dong\nYeonje-gu, Busan\nSouth Korea\n\nDear Dr. Kwon,\n\nYour coauthor just e-mailed the remainder of your permission forms to me, and I now have all materials needed to begin the production phase for The Economics of Simple Living. A production schedule is enclosed; we are still on track for a July release. Please review and make note of important dates that require action from you and your coauthor. In the meantime, should you have any editorial questions, please contact me, as usual.\n\nI look forward to your visit at the end of August, when we will have the kickoff of your promotional tour at San Aldo University's bookstore.\n\nBest regards,\n\nZahera Sadik\nEditor, Economics & Political Science\n650-555-0179 ext. 11\nzahera@saupress.sau.edu\n\n———\n\nFrom: Kwon Tae-Hwan\nReceived: February 20, 1:14 P.M.\nTo: Talia Burstein\n\nTalia, I shared our edits to the book jacket with Zahera and Eugene. They will e-mail the updated text for the book cover later today. We will need to provide immediate feedback, so keep checking your e-mail throughout the evening. Thanks."
+          },
+          "vi": "Hướng dẫn dành cho tác giả của Nhà xuất bản Đại học San Aldo\n\nNhà xuất bản Đại học San Aldo rất vui được xuất bản cuốn sách sắp ra mắt của bạn. Hãy làm theo cẩn thận các hướng dẫn sau khi chuẩn bị và nộp bản thảo. Nếu không làm đúng, việc sản xuất sách có thể bị chậm hoặc phí sản xuất có thể tăng.\n\n• Tệp văn bản của bản thảo phải gồm toàn bộ nội dung từ trang tên sách đến danh mục tài liệu tham khảo.\n• Nếu có, hãy lưu và gửi hình minh họa kỹ thuật số, bảng và biểu đồ thành từng tệp riêng.\n• Nếu có, hãy xin giấy phép có chữ ký cho hình minh họa kỹ thuật số; mẫu giấy phép có tại www.saupress.sau.edu/author.\n• Xem lại danh mục kiểm tra dành cho tác giả, tải tại www.saupress.sau.edu/author.\n\nVui lòng gửi e-mail tất cả các tài liệu này trực tiếp cho biên tập viên của bạn tại Nhà xuất bản Đại học San Aldo.\n\n———\n\nNhà xuất bản Đại học San Aldo\n130 Oceanside Way\nSan Aldo, California 95523\n\nNgày 12 tháng 1\n\nKwon Tae-Hwan\nBusan, Hàn Quốc\n\nThưa Tiến sĩ Kwon,\n\nĐồng tác giả của ông vừa gửi e-mail cho tôi phần còn lại của các mẫu giấy phép, và giờ tôi đã có đủ tài liệu để bắt đầu giai đoạn sản xuất cuốn The Economics of Simple Living. Kèm theo thư là lịch sản xuất; chúng ta vẫn đúng tiến độ để phát hành vào tháng 7. Vui lòng xem và ghi lại những ngày quan trọng cần ông và đồng tác giả xử lý. Trong thời gian này, nếu có câu hỏi gì về biên tập, xin cứ liên hệ với tôi như thường lệ.\n\nTôi mong được đón ông vào cuối tháng 8, khi chúng ta khởi động chuyến quảng bá sách của ông tại hiệu sách của Đại học San Aldo.\n\nTrân trọng,\n\nZahera Sadik\nBiên tập viên, Kinh tế & Khoa học Chính trị\n\n———\n\nTừ: Kwon Tae-Hwan\nNhận lúc: 20 tháng 2, 1:14 chiều\nĐến: Talia Burstein\n\nTalia, tôi đã gửi các chỉnh sửa của chúng ta cho bìa áo sách tới Zahera và Eugene. Họ sẽ gửi e-mail bản chữ cập nhật cho bìa sách trong hôm nay. Chúng ta cần phản hồi ngay, nên hãy tiếp tục kiểm tra e-mail suốt buổi tối nhé. Cảm ơn.",
+          "source": {
+            "text": "pdf",
+            "options": "pdf",
+            "passage": "pdf",
+            "answer": "ai",
+            "explain": "ai",
+            "vi": "ai"
+          }
+        }
+      ]
+    }
+  ]
+}

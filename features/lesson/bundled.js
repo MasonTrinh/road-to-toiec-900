@@ -150,8 +150,14 @@ import d26vocabulary from '@/content/day-26/vocabulary.json';
 import d26theory from '@/content/day-26/theory.json';
 import d26listening from '@/content/day-26/listening.json';
 import d26exercises from '@/content/day-26/exercises.json';
+import d27day from '@/content/day-27/day.json';
+import d27vocabulary from '@/content/day-27/vocabulary.json';
+import d27theory from '@/content/day-27/theory.json';
+import d27listening from '@/content/day-27/listening.json';
+import d27exercises from '@/content/day-27/exercises.json';
 
 const REGISTRY = {
+  'day-27': { day: d27day, vocabulary: d27vocabulary, theory: d27theory, listening: d27listening, exercises: d27exercises },
   'day-26': { day: d26day, vocabulary: d26vocabulary, theory: d26theory, listening: d26listening, exercises: d26exercises },
   'day-25': { day: d25day, vocabulary: d25vocabulary, theory: d25theory, listening: d25listening, exercises: d25exercises },
   'day-23': { day: d23day, vocabulary: d23vocabulary, theory: d23theory, listening: d23listening, exercises: d23exercises },
