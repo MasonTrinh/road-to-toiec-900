@@ -251,6 +251,18 @@
   fill: var(--ev-hg-yellow);
 }
 
+/* --- người H'Mông trên đồi: màu trang phục cố định, đêm thì hạ sáng ------ */
+:root[data-event='ha-giang'][data-theme='dark'] .ev-hg-people {
+  opacity: 0.6;
+  filter: brightness(0.75) saturate(0.8);
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-event='ha-giang']:not([data-theme='light']) .ev-hg-people {
+    opacity: 0.6;
+    filter: brightness(0.75) saturate(0.8);
+  }
+}
+
 /* --- xe máy chạy dọc chân núi, trái sang phải ---------------------------- */
 :root[data-event='ha-giang'] .ev-hg-scooter {
   left: -140px;

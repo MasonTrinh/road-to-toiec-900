@@ -72,6 +72,69 @@ const FLOWERS = (() => {
   });
 })();
 
+/**
+ * Một phụ nữ H'Mông, vẽ tay vì lottiefiles.com không có hình người dân tộc
+ * Việt Nam nào (đã tìm hmong, ethnic, vietnam, traditional, tribe, village…).
+ *
+ * Gốc toạ độ ở giữa hai bàn chân, trục y hướng lên là số âm. Cao ~72 đơn vị.
+ * Trang phục theo người H'Mông đen: khăn quấn tròn màu chàm, áo chàm viền tay
+ * thêu, váy xoè xếp ly với các dải đỏ, xanh, vàng, xà cạp quấn chân, gùi mây.
+ * Màu trang phục cố định (đó là trang phục, không phải màu giao diện); ban đêm
+ * CSS hạ độ sáng cả nhóm.
+ */
+const INK = '#262a45';
+const SKIN = '#c58b66';
+
+function skirtBand(y1, y2, fill, top = -36, hem = -14, waist = 7, flare = 15) {
+  const half = (y) => waist + ((y - top) / (hem - top)) * (flare - waist);
+  return <path d={`M${-half(y1)} ${y1} L${half(y1)} ${y1} L${half(y2)} ${y2} L${-half(y2)} ${y2} Z`} fill={fill} />;
+}
+
+/** `hand`: chỗ bàn tay phải, trong toạ độ của chính người đó. Mặc định là tay
+ *  buông; mẹ và con mỗi người đưa tay tới đúng một điểm chung để nắm nhau. */
+function HmongPerson({ x, y, scale = 1, flip = false, basket = false, hand = [11.3, -35] }) {
+  return (
+    <g transform={`translate(${x} ${y}) scale(${flip ? -scale : scale} ${scale})`}>
+      {/* Gùi đeo sau lưng: vẽ trước để thân người đè lên. */}
+      {basket && (
+        <g>
+          <path d="M-18 -62 L1 -62 L-2 -36 L-14 -36 Z" fill="#b8874c" />
+          <path d="M-17 -56 L0 -56 M-16 -50 L-0.5 -50 M-15.5 -44 L-1 -44 M-15 -39 L-1.5 -39" stroke="#8a6034" strokeWidth="1.2" />
+          <path d="M-18 -62 L1 -62" stroke="#7a522b" strokeWidth="2" strokeLinecap="round" />
+        </g>
+      )}
+      {/* Chân quấn xà cạp. */}
+      <rect x="-5" y="-15" width="4" height="15" rx="1.5" fill={INK} />
+      <rect x="1" y="-15" width="4" height="15" rx="1.5" fill={INK} />
+      {/* Váy xoè: nền chàm, các dải thêu, viền đỏ ở gấu. */}
+      {skirtBand(-36, -14, INK)}
+      {skirtBand(-30, -26, '#3f6fa8')}
+      {skirtBand(-26, -23, '#e2b13c')}
+      {skirtBand(-19, -14, '#c0392f')}
+      {/* Tạp dề chàm trước váy. */}
+      <path d="M-3.5 -36 L3.5 -36 L4 -17 L-4 -17 Z" fill="#1a1d33" />
+      <path d="M-4 -20 L4 -20 L4 -17 L-4 -17 Z" fill="#d9548a" />
+      {/* Áo. */}
+      <path d="M-7 -36 L-8.5 -52 Q0 -56 8.5 -52 L7 -36 Z" fill={INK} />
+      <path d="M-4 -53.5 L0 -45 L4 -53.5" fill="none" stroke="#d9548a" strokeWidth="2" />
+      {/* Tay: một tay buông, một tay đưa ra (để dắt con). Cổ tay thêu đỏ vàng. */}
+      <path d="M-8 -51 L-11 -36" stroke={INK} strokeWidth="4" strokeLinecap="round" />
+      <path d="M-10.4 -40 L-11.2 -37" stroke="#c0392f" strokeWidth="4" />
+      <path d={`M8 -51 L${hand[0] - 0.6} ${hand[1] - 1.6}`} stroke={INK} strokeWidth="4" strokeLinecap="round" />
+      <circle cx={hand[0]} cy={hand[1]} r="2" fill={SKIN} />
+      <circle cx="-11.3" cy="-35" r="2" fill={SKIN} />
+      {/* Quai gùi vắt qua vai. */}
+      {basket && <path d="M-6 -53 L-2 -40 M6 -53 L0 -61" stroke="#7a522b" strokeWidth="1.4" />}
+      {/* Đầu và khăn quấn tròn. */}
+      <rect x="-2" y="-57" width="4" height="4" fill={SKIN} />
+      <circle cx="0" cy="-61" r="5" fill={SKIN} />
+      {/* Khăn quấn: một vòng tròn to ôm đỉnh đầu, có nếp quấn chéo. */}
+      <path d="M-9.5 -64 Q-11 -72 0 -72.5 Q11 -72 9.5 -64 Q0 -66.5 -9.5 -64 Z" fill="#1a1d33" />
+      <path d="M-9.5 -68 Q0 -71 9.5 -68 M-9.5 -65.8 Q0 -68.8 9.5 -65.8" fill="none" stroke="#3a3f63" strokeWidth="1" />
+    </g>
+  );
+}
+
 const FAR_D = ridge(FAR, BASE);
 const MID_D = ridge(MID, BASE);
 
@@ -118,6 +181,13 @@ export function HaGiangScene() {
           {FLOWERS.map((f, i) => (
             <circle key={i} cx={f.x} cy={f.y} r={f.r} className={f.yellow ? 'is-yellow' : null} />
           ))}
+        </g>
+        {/* Người H'Mông đứng giữa đồi hoa: mẹ đeo gùi dắt con, và một cô gái
+            váy xoè ở bên kia đồi. Đứng sau dải ruộng, trước hoa ở chân. */}
+        <g className="ev-hg-people">
+          <HmongPerson x={1088} y={302} scale={1.25} basket hand={[13, -35]} />
+          <HmongPerson x={1120} y={304} scale={0.75} flip hand={[21, -61]} />
+          <HmongPerson x={640} y={300} scale={1.1} flip />
         </g>
       </svg>
 
