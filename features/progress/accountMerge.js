@@ -42,7 +42,7 @@ export async function mergeLocalIntoAccount(uid) {
     const merged = mergeDay(local, remote);
     all[slug] = merged;
     try {
-      await saveDayProgress(uid, slug, merged);
+      await saveDayProgress(uid, slug, merged, remote);
       done += 1;
     } catch (e) {
       console.warn(`[progress] không ghi được progress/${uid}/days/${slug}:`, e.message);

@@ -19,8 +19,10 @@
 //       updatedAt: "2026-09-04T10:22:00.000Z"
 //   } }
 //
-// Doc trên Firestore ở progress/<uid>/days/<slug>, với uid là người đã đăng nhập Google
-// (xem features/auth/AuthProvider): mở máy nào cũng là một tiến độ.
+// Trên Firestore tiến độ tách thành doc phẳng theo từng từ / câu / lượt thi (xem
+// services/progressShape.js) để truy vấn xuyên buổi; hook này vẫn nhìn theo từng buổi.
+// uid là người đã đăng nhập Google (xem features/auth/AuthProvider): mở máy nào cũng là
+// một tiến độ. Chỉ ghi phần KHÁC so với bản cloud đã biết (baseRef), không ghi cả buổi.
 //
 // KHÁCH (chưa đăng nhập) thì CHỈ lưu localStorage, không chạm Firestore: mỗi trình duyệt
 // đẻ một uid ẩn danh riêng nên doc ghi lên chỉ là rác không ai dùng lại. Đăng nhập xong
@@ -34,6 +36,10 @@ import { readDay, writeDay } from './localStore';
 
 const SYNC_DELAY = 1200; // gộp nhiều thay đổi liên tiếp thành một lần ghi
 
+// Bản cloud mà phiên này đã biết, theo `uid/buổi`. Có rồi thì mở lại buổi đó không phải đọc
+// lại Firestore (mỗi lần đọc là hàng chục doc), và vẫn biết cần ghi những gì.
+const cloudBase = new Map();
+
 export function useProgress(daySlug) {
   const { uid, anonymous, cloud } = useAuth();
 
@@ -45,6 +51,7 @@ export function useProgress(daySlug) {
 
   const timerRef = useRef(null);
   const latestRef = useRef(EMPTY);
+  const baseKey = `${uid}/${daySlug}`;
 
   // 1) Đọc local trước để render ngay.
   // 2) Rồi lấy bản trên Firestore và GỘP hai bên — không bên nào đè bên nào.
@@ -59,12 +66,14 @@ export function useProgress(daySlug) {
 
     if (!cloud || !uid || anonymous) return undefined;
 
+    if (cloudBase.has(baseKey)) return undefined; // phiên này đã đồng bộ buổi này rồi
+
     (async () => {
       let remote;
       try {
         const data = await getDayProgress(uid, daySlug);
-        if (!alive || !data) return;
-        remote = { ...EMPTY, ...data };
+        if (!alive) return;
+        remote = { ...EMPTY, ...(data || {}) };
       } catch (e) {
         console.warn('[progress] không đọc được tiến độ từ Firestore:', e.message);
         return;
@@ -77,19 +86,19 @@ export function useProgress(daySlug) {
       writeDay(daySlug, merged);
 
       // Bản gộp có gì mà cloud chưa có thì đẩy ngược lên, để máy kia mở ra là thấy.
-      if (JSON.stringify(merged) !== JSON.stringify(remote)) {
-        try {
-          await saveDayProgress(uid, daySlug, merged);
-        } catch (e) {
-          console.warn('[progress] không ghi được bản gộp lên Firestore:', e.message);
-        }
+      cloudBase.set(baseKey, remote);
+      try {
+        await saveDayProgress(uid, daySlug, merged, remote);
+        cloudBase.set(baseKey, merged);
+      } catch (e) {
+        console.warn('[progress] không ghi được bản gộp lên Firestore:', e.message);
       }
     })();
 
     return () => {
       alive = false;
     };
-  }, [daySlug, uid, anonymous, cloud]);
+  }, [daySlug, uid, anonymous, cloud, baseKey]);
 
   /** Đẩy lên Firestore, có debounce. Lỗi mạng thì bỏ qua — local vẫn giữ nguyên. */
   const scheduleSync = useCallback(
@@ -99,7 +108,8 @@ export function useProgress(daySlug) {
       timerRef.current = setTimeout(async () => {
         setSyncing(true);
         try {
-          await saveDayProgress(uid, daySlug, next);
+          await saveDayProgress(uid, daySlug, next, cloudBase.get(baseKey) || EMPTY);
+          cloudBase.set(baseKey, next);
         } catch (e) {
           console.warn('[progress] không ghi được lên Firestore:', e.message);
         } finally {
@@ -107,7 +117,7 @@ export function useProgress(daySlug) {
         }
       }, SYNC_DELAY);
     },
-    [daySlug, uid, anonymous, cloud],
+    [daySlug, uid, anonymous, cloud, baseKey],
   );
 
   useEffect(() => () => clearTimeout(timerRef.current), []);

@@ -15,6 +15,12 @@ service cloud.firestore {
       allow read: if true;
       allow write: if false;
     }
+    // Bản đóng gói, danh sách buổi và item riêng: cùng luật với nội dung — ai đọc cũng được, chỉ
+    // script push-content (Admin SDK) ghi. App chỉ đọc `bundles`; phần còn lại để xem và truy vấn.
+    match /{collection}/{id} {
+      allow read: if collection in ['bundles', 'manifests', 'vocabulary', 'theory', 'listening', 'exercises', 'grammar', 'quiz'];
+      allow write: if false;
+    }
     match /days/{slug} {
       allow read: if true;
       allow write: if false;
@@ -47,10 +53,15 @@ service cloud.firestore {
     // tả và sai mấy lần — thứ không ai cần thấy để biết ai đang dẫn đầu.
     // Kết quả phòng thi cũng nằm dưới đây, ở doc `exam-room` — nó dùng chung
     // đường ghi với tiến độ buổi học nên không cần rule riêng.
-    match /progress/{uid}/days/{slug} {
+    //
+    // Tiến độ tách thành các collection phẳng để truy vấn xuyên buổi (xem services/progressShape.js):
+    // vocabulary (sao, trạng thái nhớ), answers (câu nghe/ngữ pháp), exams (lượt thi), days (chép chính tả).
+    // Cả bốn cùng một luật: chỉ chính chủ, và phải đã đăng nhập thật.
+    match /progress/{uid}/{collection}/{id} {
       allow read, write: if request.auth != null
         && request.auth.uid == uid
-        && request.auth.token.email != null;
+        && request.auth.token.email != null
+        && collection in ['vocabulary', 'answers', 'exams', 'days'];
     }
 
     // NGƯỜI HỌC — `customer/{uid}`: hồ sơ xếp hạng cộng tuỳ chọn riêng.
