@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mô hình dữ liệu — Road to TOEIC 900</title>
+<style>
+:root{--bg:#f7f8fa;--card:#fff;--ink:#1c2430;--mut:#5c6675;--line:#dde2ea;--g:#1f9d63;--b:#2f6fe4;--o:#d9822b;--v:#7a4fd0}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,Segoe UI,sans-serif}
+main{max-width:980px;margin:0 auto;padding:32px 20px 80px}
+h1{font-size:2rem;margin:0 0 4px}h2{margin:44px 0 12px;font-size:1.35rem}
+.lead{color:var(--mut);font-size:1.05rem}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.card h3{margin:0 0 6px;font-size:1rem}.tag{font:600 .72rem/1 system-ui;padding:3px 8px;border-radius:99px;color:#fff;display:inline-block;margin-bottom:8px}
+.g{background:var(--g)}.b{background:var(--b)}.o{background:var(--o)}.v{background:var(--v)}
+code,pre{font:13px/1.5 ui-monospace,Consolas,monospace}code{background:#eef1f6;padding:1px 5px;border-radius:5px}
+pre{background:#101722;color:#e6edf6;padding:14px;border-radius:10px;overflow:auto}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top;font-size:.93rem}th{background:#eef1f6}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
+.step{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:.9rem}.arrow{color:var(--mut)}
+.big{font-size:2rem;font-weight:700}.mut{color:var(--mut)}
+</style></head><body><main>
+<h1>Mô hình dữ liệu</h1>
+<p class="lead">Nội dung là các <b>item độc lập</b>, mỗi buổi chỉ là một <b>danh sách có thứ tự</b>; app đọc <b>một bản đóng gói</b> cho mỗi buổi; tiến độ gắn với <b>người học + item</b>, không gắn với buổi.</p>
+
+<h2>1. Vì sao đổi</h2>
+<div class="grid">
+<div class="card"><h3>Trước</h3><p>Doc buổi chứa collection con; từ vựng, bài nghe, lý thuyết nằm trong buổi. Muốn đảo thứ tự lý thuyết hay xem từ xuyên buổi đều phải đào từng buổi. Tiến độ gom theo buổi.</p></div>
+<div class="card"><h3>Sau</h3><p>Mỗi từ / bài / lý thuyết là một doc riêng; buổi chỉ giữ danh sách id. Đổi thứ tự = sửa danh sách. Tiến độ khoá theo id item nên chuyển item giữa buổi không mất gì.</p></div>
+</div>
+
+<h2>2. Nội dung — ai đọc gì</h2>
+<table><tr><th>Doc</th><th>Là gì</th><th>App đọc?</th></tr>
+<tr><td><code>vocabulary|theory|listening|exercises|grammar|quiz/{id}</code></td><td>Một item, không biết thuộc buổi nào</td><td>Không (để xem, truy vấn)</td></tr>
+<tr><td><code>manifests/{slug}</code></td><td>Danh sách id có thứ tự của buổi</td><td>Không (script)</td></tr>
+<tr><td><code>bundles/{slug}</code></td><td>Cả buổi ráp sẵn, ≤ ~424 KB</td><td><b>Có — 1 lượt đọc / buổi</b></td></tr>
+<tr><td><code>days/{slug}</code></td><td>Thông tin nhẹ + số lượng cho trang chủ</td><td>Có</td></tr>
+<tr><td><code>meta/vocabulary-{phase}</code>, <code>meta/vocabulary-phase</code></td><td>Chỉ mục từ cả Phase; bảng từ → Phase</td><td>Có (trang Vocabulary, game)</td></tr></table>
+<p class="mut">Bundle là bản dẫn xuất: đổi item/danh sách rồi chạy <code>npm run push-content</code> để dựng lại. Không sửa tay.</p>
+
+<h2>3. Chi phí đọc</h2>
+<div class="grid">
+<div class="card"><div class="big">1</div>lượt đọc để mở một buổi (bundle)</div>
+<div class="card"><div class="big">40–307</div>lượt đọc nếu đọc rời từng item cho một buổi</div>
+<div class="card"><div class="big">~1.056</div>lượt đọc cho trang chủ Phase 1 nếu đọc rời</div>
+<div class="card"><div class="big">50k</div>lượt đọc/ngày của gói miễn phí — vì vậy cần bundle</div>
+</div>
+
+<h2>4. Tiến độ — khoá theo item</h2>
+<pre>progress/{uid}/vocabulary/{wordId}  { status?, statusAt?, star?, starAt?, updatedAt, syncedAt }
+progress/{uid}/answers/{questionId} { picked, correct, tries, updatedAt, syncedAt }
+progress/{uid}/dictation/{id}       { lines, updatedAt, syncedAt }
+progress/{uid}/exams/{attemptId}    { startedAt, attempt, updatedAt, syncedAt }</pre>
+<div class="grid">
+<div class="card"><span class="tag b">Không có day</span><p>Chuyển một item sang buổi khác không mất tiến độ.</p></div>
+<div class="card"><span class="tag g">Hai mốc giờ</span><p><code>updatedAt</code> (giờ máy) để quyết ai thắng khi gộp; <code>syncedAt</code> (giờ server) để máy khác chỉ kéo phần mới.</p></div>
+<div class="card"><span class="tag o">Bia mộ</span><p>Bỏ sao ghi <code>star:false</code>, học lại ghi <code>status:null</code> — không xoá để bản cũ không sống lại.</p></div>
+<div class="card"><span class="tag v">Quyền</span><p>Chỉ chính chủ <b>và đã đăng nhập Google</b>. Khách chỉ ở <code>localStorage</code>, không chạm Firestore.</p></div>
+</div>
+
+<h2>5. Đồng bộ</h2>
+<div class="flow"><div class="step">Thao tác → localStorage (ngay)</div><span class="arrow">→</span><div class="step">đánh dấu dirty</div><span class="arrow">→</span><div class="step">gom 1,2 s</div><span class="arrow">→</span><div class="step">ghi lô lên Firestore</div></div>
+<div class="flow"><div class="step">Đăng nhập</div><span class="arrow">→</span><div class="step">kéo doc có <code>syncedAt &gt; cursor</code></div><span class="arrow">→</span><div class="step">gộp từng mục</div><span class="arrow">→</span><div class="step">đẩy mục máy này mới hơn</div></div>
+<table><tr><th>Luật gộp</th><th>Chi tiết</th></tr>
+<tr><td>Từng mục</td><td>Mốc <code>at</code> mới hơn thắng; hoà thì so JSON (đối xứng nên hai máy ra cùng kết quả)</td></tr>
+<tr><td>Dính</td><td><code>listen.correct</code> đã đúng thì giữ; <code>tries</code> lấy max</td></tr>
+<tr><td>An toàn</td><td>Đọc lỗi không bao giờ ghi đè cloud; ghi lỗi giữ dirty, thử lại khi có mạng; mỗi tài khoản một kho riêng</td></tr></table>
+<p class="mut">Đã kiểm thử: 9 kịch bản engine (khách → đăng nhập, hai máy hội tụ, xung đột từng mục, kéo tăng dần, offline, lỗi đọc, tách tài khoản…) và một lượt chạy thật với Firestore (hai "máy", kéo tăng dần không có gì mới → 0 doc).</p>
+
+<h2>6. Vận hành</h2>
+<table><tr><th>Việc</th><th>Lệnh</th></tr>
+<tr><td>Đưa buổi mới vào thư viện</td><td><code>node scripts/migrate-content.mjs</code></td></tr>
+<tr><td>Đẩy nội dung (item, manifest, bundle, chỉ mục)</td><td><code>npm run push-content</code></td></tr>
+<tr><td>Sao lưu Firestore + <code>content/</code></td><td><code>node scripts/backup-firestore.mjs</code></td></tr>
+<tr><td>Chuyển tiến độ cũ → mới</td><td><code>node scripts/migrate-progress.mjs [--dry] [--delete-old]</code></td></tr></table>
+<p class="mut"><code>content/</code> bị gitignore (có bản quyền) — phải tự sao lưu. Deploy web: commit có <code>[deploy]</code>.</p>
+
+<h2>7. Khi nhiều người dùng hơn</h2>
+<ul><li>Chi phí đọc theo số lượt mở buổi, không theo số item (nhờ bundle + cache).</li>
+<li>Có thể bật persistent cache của Firestore để giảm đọc lặp (chưa bật).</li>
+<li>Chống gian điểm xếp hạng cần Cloud Function (chưa làm).</li>
+<li>Buổi quá lớn gần trần 1 MiB → tách bundle thứ hai.</li></ul>
+</main></body></html>
