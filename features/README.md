@@ -19,7 +19,7 @@ component and does not belong in `shared/ui`. It belongs here.
 | `theory/` | Theory blocks, one renderer per block type |
 
 Talking to Firebase is not a feature's job: everything that reads or writes Firestore or
-Auth lives in `services/` (`contentService`, `progressService`, `leaderboardService`,
+Auth lives in `services/` (`contentService`, `progressService`, `customerService`,
 `authService`, with every path in `services/paths.js`). Features import those services and
 never `firebase/*` — `npm run test:architecture` enforces it.
 

@@ -1,6 +1,6 @@
 /* =============================================================================
    THEME — HÀ GIANG, DU LỊCH (không gắn ngày lễ)
-   Bật/tắt bằng ACTIVE_EVENT trong shared/lib/event.js, không phải ở đây.
+   Bật/tắt ở Dev zone (/dev), không phải ở đây.
 
    Khối 1-3  override token tier-2 (+ vài biến --ev-* cho lớp phủ)
    Khối 4    nền: đưa lên <html> để lớp phủ z-index:-1 nằm đúng chỗ

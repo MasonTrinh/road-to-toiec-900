@@ -4,7 +4,7 @@
 
    Mọi file sự kiện đều được nạp, kể cả sự kiện đang tắt: chúng chỉ khớp khi
    <html data-event> mang đúng tên, nên file nằm đó cũng không làm gì cả. Nhờ
-   vậy bật lại một sự kiện cũ chỉ là sửa ACTIVE_EVENT, không phải sửa cả đây. */
+   vậy bật lại một sự kiện cũ chỉ là chọn nó ở Dev zone, không phải sửa cả đây. */
 @import '../styles/tokens.css';
 @import '../styles/events/mid-autumn.css';
 @import '../styles/events/women-day.css';
@@ -29,3 +29,4 @@
 @import '../styles/loading.css';
 
 @import '../styles/action-games.css';
+@import '../styles/dev.css';

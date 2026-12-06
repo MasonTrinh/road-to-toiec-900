@@ -13,6 +13,7 @@
     "validate": "node scripts/validate-content.mjs",
     "test:architecture": "node scripts/test-architecture.mjs",
     "test:toeic-types": "node scripts/test-toeic-types.mjs",
+    "test:dev-zone": "node scripts/test-dev-zone.mjs",
     "test:merge": "node scripts/test-merge.mjs",
     "test:score": "node scripts/test-score.mjs",
     "voice-vocab": "node scripts/voice-vocab.mjs",
@@ -31,6 +32,7 @@
   },
   "dependencies": {
     "firebase": "^12.18.0",
+    "firebase-admin": "^14.3.0",
     "lottie-web": "^5.13.0",
     "next": "^15.1.0",
     "react": "^19.0.0",
@@ -38,7 +40,6 @@
   },
   "devDependencies": {
     "@types/react": "19.2.18",
-    "firebase-admin": "^14.3.0",
     "typescript": "5.8.2"
   }
 }
