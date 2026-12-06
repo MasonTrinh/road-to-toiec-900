@@ -12,6 +12,7 @@
     "voice-exam": "node scripts/voice-exam.mjs",
     "validate": "node scripts/validate-content.mjs",
     "test:architecture": "node scripts/test-architecture.mjs",
+    "test:toeic-types": "node scripts/test-toeic-types.mjs",
     "test:merge": "node scripts/test-merge.mjs",
     "test:score": "node scripts/test-score.mjs",
     "voice-vocab": "node scripts/voice-vocab.mjs",
