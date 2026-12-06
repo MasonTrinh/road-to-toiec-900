@@ -10,8 +10,7 @@ import { ACTIVE_EVENT } from '@/shared/lib/event';
 import Link from 'next/link';
 import { Icon } from '@/shared/ui/atoms/Icon';
 import { NavDrawer } from './NavDrawer';
-import { AppearanceSettings } from '@/features/appearance/AppearanceSettings';
-import { LanguageSelector } from '@/features/language/LanguageSelector';
+import { SettingsDialog } from '@/features/settings/SettingsDialog';
 
 /** Shared workspace: persistent navigation on desktop, an overlay on mobile. */
 const isWide = () => window.matchMedia('(min-width: 1024px)').matches;
@@ -57,8 +56,7 @@ export function AppShell({ children, initialPalette }) {
           <button type="button" className="workspace-menu" onClick={() => setOpen(!open)} aria-label={t(open ? 'Collapse navigation menu' : 'Open navigation menu')} aria-expanded={open}><Icon name="menu" /></button>
           <Link href="/" className="workspace-brand">TOEIC <b>900</b></Link>
           <span className="workspace-context">{t(inLesson ? 'Lesson navigation' : pathname.startsWith('/exam') ? 'Exam room' : 'Choose a lesson to get started')}</span>
-          <LanguageSelector />
-          <AppearanceSettings initialPalette={initialPalette} />
+          <SettingsDialog initialPalette={initialPalette} />
         </div>
         <main className="app-shell">{children}</main>
       </div>

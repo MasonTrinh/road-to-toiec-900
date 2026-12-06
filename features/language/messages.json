@@ -3054,11 +3054,6 @@
     "zh": "复制 {0} 个待学单词",
     "ko": "학습할 단어 {0}개 복사"
   },
-  "Appearance settings": {
-    "vi": "Cài đặt giao diện",
-    "zh": "外观设置",
-    "ko": "화면 설정"
-  },
   "Choose your colors. Changes are saved on this device.": {
     "vi": "Chọn màu bạn thích. Lựa chọn được lưu trên thiết bị này.",
     "zh": "选择喜欢的颜色，设置会保存在此设备上。",
@@ -4648,5 +4643,15 @@
     "vi": "Part 7 — Session 3 Unit 5: Bài báo về Ocean Crest Mall, e-mail và sơ đồ mặt bằng",
     "zh": "第 7 部分 — Session 3 Unit 5：Ocean Crest Mall 报道、邮件与平面图",
     "ko": "파트 7 — Session 3 Unit 5: Ocean Crest Mall 기사, 이메일과 평면도"
+  },
+  "Settings": {
+    "vi": "Cài đặt",
+    "zh": "设置",
+    "ko": "설정"
+  },
+  "Appearance": {
+    "vi": "Giao diện",
+    "zh": "外观",
+    "ko": "화면"
   }
 }
