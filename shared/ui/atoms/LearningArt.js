@@ -18,7 +18,7 @@ export function LearningArt({ kind = 'book', className = '' }) {
       <path d="M61 52h58c13 0 19 14 24 35s-5 29-15 20l-16-14H68l-16 14c-10 9-20 0-15-20s11-35 24-35Z" fill="var(--art-paper,#fff)" stroke="currentColor" strokeWidth="3" />
       <path d="M65 66v22M54 77h22" stroke="currentColor" strokeWidth="5" strokeLinecap="round" /><circle cx="112" cy="71" r="5" fill="currentColor" /><circle cx="125" cy="83" r="5" fill="currentColor" />
       <path d="m91 22 4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1 4-9Z" fill="currentColor" opacity=".65" />
-    </> : kind === 'pen' || kind === 'quiz' ? <>
+    </> : kind === 'quiz' ? <>
       <rect x="46" y="28" width="80" height="90" rx="10" fill="var(--art-paper,#fff)" stroke="currentColor" strokeWidth="4" transform="rotate(-5 86 73)" />
       <rect x="67" y="23" width="35" height="13" rx="5" fill="currentColor" />
       <path d="m59 55 4 4 8-9m7 5h29m-48 20 4 4 8-9m7 5h29m-48 20h36" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />

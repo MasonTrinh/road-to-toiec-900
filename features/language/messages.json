@@ -109,11 +109,6 @@
     "zh": "图片词汇",
     "ko": "그림 단어 학습"
   },
-  "Grammar exercises": {
-    "vi": "Bài tập ngữ pháp",
-    "zh": "语法练习",
-    "ko": "문법 연습"
-  },
   "Grammar quiz": {
     "vi": "Trắc nghiệm ngữ pháp",
     "zh": "语法测验",
@@ -354,20 +349,10 @@
     "zh": "检查",
     "ko": "확인"
   },
-  "Check all": {
-    "vi": "Kiểm tra tất cả",
-    "zh": "检查全部",
-    "ko": "모두 확인"
-  },
   "Checking your account": {
     "vi": "Đang kiểm tra tài khoản",
     "zh": "正在检查账户",
     "ko": "계정 확인 중"
-  },
-  "Clear label": {
-    "vi": "Xoá nhãn",
-    "zh": "清除标记",
-    "ko": "표시 지우기"
   },
   "Click a status label to change it. Missed words in the game are marked as To learn. Star words you want to review, even if they are already Known. Vietnamese meanings were added by AI. If a meaning needs correcting, edit": {
     "vi": "Bấm nhãn trạng thái để đổi. Từ trả lời sai trong game chuyển về Chưa học. Gắn sao cho từ muốn ôn dù đã biết. Nghĩa tiếng Việt do AI bổ sung; sửa nghĩa trong",
@@ -404,11 +389,6 @@
     "zh": "英越互译测验 · 错词返回待学习卡片",
     "ko": "영어 ↔ 베트남어 퀴즈 · 틀린 단어는 학습 필요 카드로 돌아갑니다"
   },
-  "Enter your Vietnamese translation…": {
-    "vi": "Nhập bản dịch tiếng Việt…",
-    "zh": "输入越南语译文…",
-    "ko": "베트남어 번역을 입력하세요…"
-  },
   "Exercise set not found: “": {
     "vi": "Không tìm thấy bài “",
     "zh": "找不到练习“",
@@ -418,11 +398,6 @@
     "vi": "Góc ngữ pháp — {0} cấu trúc",
     "zh": "语法园地 — {0}个结构",
     "ko": "문법 코너 — 구조 {0}개"
-  },
-  "Hide answers": {
-    "vi": "Ẩn đáp án",
-    "zh": "隐藏答案",
-    "ko": "정답 숨기기"
   },
   "Known": {
     "vi": "Đã biết",
@@ -448,16 +423,6 @@
     "vi": "Đã biết →",
     "zh": "已掌握 →",
     "ko": "학습 완료 →"
-  },
-  "Label “": {
-    "vi": "Gán nhãn cho “",
-    "zh": "标记“",
-    "ko": "표시할 구절: “"
-  },
-  "Label each sentence with S / V / O, then translate it into Vietnamese.": {
-    "vi": "Gạch S / V / O rồi dịch sang tiếng Việt.",
-    "zh": "标记句子的S / V / O，再翻译成越南语。",
-    "ko": "문장의 S / V / O를 표시한 뒤 베트남어로 번역하세요."
   },
   "Last attempt:": {
     "vi": "Lần gần nhất:",
@@ -498,11 +463,6 @@
     "vi": "Đang tải bài học",
     "zh": "正在加载课程内容",
     "ko": "수업 내용 불러오는 중"
-  },
-  "Look at each picture and enter the word. Practice clothes, prepositions of place, and locations.": {
-    "vi": "Nhìn hình và điền từ. Luyện trang phục, giới từ vị trí và địa điểm.",
-    "zh": "看图填写单词，练习服装、方位介词和地点。",
-    "ko": "그림을 보고 단어를 입력하세요. 의류, 위치 전치사, 장소를 연습합니다."
   },
   "Mark {0} as {1}": {
     "vi": "Đánh dấu {0} là {1}",
@@ -669,11 +629,6 @@
     "zh": "参考答案：",
     "ko": "예시 답안:"
   },
-  "Sample translation:": {
-    "vi": "Bản dịch mẫu:",
-    "zh": "参考译文：",
-    "ko": "번역 예시:"
-  },
   "Scan these four details in each picture before listening.": {
     "vi": "Quan sát bốn chi tiết này trước khi nghe.",
     "zh": "听录音前先查看图片中的这四个细节。",
@@ -683,16 +638,6 @@
     "vi": "Tìm từ, nghĩa hoặc IPA…",
     "zh": "搜索单词、释义或音标…",
     "ko": "단어, 뜻, 발음기호 검색…"
-  },
-  "Select a phrase above to label it": {
-    "vi": "Chọn cụm từ phía trên để gán nhãn",
-    "zh": "选择上方短语进行标记",
-    "ko": "위의 구절을 선택하여 표시하세요"
-  },
-  "Select a phrase, then choose a label below.": {
-    "vi": "Chọn cụm từ rồi chọn nhãn bên dưới.",
-    "zh": "选择短语，再选择下方的标记。",
-    "ko": "구절을 선택한 뒤 아래 표시를 선택하세요."
   },
   "Select an incorrect or unanswered question to review it and see the correct answer.": {
     "vi": "Bấm câu sai hoặc bỏ trống để xem câu hỏi và đáp án.",
@@ -764,16 +709,6 @@
     "zh": "状态",
     "ko": "상태"
   },
-  "Step 1 · label S / V / O": {
-    "vi": "Bước 1 · gạch S / V / O",
-    "zh": "第1步 · 标记S / V / O",
-    "ko": "1단계 · S / V / O 표시"
-  },
-  "Step 2 · translate into Vietnamese": {
-    "vi": "Bước 2 · dịch sang tiếng Việt",
-    "zh": "第2步 · 翻译成越南语",
-    "ko": "2단계 · 베트남어로 번역"
-  },
   "Studying as a guest": {
     "vi": "Đang học ẩn danh",
     "zh": "访客学习中",
@@ -838,11 +773,6 @@
     "vi": "Bản dịch",
     "zh": "翻译",
     "ko": "번역"
-  },
-  "Translations are not automatically graded. Compare yours with the sample; more than one translation may be correct.": {
-    "vi": "Bản dịch không chấm tự động. Tự đối chiếu với mẫu; có nhiều cách dịch đúng.",
-    "zh": "译文不会自动评分。请与参考译文对照，正确译法可能不止一种。",
-    "ko": "번역은 자동 채점하지 않습니다. 예시와 비교하세요. 여러 번역이 정답일 수 있습니다."
   },
   "Type what you hear…": {
     "vi": "Gõ lại lời bạn nghe…",
@@ -924,16 +854,6 @@
     "zh": "进度通过账户跨设备同步。",
     "ko": "진도는 계정을 통해 기기 간 동기화됩니다."
   },
-  "Your results are saved on this device. Select a question number to review or retry it.": {
-    "vi": "Kết quả lưu trên máy. Bấm số câu để xem lại hoặc làm lại.",
-    "zh": "结果保存在此设备。选择题号即可回顾或重做。",
-    "ko": "결과는 이 기기에 저장됩니다. 문제 번호를 선택해 복습하거나 다시 풀어보세요."
-  },
-  "Your saved answer. Click Retry to try again.": {
-    "vi": "Bài đã lưu. Bấm Làm lại để thử lại.",
-    "zh": "这是已保存的答案。点击重试可重新作答。",
-    "ko": "저장된 답안입니다. 다시 풀기를 눌러 재시도하세요."
-  },
   "Your test will be graded immediately. You cannot change your answers after submitting.": {
     "vi": "Nộp bài sẽ chấm ngay, không thể sửa đáp án.",
     "zh": "提交后立即评分，无法修改答案。",
@@ -969,11 +889,6 @@
     "zh": "答对题数",
     "ko": "정답 수"
   },
-  "enter a word…": {
-    "vi": "điền từ…",
-    "zh": "输入单词…",
-    "ko": "단어 입력…"
-  },
   "field in": {
     "vi": "trong",
     "zh": "字段，位于",
@@ -998,11 +913,6 @@
     "vi": "ảnh",
     "zh": "图片",
     "ko": "이미지"
-  },
-  "images with answer keys": {
-    "vi": "ảnh có đáp án",
-    "zh": "有答案的图片",
-    "ko": "정답이 있는 이미지"
   },
   "in this section. Unanswered questions count as incorrect.": {
     "vi": "trong phần này. Bỏ trống tính như sai.",
@@ -1149,11 +1059,6 @@
     "zh": "已掌握{0} / {1}",
     "ko": "{0} / {1} 학습 완료"
   },
-  "{0} images · clothes, prepositions of place, and locations": {
-    "vi": "{0} ảnh · trang phục, giới từ vị trí và địa điểm",
-    "zh": "{0}张图片 · 服装、方位介词和地点",
-    "ko": "이미지 {0}개 · 의류, 위치 전치사, 장소"
-  },
   "{0} of {1}": {
     "vi": "{0} trên {1}",
     "zh": "{0} / {1}",
@@ -1163,11 +1068,6 @@
     "vi": "{0} câu mỗi lượt · Anh ↔ Việt · phương án từ {1} từ của buổi học",
     "zh": "每轮{0}题 · 英越互译 · 选项来自本课{1}个单词",
     "ko": "라운드당 {0}문제 · 영어 ↔ 베트남어 · 이 수업의 단어 {1}개에서 선택지 구성"
-  },
-  "{0} sentences · label S / V / O, then translate": {
-    "vi": "{0} câu · gạch S / V / O rồi dịch",
-    "zh": "{0}个句子 · 标记S / V / O后翻译",
-    "ko": "문장 {0}개 · S / V / O 표시 후 번역"
   },
   "{0} sets · {1} questions": {
     "vi": "{0} bộ · {1} câu",
@@ -1249,11 +1149,6 @@
     "zh": "← 仍在学习",
     "ko": "← 아직 학습 중"
   },
-  "↺ Retry question": {
-    "vi": "↺ Làm lại câu này",
-    "zh": "↺ 重做此题",
-    "ko": "↺ 문제 다시 풀기"
-  },
   "↺ Review all words": {
     "vi": "↺ Ôn lại tất cả",
     "zh": "↺ 复习所有单词",
@@ -1273,11 +1168,6 @@
     "vi": "⚠️ Nhóm này chưa có đáp án. Thêm trường",
     "zh": "⚠️ 此组暂无答案。请添加",
     "ko": "⚠️ 이 그룹에는 정답이 없습니다. 추가할 항목:"
-  },
-  "✅ All labels are correct.": {
-    "vi": "✅ Gạch đúng hết.",
-    "zh": "✅ 所有标记正确。",
-    "ko": "✅ 모든 표시가 맞습니다."
   },
   "✅ Correct": {
     "vi": "✅ Đúng",
@@ -1319,11 +1209,6 @@
     "zh": "❌ 错误。",
     "ko": "❌ 오답입니다."
   },
-  "❌ Some labels are incorrect. Check the phrases outlined in red.": {
-    "vi": "❌ Có nhãn sai. Xem các cụm viền đỏ.",
-    "zh": "❌ 部分标记错误，请检查红框短语。",
-    "ko": "❌ 일부 표시가 틀렸습니다. 빨간 테두리 구절을 확인하세요."
-  },
   "📋 Copy {0} words to learn": {
     "vi": "📋 Chép {0} từ chưa học",
     "zh": "📋 复制{0}个待学习单词",
@@ -1333,11 +1218,6 @@
     "vi": "🔁 Nghe lại",
     "zh": "🔁 再听一次",
     "ko": "🔁 다시 듣기"
-  },
-  "🔒 Unlocks after labeling": {
-    "vi": "🔒 Mở khi gạch xong",
-    "zh": "🔒 完成标记后解锁",
-    "ko": "🔒 표시 완료 후 열림"
   },
   "🖼 No image available for this question": {
     "vi": "🖼 Câu này chưa có ảnh",
@@ -1368,11 +1248,6 @@
     "vi": ". Chọn phương án khác.",
     "zh": "。请尝试其他答案。",
     "ko": ". 다른 답을 선택하세요."
-  },
-  ". You can still type and save your answers.": {
-    "vi": ". Bạn vẫn có thể nhập và lưu bài.",
-    "zh": "。仍可输入并保存答案。",
-    "ko": ". 답을 입력하고 저장할 수 있습니다."
   },
   "All": {
     "vi": "Tất cả",
@@ -3163,11 +3038,6 @@
     "vi": "Luyện nghe, chính tả và ghép từ trong buổi học này.",
     "zh": "练习本课的听力、拼写与词义配对。",
     "ko": "이 수업의 단어로 듣기, 철자, 짝맞추기를 연습하세요."
-  },
-  "No answer key is available. You can still type and save your answers.": {
-    "vi": "Nhóm này chưa có đáp án. Bạn vẫn có thể điền từ và lưu bài làm.",
-    "zh": "此组暂无答案。你仍可填写并保存作答。",
-    "ko": "이 그룹에는 정답이 없습니다. 답을 입력하고 저장할 수 있습니다."
   },
   "Flip card": {
     "vi": "Lật thẻ",
