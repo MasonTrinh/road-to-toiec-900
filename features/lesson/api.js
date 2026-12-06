@@ -26,9 +26,23 @@ const COLLECTIONS = [
  * Một buổi học đầy đủ. Firestore lưu mỗi collection là một document trong
  * `days/<slug>/collections/` — nhìn ở console là hiểu ngay đang có gì.
  */
-export async function fetchDay(slug) {
-  const files = await fetchDayFiles(slug, COLLECTIONS);
-  return files ? assemble(slug, files) : null;
+const dayCache = new Map();
+export function fetchDay(slug) {
+  // Mở lại một buổi trong cùng phiên thì không đọc lại Firestore (nội dung ai cũng như nhau).
+  if (!dayCache.has(slug)) {
+    const request = fetchDayFiles(slug, COLLECTIONS)
+      .then((files) => (files ? assemble(slug, files) : null))
+      .then((day) => {
+        if (!day) dayCache.delete(slug); // rỗng hoặc lỗi thì lần sau thử lại
+        return day;
+      })
+      .catch((e) => {
+        dayCache.delete(slug);
+        throw e;
+      });
+    dayCache.set(slug, request);
+  }
+  return dayCache.get(slug);
 }
 
 /**

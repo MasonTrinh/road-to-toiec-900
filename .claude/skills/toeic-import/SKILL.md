@@ -62,7 +62,7 @@ Read `content/<slug>.raw.json` to understand how the session is laid out.
 
 ### Step 3 — Build each collection file
 
-Create `content/<slug>/` and write the files. Every file shares this shape:
+Create `content/<slug>/` and write the files in the day-folder shape below. When they are done, run `node scripts/migrate-content.mjs <slug>`: it moves the items into the library (`content/library/<collection>/<slug>.json`) and writes the day's ordered list (`content/days/<slug>.json`), after proving the rebuilt day equals what you wrote. From then on edit the LIBRARY and the day list, never `content/<slug>/` (that folder is rebuilt by `npm run build-content`). See `content/README.md`. Every file shares this shape:
 
 ```json
 { "collection": "<name>", "day": "<slug>", "title": "…", "schemaVersion": 1, "items": [] }
@@ -107,7 +107,7 @@ Two places; miss either one and the app will not see the new session:
 ### Step 6 — Verify, then report honestly
 
 ```bash
-node scripts/validate-content.mjs <slug>
+node scripts/validate-content.mjs <slug>   # rebuilds content/<slug>/ from the library first
 npm run build
 npm run push-assets   # upload new media, rewrite refs to CDN URLs, delete local copies
 npm run push-content <slug>

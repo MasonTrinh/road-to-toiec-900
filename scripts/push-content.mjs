@@ -1,47 +1,52 @@
 #!/usr/bin/env node
-// Đẩy nội dung từ content/<day>/*.json lên Firestore.
+// Đẩy nội dung lên Firestore. Nguồn: content/library/ (item) + content/days/ (danh sách buổi).
 //
 //   npm run push-content           đẩy mọi buổi trong content/days.json
 //   npm run push-content day-2     đẩy một buổi
 //   npm run push-content -- --dry  chỉ in ra sẽ ghi gì, không ghi thật
 //
-// Cấu trúc trên Firestore giữ nguyên hình dạng file trong repo, nhìn ở console
-// là hiểu ngay đang có gì:
+// Trên Firestore (xem services/paths.js):
 //
-//   meta/days                              { days: ["day-1", ...] }
-//   days/<slug>                            nội dung day.json + counts (số từ, số câu)
-//   days/<slug>/collections/<tên>          nội dung <tên>.json
+//   vocabulary/{id} theory/{id} listening/{id} exercises/{id} grammar/{id} quiz/{id}
+//                                   MỖI ITEM MỘT DOC — để xem, tìm, truy vấn xuyên buổi. App KHÔNG đọc.
+//   manifests/{slug}                danh sách có thứ tự của buổi: { sections: { <collection>: { items: [id…] } } }
+//   days/{slug}                     thông tin buổi + counts (trang chủ đọc cả bộ này, nên giữ nhẹ)
+//   bundles/{slug}                  BẢN ĐÓNG GÓI cả buổi, ráp sẵn: app đọc đúng 1 doc này để mở buổi
+//   meta/vocabulary-{phase}         chỉ mục từ vựng cả Phase cho game xuyên buổi
+//   meta/days                       { days: [slug…] }
+//   days/{slug}/collections/{name}  BẢN CŨ, vẫn ghi để bản web chưa deploy đọc được (bỏ bằng --no-legacy)
 //
-// Cần service account key. Tải ở Firebase Console → Project settings →
-// Service accounts → Generate new private key, rồi lưu vào:
-//   .cache/firebase-admin.json      (đã gitignore, TUYỆT ĐỐI không commit)
+// Bundle và chỉ mục là thứ SINH RA từ item + danh sách: đừng sửa tay trên console, lần push sau sẽ ghi đè.
+//
+// Cần service account key ở .cache/firebase-admin.json (đã gitignore, TUYỆT ĐỐI không commit).
 
-import { readFile, readdir } from 'node:fs/promises';
-import { existsSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { existsSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import { initializeApp, cert } from 'firebase-admin/app';
 import { getFirestore } from 'firebase-admin/firestore';
+import { buildBundle, buildDayFiles, readDayIndex, readJson, readLibrary, readManifest, writeView } from './lib/content.mjs';
+import { buildVocabularyIndex } from './lib/vocabulary-index.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const KEY_PATH = path.join(ROOT, '.cache', 'firebase-admin.json');
+const LIMIT = 900_000; // Firestore giới hạn 1 MB mỗi doc
 
-const readJson = async (p) => JSON.parse(await readFile(p, 'utf8'));
+const kb = (data) => `${(Buffer.byteLength(JSON.stringify(data)) / 1024).toFixed(0)} KB`;
 
-// Số lượng của một buổi, ghi kèm vào doc meta `days/<slug>`: trang chủ cần tổng số
-// từ và câu nghe của MỌI buổi mà không được tải nội dung của từng buổi.
-const countQuestions = (data) => (data.items || []).reduce((n, set) => n + (set.questions || []).length, 0);
-async function countsOf(dir, day) {
-  const read = async (name) => (day.collections.includes(name) && existsSync(path.join(dir, `${name}.json`)) ? readJson(path.join(dir, `${name}.json`)) : { items: [] });
-  return {
-    vocabulary: (await read('vocabulary')).items.length,
-    listening: countQuestions(await read('listening')),
-    exercises: countQuestions(await read('exercises')),
-  };
-}
+// Số lượng của một buổi, ghi kèm vào `days/<slug>`: trang chủ cần tổng số từ và câu nghe của MỌI
+// buổi mà không được tải nội dung của từng buổi.
+const countQuestions = (c) => (c?.items || []).reduce((n, set) => n + (set.questions || []).length, 0);
+const countsOf = (files) => ({
+  vocabulary: (files.vocabulary?.items || []).length,
+  listening: countQuestions(files.listening),
+  exercises: countQuestions(files.exercises),
+});
 
 async function main() {
   const args = process.argv.slice(2);
   const dry = args.includes('--dry');
+  const legacy = !args.includes('--no-legacy');
   const only = args.find((a) => !a.startsWith('--'));
 
   if (!dry && !existsSync(KEY_PATH)) {
@@ -54,65 +59,76 @@ async function main() {
     process.exit(1);
   }
 
-  const index = await readJson(path.join(ROOT, 'content', 'days.json'));
-  const slugs = only ? [only] : index.days;
+  const index = readDayIndex(ROOT);
+  const slugs = only ? [only] : index;
+  const lib = readLibrary(ROOT);
 
-  if (!dry) {
-    initializeApp({ credential: cert(await readJson(KEY_PATH)) });
-  }
+  if (!dry) initializeApp({ credential: cert(readJson(KEY_PATH)) });
   const store = dry ? null : getFirestore();
+  const writer = store?.bulkWriter();
+  const set = (ref, data) => { if (writer) writer.set(store.doc(ref), data); };
 
+  let failed = false;
   for (const slug of slugs) {
-    const dir = path.join(ROOT, 'content', slug);
-    if (!existsSync(dir)) {
-      console.error(`✖ không thấy thư mục content/${slug}`);
-      process.exitCode = 1;
+    if (!existsSync(path.join(ROOT, 'content', 'days', `${slug}.json`))) {
+      console.error(`✖ ${slug}: chưa có content/days/${slug}.json (chạy node scripts/migrate-content.mjs ${slug})`);
+      failed = true;
       continue;
     }
+    const manifest = readManifest(ROOT, slug);
+    const files = buildDayFiles(lib, manifest);
+    writeView(ROOT, slug, files); // bản dựng luôn khớp với thứ vừa đẩy
+    const counts = countsOf(files);
+    const { day } = files;
 
-    const day = await readJson(path.join(dir, 'day.json'));
     console.log(`\n${slug}`);
-    const counts = await countsOf(dir, day);
-    console.log(`  days/${slug}  ← day.json  ${JSON.stringify(counts)}`);
-    if (store) await store.doc(`days/${slug}`).set({ ...day, counts });
+    console.log(`  days/${slug}  ${JSON.stringify(counts)}`);
+    set(`days/${slug}`, { ...day, counts });
+    set(`manifests/${slug}`, { slug, sections: manifest.sections });
 
-    const files = (await readdir(dir)).filter((f) => f.endsWith('.json') && f !== 'day.json');
-    for (const f of files) {
-      const name = f.replace(/\.json$/, '');
-      if (!day.collections.includes(name)) {
-        console.log(`  ⚠ bỏ qua ${f} — day.json không khai collection này`);
-        continue;
-      }
-      const data = await readJson(path.join(dir, f));
-      const bytes = Buffer.byteLength(JSON.stringify(data));
-      // Firestore giới hạn 1 MB mỗi document. Nội dung bài học rất xa mức đó,
-      // nhưng cứ cảnh báo sớm còn hơn để lỗi lúc ghi.
-      if (bytes > 900_000) {
-        console.error(`  ✖ ${f} nặng ${(bytes / 1024).toFixed(0)} KB — sát giới hạn 1 MB của Firestore`);
-        process.exitCode = 1;
-        continue;
-      }
-      console.log(`  days/${slug}/collections/${name}  ← ${f}  (${(bytes / 1024).toFixed(0)} KB)`);
-      if (store) await store.doc(`days/${slug}/collections/${name}`).set(data);
+    let items = 0;
+    for (const [collection, { items: ids }] of Object.entries(manifest.sections)) {
+      for (const id of ids) set(`${collection}/${id}`, lib.get(collection).get(id).item);
+      items += ids.length;
     }
+    console.log(`  ${items} item riêng (vocabulary/…, theory/…, listening/…)`);
 
-    // Collection đã bỏ khỏi day.json thì xóa luôn tài liệu cũ trên Firestore,
-    // không thì app vẫn đọc được bản cũ và hiện lại phần đã gỡ.
-    if (store) {
-      const stored = await store.collection(`days/${slug}/collections`).get();
-      for (const d of stored.docs) {
-        if (day.collections.includes(d.id)) continue;
-        console.log(`  ✂ xóa days/${slug}/collections/${d.id} (không còn trong day.json)`);
-        await d.ref.delete();
+    const bundle = buildBundle(files);
+    bundle.sourceHash = createHash('sha1').update(JSON.stringify(files)).digest('hex').slice(0, 12);
+    if (Buffer.byteLength(JSON.stringify(bundle)) > LIMIT) {
+      console.error(`  ✖ bundles/${slug} nặng ${kb(bundle)} — sát giới hạn 1 MB của Firestore`);
+      failed = true;
+      continue;
+    }
+    console.log(`  bundles/${slug}  (${kb(bundle)})`);
+    set(`bundles/${slug}`, bundle);
+
+    if (legacy) {
+      for (const [name, data] of Object.entries(files)) {
+        if (name === 'day') continue;
+        set(`days/${slug}/collections/${name}`, data);
       }
+      console.log('  days/…/collections/*  (bản cũ cho web chưa deploy)');
     }
   }
 
-  const list = only ? Array.from(new Set([...index.days, only])) : index.days;
-  console.log(`\nmeta/days  ← [${list.join(', ')}]`);
-  if (store) await store.doc('meta/days').set({ days: list });
+  // Chỉ mục từ theo Phase: dựng lại từ MỌI buổi của Phase đó, kể cả khi chỉ đẩy một buổi.
+  const everySlug = Array.from(new Set([...index, ...(only ? [only] : [])]));
+  const vocabIndex = await buildVocabularyIndex(ROOT, everySlug);
+  const touched = only ? [...vocabIndex].filter(([, words]) => words.some((w) => w.day === only)) : [...vocabIndex];
+  for (const [phase, words] of touched) {
+    if (Buffer.byteLength(JSON.stringify(words)) > LIMIT) { console.error(`  ✖ meta/vocabulary-${phase} sát giới hạn 1 MB`); failed = true; continue; }
+    console.log(`meta/vocabulary-${phase}  ← ${words.length} từ  (${kb(words)})`);
+    set(`meta/vocabulary-${phase}`, { phase, words });
+  }
 
-  console.log(dry ? '\n(--dry: chưa ghi gì cả)' : '\n✓ đã đẩy lên Firestore');
+  const list = only ? Array.from(new Set([...index, only])) : index;
+  console.log(`\nmeta/days  ← [${list.join(', ')}]`);
+  set('meta/days', { days: list });
+
+  if (writer) await writer.close();
+  if (failed) process.exitCode = 1;
+  console.log(dry ? '\n(--dry: chưa ghi gì cả)' : failed ? '\n✖ đẩy xong nhưng có lỗi ở trên' : '\n✓ đã đẩy lên Firestore');
 }
 
 main().catch((e) => {

@@ -97,7 +97,7 @@ async function main() {
   const onlySet = rest.includes('--set') ? rest[rest.indexOf('--set') + 1] : null;
 
   const bin = await findWhisper();
-  const file = path.join(ROOT, 'content', slug, 'listening.json');
+  const file = path.join(ROOT, 'content', 'library', 'listening', `${slug}.json`);
   const data = JSON.parse(await readFile(file, 'utf8'));
 
   const tmp = await mkdtemp(path.join(tmpdir(), 'toeic-'));

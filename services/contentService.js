@@ -15,10 +15,19 @@ import { paths } from './paths';
  * Các tài liệu thô của một buổi: `{ day, <collection>: data, … }`, hoặc null nếu
  * không có. Chỉ nhận những collection nằm trong \`allowed\`.
  */
+// Đọc `bundles/<slug>` — cả buổi trong MỘT doc, một lần đọc. Chưa có bundle (chưa push bằng bản
+// mới) thì rơi về bản cũ `days/<slug>` + `collections/*`.
 export async function fetchDayFiles(slug, allowed) {
   const store = db();
   if (!store) return null;
   try {
+    const bundle = await getDoc(doc(store, ...paths.bundle(slug)));
+    if (bundle.exists()) {
+      // builtAt / sourceHash là dấu vết nguồn, không phải một collection.
+      const { builtAt, sourceHash, ...files } = bundle.data();
+      return Object.fromEntries(Object.entries(files).filter(([name]) => name === 'day' || allowed.includes(name)));
+    }
+
     const daySnap = await getDoc(doc(store, ...paths.day(slug)));
     if (!daySnap.exists()) return null;
     const files = { day: daySnap.data() };

@@ -9,6 +9,7 @@
 
 import { readFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import path from 'node:path';
 import { mediaChecker } from './lib/media.mjs';
 
@@ -203,6 +204,9 @@ async function validateDay(slug) {
 
   }
 }
+
+// Bản dựng content/<slug>/ phải khớp thư viện trước khi kiểm.
+execFileSync(process.execPath, ['scripts/build-content.mjs'], { stdio: 'inherit' });
 
 const index = await readJson('content/days.json');
 const targets = process.argv[2] ? [process.argv[2]] : index.days;

@@ -15,10 +15,13 @@ const counts = new Map();
 const unknown = [];
 let changed = 0;
 
-for (const dir of readdirSync('content').filter((d) => d.startsWith('day-'))) {
-  for (const collection of ['listening', 'exercises']) {
-    const file = `content/${dir}/${collection}.json`;
-    if (!existsSync(file)) continue;
+// Sửa thẳng ở thư viện (content/library/), không phải bản dựng content/<slug>/.
+for (const collection of ['listening', 'exercises']) {
+  const libDir = `content/library/${collection}`;
+  if (!existsSync(libDir)) continue;
+  for (const name of readdirSync(libDir).filter((f) => f.endsWith('.json'))) {
+    const dir = name.replace(/.json$/, '');
+    const file = `${libDir}/${name}`;
     const raw = readFileSync(file, 'utf8');
     const data = JSON.parse(raw);
     let touched = false;
