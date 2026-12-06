@@ -1,0 +1,44 @@
+{
+  "collection": "theory",
+  "day": "day-29",
+  "title": "Theory",
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "d29-t-homework",
+      "type": "wordGroups",
+      "title": "Day 20 — homework",
+      "groups": {
+        "Online homework": [
+          "Bài nghe trên web lớp (study.thaylongtoeic.com), chỉ nghe 100 câu: Đề 2023 Test 6 — Part 1 (6 câu), Part 2 (25 câu), Part 3 (39 câu) và Part 4 (30 câu).",
+          "Audio, ảnh và câu hỏi lấy từ web lớp. Web không công bố đáp án, nên đáp án do AI suy luận từ audio, ảnh và hình. Part 4 có lời thoại do máy chép; Part 1–3 dùng lại bản đã nhập ở các ngày trước."
+        ],
+        "Class listening": [
+          "Xem lại bài nghe trên lớp: Chapter 6 — 8 bài nói Part 4 (câu 1–24), nghe và chép lại. Lời thoại và đáp án chính thức lấy từ file key và file bài giảng của lớp (file không có câu hỏi).",
+          "Đáp án chính thức của 24 câu trên lớp: 1–3 C D A · 4–6 A C D · 7–9 D A B · 10–12 D C C · 13–15 B D B · 16–18 C A B · 19–21 D C A · 22–24 D C A."
+        ],
+        "Self-practice listening": [
+          "Phần nghe trên Drive không bắt buộc (đã làm trên web), dùng để tự luyện thêm.",
+          "Full Test 1 — Part 1 (6 câu, có ảnh), Part 2 (25 câu), Part 3 (39 câu) và Part 4 (30 câu), cắt từ một file nghe trên Drive. Ảnh và hình cắt từ Test 1.pdf.",
+          "Test 5 — Part 4 (câu 71–100, 10 bài nói) từ thư mục TEST 5 trên Drive. Đề này khác Test 5 của các ngày trước.",
+          "Drive chưa có đáp án, nên đáp án do AI suy luận từ audio, ảnh và hình, lời thoại do máy chép."
+        ],
+        "Vocabulary": [
+          "Ôn tập từ vựng. Không có flashcard mới ở buổi này nên chọn 25 từ khó từ bài đọc Part 7 Unit 5 và các bài nghe, xếp từ khó xuống dễ.",
+          "Nghĩa tiếng Việt, loại từ và phiên âm do AI soạn nên cần soát lại. Câu ví dụ lấy từ chính tài liệu."
+        ],
+        "Grammar practice": [
+          "Phần ngữ pháp: tổng hợp câu bị động và làm bài trên lớp (Part 5 — tính từ và dạng từ, 40 câu). Câu hỏi, nghĩa các phương án, ghi chú và bản dịch lấy từ file KEY ADJ E5 trong thư mục KEY HW. File key không ghi sẵn chữ cái đáp án, nên đáp án A–D do AI suy ra từ phần ghi chú và bản dịch."
+        ],
+        "Reading practice": [
+          "Hoàn thành phần đọc: Part 7 — Session 3 Unit 5, 1 bài luyện (2 câu) và 7 bài đọc nhiều đoạn (35 câu) từ tài liệu D20 S3 UNIT5.pdf. Dịch kỹ và học từ vựng.",
+          "Drive chưa có đáp án, nên đáp án, giải thích và bản dịch do AI biên soạn."
+        ],
+        "Homework review": [
+          "Chữa bài tập về nhà buổi trước (Day 19): đáp án chính thức có trong thư mục KEY HW trên Drive — Test 4 Part 4 (câu 71–100), Test 10 và D19 S3 Unit 4."
+        ]
+      },
+      "source": "user"
+    }
+  ]
+}

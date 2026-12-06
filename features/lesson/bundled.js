@@ -10,21 +10,17 @@ import d1day from '@/content/day-1/day.json';
 import d1grammar from '@/content/day-1/grammar.json';
 import d1theory from '@/content/day-1/theory.json';
 import d1vocabulary from '@/content/day-1/vocabulary.json';
-import d1translation from '@/content/day-1/translation.json';
 import d1listening from '@/content/day-1/listening.json';
-import d1pictures from '@/content/day-1/pictures.json';
 import d1quiz from '@/content/day-1/quiz.json';
 
 import d2day from '@/content/day-2/day.json';
 import d2grammar from '@/content/day-2/grammar.json';
 import d2theory from '@/content/day-2/theory.json';
 import d2vocabulary from '@/content/day-2/vocabulary.json';
-import d2translation from '@/content/day-2/translation.json';
 import d2listening from '@/content/day-2/listening.json';
 
 import d3day from '@/content/day-3/day.json';
 import d3vocabulary from '@/content/day-3/vocabulary.json';
-import d3translation from '@/content/day-3/translation.json';
 import d3listening from '@/content/day-3/listening.json';
 
 import d4day from '@/content/day-4/day.json';
@@ -41,13 +37,11 @@ import d5listening from '@/content/day-5/listening.json';
 import d6day from '@/content/day-6/day.json';
 import d6vocabulary from '@/content/day-6/vocabulary.json';
 import d6theory from '@/content/day-6/theory.json';
-import d6translation from '@/content/day-6/translation.json';
 import d6listening from '@/content/day-6/listening.json';
 
 import d7day from '@/content/day-7/day.json';
 import d7vocabulary from '@/content/day-7/vocabulary.json';
 import d7theory from '@/content/day-7/theory.json';
-import d7translation from '@/content/day-7/translation.json';
 import d7listening from '@/content/day-7/listening.json';
 
 import d8day from '@/content/day-8/day.json';
@@ -160,8 +154,14 @@ import d28vocabulary from '@/content/day-28/vocabulary.json';
 import d28theory from '@/content/day-28/theory.json';
 import d28listening from '@/content/day-28/listening.json';
 import d28exercises from '@/content/day-28/exercises.json';
+import d29day from '@/content/day-29/day.json';
+import d29vocabulary from '@/content/day-29/vocabulary.json';
+import d29theory from '@/content/day-29/theory.json';
+import d29listening from '@/content/day-29/listening.json';
+import d29exercises from '@/content/day-29/exercises.json';
 
 const REGISTRY = {
+  'day-29': { day: d29day, vocabulary: d29vocabulary, theory: d29theory, listening: d29listening, exercises: d29exercises },
   'day-28': { day: d28day, vocabulary: d28vocabulary, theory: d28theory, listening: d28listening, exercises: d28exercises },
   'day-27': { day: d27day, vocabulary: d27vocabulary, theory: d27theory, listening: d27listening, exercises: d27exercises },
   'day-26': { day: d26day, vocabulary: d26vocabulary, theory: d26theory, listening: d26listening, exercises: d26exercises },
@@ -227,9 +227,7 @@ const REGISTRY = {
     grammar: d1grammar,
     theory: d1theory,
     vocabulary: d1vocabulary,
-    translation: d1translation,
     listening: d1listening,
-    pictures: d1pictures,
     quiz: d1quiz,
   },
   'day-2': {
@@ -237,13 +235,11 @@ const REGISTRY = {
     grammar: d2grammar,
     theory: d2theory,
     vocabulary: d2vocabulary,
-    translation: d2translation,
     listening: d2listening,
   },
   'day-3': {
     day: d3day,
     vocabulary: d3vocabulary,
-    translation: d3translation,
     listening: d3listening,
   },
   'day-4': {
@@ -263,14 +259,12 @@ const REGISTRY = {
     day: d6day,
     vocabulary: d6vocabulary,
     theory: d6theory,
-    translation: d6translation,
     listening: d6listening,
   },
   'day-7': {
     day: d7day,
     vocabulary: d7vocabulary,
     theory: d7theory,
-    translation: d7translation,
     listening: d7listening,
   },
   'day-8': {
