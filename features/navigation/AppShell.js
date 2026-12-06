@@ -6,7 +6,7 @@ import { useEffect, useState } from 'react';
 import { MidAutumnScene } from '@/shared/ui/organisms/MidAutumnScene';
 import { WomenDayScene } from '@/shared/ui/organisms/WomenDayScene';
 import { HaGiangScene } from '@/shared/ui/organisms/HaGiangScene';
-import { ACTIVE_EVENT } from '@/shared/lib/event';
+import { useActiveEvent } from '@/shared/lib/EventProvider';
 import Link from 'next/link';
 import { Icon } from '@/shared/ui/atoms/Icon';
 import { NavDrawer } from './NavDrawer';
@@ -18,6 +18,7 @@ const isWide = () => window.matchMedia('(min-width: 1024px)').matches;
 
 export function AppShell({ children, initialPalette }) {
   const t = useTranslation();
+  const event = useActiveEvent();
   const pathname = usePathname() || '/';
   const inLesson = pathname.startsWith('/day/');
 
@@ -39,11 +40,11 @@ export function AppShell({ children, initialPalette }) {
 
   return (
     <div className={`shell ${open ? 'drawer-open' : ''}`}>
-      {/* Bật/tắt hiệu ứng lễ hội là quyết định của người viết code, ở
-          shared/lib/event.js — không phải một công tắc cho người học. */}
-      {ACTIVE_EVENT === 'mid-autumn' && <MidAutumnScene />}
-      {ACTIVE_EVENT === 'women-day' && <WomenDayScene />}
-      {ACTIVE_EVENT === 'ha-giang' && <HaGiangScene />}
+      {/* Bật/tắt hiệu ứng lễ hội do người vận hành chọn ở Dev zone (/dev) — không
+          phải một công tắc cho người học. */}
+      {event === 'mid-autumn' && <MidAutumnScene />}
+      {event === 'women-day' && <WomenDayScene />}
+      {event === 'ha-giang' && <HaGiangScene />}
 
       <NavDrawer
         open={open}

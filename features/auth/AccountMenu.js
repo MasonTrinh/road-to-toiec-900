@@ -22,7 +22,10 @@ function Mark({ children, on }) {
 
 export function AccountMenu() {
   const t = useTranslation();
-  const { cloud, ready, user, anonymous, busy, error, signIn, signOut } = useAuth();
+  // name/photo/email lấy từ hồ sơ Google do AuthProvider dựng sẵn — KHÔNG đọc
+  // user.displayName / user.photoURL: tài khoản nâng cấp từ phiên ẩn danh để trống hai
+  // trường đó, hồ sơ thật nằm ở providerData.
+  const { cloud, ready, anonymous, busy, error, name, photo, email, signIn, signOut } = useAuth();
 
   if (!cloud) {
     return (
@@ -45,7 +48,7 @@ export function AccountMenu() {
   }
 
   const label = busy === 'merge' ? 'Merging progress…' : busy === 'in' ? 'Opening Google…' : null;
-  const name = user.displayName || user.email;
+  const who = name || email;
 
   return (
     <div className="account-menu">
@@ -57,12 +60,12 @@ export function AccountMenu() {
       >
         {anonymous ? (
           <Mark>?</Mark>
-        ) : user.photoURL ? (
-          <img className="account-avatar" src={user.photoURL} alt="" referrerPolicy="no-referrer" />
+        ) : photo ? (
+          <img className="account-avatar" src={photo} alt="" referrerPolicy="no-referrer" />
         ) : (
-          <Mark on>{(name || '?').charAt(0).toUpperCase()}</Mark>
+          <Mark on>{(who || '?').charAt(0).toUpperCase()}</Mark>
         )}
-        <span className="account-name">{anonymous ? t('Studying as a guest') : name}</span>
+        <span className="account-name">{anonymous ? t('Studying as a guest') : t('Hello, {0}', [who])}</span>
       </div>
 
       {anonymous ? (

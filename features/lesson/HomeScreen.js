@@ -10,8 +10,10 @@ import { NavCard } from '@/shared/ui/molecules/NavCard';
 import { NavCardSkeleton } from '@/shared/ui/molecules/NavCardSkeleton';
 import { LessonNumberArt } from './LessonNumberArt';
 import { StudyArt } from '@/shared/ui/molecules/StudyArt';
+import { RoadArt } from '@/shared/ui/molecules/RoadArt';
 import { DayRow } from './DayRow';
-import { countQuestions } from './stats';
+import { useCustomer } from '@/features/customer/CustomerProvider';
+import { useDayIndex } from './useDayIndex';
 import { useDayList } from './useDayList';
 import { lessonPhases } from './phases';
 
@@ -30,13 +32,21 @@ function Stat({ value, label, loading }) {
 
 export function HomeScreen() {
   const t = useTranslation();
-  const { days, loading } = useDayList();
+  // Danh sách rút gọn của MỌI buổi (chỉ tên và số lượng) để dựng tab Phase và các con số
+  // ở đầu trang; nội dung đầy đủ chỉ tải cho Phase đang mở.
+  const { days: index, loading: indexLoading } = useDayIndex();
+  const { lastPhase, ready: customerReady, setLastPhase } = useCustomer();
   const [selectedPhase, setSelectedPhase] = useState(null);
-  const phases = lessonPhases(days);
+  const phases = lessonPhases(index);
   const latest = phases.at(-1);
-  const active = phases.find((group) => group.phase === selectedPhase) || latest;
-  const totalVocab = days.reduce((n, d) => n + d.vocabulary.length, 0);
-  const totalAudio = days.reduce((n, d) => n + countQuestions(d), 0);
+  // Phase vừa bấm, rồi Phase đã lưu (localStorage khi chưa đăng nhập, customer khi đã có). Không
+  // xác định được thì vào Phase 1 — không đoán là Phase mới nhất.
+  const active = phases.find((group) => group.phase === (selectedPhase ?? lastPhase)) || phases[0];
+  const { days, loading: listLoading } = useDayList(customerReady && active ? active.days.map((d) => d.slug) : null);
+  const loading = indexLoading || !customerReady;
+  const phaseLoading = Boolean(active) && listLoading;
+  const totalVocab = index.reduce((n, d) => n + (d.counts.vocabulary || 0), 0);
+  const totalAudio = index.reduce((n, d) => n + (d.counts.listening || 0), 0);
 
   return (
     <div className="home-dashboard">
@@ -45,11 +55,11 @@ export function HomeScreen() {
 
 
         <div className="stat-row">
-          <Stat value={days.length} label={t('lessons')} loading={loading} />
+          <Stat value={index.length} label={t('lessons')} loading={loading} />
           <Stat value={totalVocab} label={t('words')} loading={loading} />
-          <Stat value={totalAudio} label={t('listening questions')} loading={loading} />
+          <Stat value={totalAudio} label={t('Listening')} loading={loading} />
         </div>
-      </div><StudyArt /></div>
+      </div><StudyArt /><RoadArt /></div>
 
       <EventGreeting />
 
@@ -70,7 +80,7 @@ export function HomeScreen() {
                 type="button"
                 className={`home-phase ${active?.phase === group.phase ? 'is-active' : ''}`}
                 aria-pressed={active?.phase === group.phase}
-                onClick={() => setSelectedPhase(group.phase)}
+                onClick={() => { setSelectedPhase(group.phase); setLastPhase(group.phase); }}
               >
                 <b>{t('Phase {0}', [group.phase])}</b>
                 <span className="caption">
@@ -84,15 +94,21 @@ export function HomeScreen() {
           <LeaderboardButton />
           </div>
 
+          {phaseLoading ? (
+            <LoadingBlock label={t('Loading lessons')}>
+              <NavCardSkeleton />
+              <NavCardSkeleton />
+            </LoadingBlock>
+          ) : (
           <div className="lesson-grid">
-          {active?.days.map((d) => <DayRow key={d.slug} day={d} />)}
+          {days.map((d) => <DayRow key={d.slug} day={d} />)}
 
           {/* Thẻ "buổi tiếp theo" chỉ hiện khi đã biết có bao nhiêu buổi — lúc
               đang tải nó sẽ đánh số 01 rồi nhảy sang 02, trông như lỗi. */}
           {active && active.phase === latest.phase && (
             <NavCard
               empty
-              art={<LessonNumberArt no={Math.max(...days.map((day) => day.no)) + 1} />}
+              art={<LessonNumberArt no={Math.max(...index.map((day) => day.no)) + 1} />}
               artLayout="side"
               tone="mint"
               title={t('Next lesson')}
@@ -100,6 +116,7 @@ export function HomeScreen() {
             />
           )}
           </div>
+          )}
         </div>
       )}
 

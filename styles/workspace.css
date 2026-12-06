@@ -87,6 +87,7 @@ button { touch-action: manipulation; }
 .hero.home-intro h1 { font-size: 27px; margin: 9px 0 18px; background: none; -webkit-text-fill-color: currentColor; color: var(--text); }
 .home-intro .eyebrow { color: var(--brand); }
 .study-art { color: var(--brand); width: 260px; height: 148px; flex-shrink: 0; }
+.road-art { display: none; color: var(--brand); }
 .stat-row { justify-content: flex-start; gap: 0; margin-top: 0; }
 .stat { text-align: left; padding: 0 24px; border-right: 1px solid var(--border); }
 .stat:first-child { padding-left: 0; }
@@ -389,10 +390,14 @@ button { touch-action: manipulation; }
   .vocab-table td:nth-child(3) .caption { display: inline; }
 }
 @media (min-width:1101px) {
-  .home-dashboard { display: grid; grid-template-columns: 280px minmax(0,1fr); gap: 24px; align-items: start; }
-  .home-summary .hero.home-intro { flex-direction: column; align-items: stretch; padding: 22px; gap: 16px; }
+  .home-dashboard { display: grid; grid-template-columns: 280px minmax(0,1fr); gap: 24px; align-items: stretch; }
+  /* Thẻ bên trái dài bằng cả trang: chữ ở trên, hình minh hoạ dồn xuống đáy. */
+  .home-summary { display: flex; flex-direction: column; gap: 16px; }
+  .home-summary .hero.home-intro { flex: 1; margin-bottom: 0; flex-direction: column; align-items: stretch; justify-content: space-between; padding: 22px; gap: 16px; }
   .home-summary .hero.home-intro h1 { font-size: 25px; margin: 10px 0 24px; }
-  .home-summary .study-art { width: 100%; height: 145px; }
+  /* Thẻ dài bằng cả trang thì dùng hình dọc, lấp phần còn lại dưới chữ. */
+  .home-summary .study-art { display: none; }
+  .home-summary .road-art { display: block; flex: 1 1 0; width: 100%; height: 0; min-height: 220px; }
   .home-summary .stat { padding: 0 12px; }
   .home-summary .stat:first-child { padding-left: 0; }
   .home-summary .stat:last-child { padding-right: 0; }
@@ -474,3 +479,4 @@ button { touch-action: manipulation; }
  .classic-result td:nth-child(2) { grid-column: 1; grid-row: 2; }
  .classic-result td:last-child { grid-column: 2; grid-row: 1 / 3; align-self: center; }
 }
+
