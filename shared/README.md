@@ -28,7 +28,7 @@ sense in any project: `shuffle.js` (Fisher-Yates plus `pick`), `text.js`
 
 A component that reads domain state (`useAuth`, `useProgress`, `useDay`), fetches
 anything, or knows the shape of our data (`word`, `meaningVi`, `questions`,
-`tokens`) does **not** belong here — it belongs to a feature. `AccountBar` and
+`tokens`) does **not** belong here — it belongs to a feature. `AccountMenu` and
 `CopyUnknown` look like organisms and are not, for exactly that reason.
 
 No barrel files. Import the file itself, so an import line shows what it depends on.

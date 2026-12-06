@@ -2,8 +2,6 @@
 
 import { useTranslation } from '@/features/language/LanguageProvider';
 import { useState } from 'react';
-import { AccountBar } from '@/features/auth/AccountBar';
-import { ExamRoomButton } from '@/features/exam/ExamRoomButton';
 import { LeaderboardButton } from '@/features/leaderboard/LeaderboardButton';
 import { EventGreeting } from '@/shared/ui/atoms/EventGreeting';
 import { Skeleton } from '@/shared/ui/atoms/Skeleton';
@@ -55,15 +53,6 @@ export function HomeScreen() {
 
       <EventGreeting />
 
-      <AccountBar
-        trailing={
-          <>
-            <ExamRoomButton />
-            <LeaderboardButton />
-          </>
-        }
-      />
-
       </aside>
       <div className="home-catalog">
       {loading ? (
@@ -73,6 +62,7 @@ export function HomeScreen() {
         </LoadingBlock>
       ) : (
         <div className="stack">
+          <div className="home-phase-bar">
           <div className="home-phases" role="group" aria-label={t('Study phases')}>
             {phases.map((group) => (
               <button
@@ -90,6 +80,8 @@ export function HomeScreen() {
                 </span>
               </button>
             ))}
+          </div>
+          <LeaderboardButton />
           </div>
 
           <div className="lesson-grid">

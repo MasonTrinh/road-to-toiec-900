@@ -11,6 +11,7 @@ import Link from 'next/link';
 import { Icon } from '@/shared/ui/atoms/Icon';
 import { NavDrawer } from './NavDrawer';
 import { SettingsDialog } from '@/features/settings/SettingsDialog';
+import { AccountMenu } from '@/features/auth/AccountMenu';
 
 /** Shared workspace: persistent navigation on desktop, an overlay on mobile. */
 const isWide = () => window.matchMedia('(min-width: 1024px)').matches;
@@ -56,6 +57,7 @@ export function AppShell({ children, initialPalette }) {
           <button type="button" className="workspace-menu" onClick={() => setOpen(!open)} aria-label={t(open ? 'Collapse navigation menu' : 'Open navigation menu')} aria-expanded={open}><Icon name="menu" /></button>
           <Link href="/" className="workspace-brand">TOEIC <b>900</b></Link>
           <span className="workspace-context">{t(inLesson ? 'Lesson navigation' : pathname.startsWith('/exam') ? 'Exam room' : 'Choose a lesson to get started')}</span>
+          <AccountMenu />
           <SettingsDialog initialPalette={initialPalette} />
         </div>
         <main className="app-shell">{children}</main>

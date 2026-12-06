@@ -493,22 +493,25 @@
 }
 
 /* Thanh tài khoản: tiến độ đang nằm ở đâu, và đổi được chỗ đó. */
-.account {
+.account-menu {
+  position: relative;
   display: flex;
   align-items: center;
-  gap: var(--space-3);
-  padding: var(--space-3) var(--space-4);
-  margin-bottom: var(--space-4);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  background: var(--surface);
-  box-shadow: var(--shadow-sm);
+  gap: var(--space-2);
+  margin-left: auto;
+  min-width: 0;
+}
+.account-who {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: 0;
 }
 .account-mark,
 .account-avatar {
   flex: none;
-  width: 34px;
-  height: 34px;
+  width: 30px;
+  height: 30px;
   border-radius: var(--radius-full);
 }
 .account-mark {
@@ -527,45 +530,27 @@
   object-fit: cover;
   border: 1px solid var(--border);
 }
-.account-who {
+.account-name {
   min-width: 0;
-  flex: 1;
-}
-.account-who b {
-  display: block;
-  font-size: var(--text-sm);
-  font-weight: var(--weight-medium);
-  line-height: var(--leading-snug);
+  max-width: 160px;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
 }
-.account-who span {
-  display: block;
-  font-size: var(--text-xs);
-  color: var(--text-muted);
-  line-height: var(--leading-snug);
+.account-error {
+  position: absolute;
+  top: calc(100% + var(--space-2));
+  right: 0;
+  z-index: 5;
+  width: max-content;
+  max-width: min(320px, 90vw);
 }
-.account-action {
-  flex: none;
-}
-@media (max-width: 640px) {
-  .account {
-    flex-wrap: wrap;
-  }
-  .account-action {
-    width: 100%;
-  }
-  /* Màn hẹp: mỗi nút một dòng, chiếm trọn bề ngang. Hai nút nhỏ nằm sát nhau
-     trên điện thoại là hai vùng bấm hẹp kề nhau — dễ bấm nhầm sang cái bên
-     cạnh, mà ở đây cái bên cạnh là đăng nhập. */
-  .account-action .btn-group {
-    flex-direction: column;
-    align-items: stretch;
-  }
-  .account-action .btn {
-    width: 100%;
-    justify-content: center;
+/* Chật chỗ thì bỏ tên đi, còn avatar và nút. */
+@media (max-width: 1100px) {
+  .account-name {
+    display: none;
   }
 }
 
@@ -2252,67 +2237,6 @@ th {
   }
 }
 
-.language-bar {
-  height: 52px;
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  padding: 0 var(--space-5);
-}
-.language-picker {
-  position: relative;
-  z-index: 65;
-}
-.language-trigger {
-  display: flex;
-  align-items: center;
-  gap: var(--space-2);
-  min-height: 36px;
-  padding: var(--space-2) var(--space-3);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-full);
-  background: var(--surface);
-  color: var(--text-muted);
-  font: inherit;
-  font-size: var(--text-sm);
-  cursor: pointer;
-  transition: border-color var(--fast), background var(--fast);
-}
-.language-trigger:hover,
-.language-trigger.is-open {
-  color: var(--brand);
-  border-color: var(--brand);
-  background: var(--brand-surface);
-}
-.language-chevron {
-  transition: transform var(--fast);
-}
-.language-trigger.is-open .language-chevron {
-  transform: rotate(180deg);
-}
-.language-popover {
-  position: absolute;
-  right: 0;
-  top: calc(100% + var(--space-2));
-  width: min(280px, calc(100vw - var(--space-6)));
-  padding: var(--space-2);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  background: var(--surface);
-  box-shadow: var(--shadow-lg);
-  animation: modal-rise var(--fast) var(--ease);
-}
-.language-heading {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-1);
-  padding: var(--space-3);
-  font-size: var(--text-sm);
-}
-.language-heading span {
-  color: var(--text-muted);
-  font-size: var(--text-xs);
-}
 .language-options {
   display: flex;
   flex-direction: column;
@@ -2356,12 +2280,10 @@ th {
 .language-check {
   font-weight: var(--weight-bold);
 }
-.language-trigger:focus-visible,
 .language-option:focus-visible {
   outline: 2px solid var(--brand);
   outline-offset: 2px;
 }
-.language-flag,
 .language-symbol {
   font-size: 22px;
   line-height: 1;

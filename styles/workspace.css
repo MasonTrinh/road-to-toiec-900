@@ -18,9 +18,6 @@ button { touch-action: manipulation; }
 .workspace-brand { color: var(--text); font-size: 15px; white-space: nowrap; letter-spacing: .03em; }
 .workspace-brand b { color: var(--brand); }
 .workspace-context { border-left: 1px solid var(--border-strong); padding-left: 16px; color: var(--text-muted); font-size: 13px; }
-.workspace-bar .language-bar { padding: 0; height: auto; margin-left: auto; }
-.language-trigger { min-height: 44px; background: var(--surface); border-radius: var(--radius-md); font-size: 13px; }
-.language-popover { z-index: 70; }
 .drawer { background: var(--surface); }
 .drawer-head { min-height: 84px; padding: 16px 12px 16px 18px; border: 0; }
 .drawer-brand { display: flex; align-items: center; gap: 10px; font-size: 16px; font-weight: 500; }
@@ -96,10 +93,7 @@ button { touch-action: manipulation; }
 .stat:last-child { border: 0; }
 .stat b { font-size: 24px; line-height: 1.3; }
 .stat span { font-size: 12px; margin-top: 4px; }
-.account { margin-bottom: 16px; padding: 12px 16px; background: transparent; border-radius: 12px; box-shadow: none; gap: 12px; }
-.account-who b { font-size: 13px; }
-.account-who span { font-size: 12px; }
-.account-mark, .account-avatar { width: 34px; height: 34px; font-size: 18px; }
+.home-phase-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 .home-phases { display: flex; gap: 8px; margin: 0; }
 .home-phase { border: 1px solid var(--border); border-radius: 10px; padding: 8px 14px; min-height: 52px; background: transparent; text-align: left; cursor: pointer; }
 .home-phase b { font-size: 13px; }
@@ -264,7 +258,6 @@ button { touch-action: manipulation; }
   .workspace-context { display: none; }
   .workspace-brand { font-size: 14px; }
   .workspace-menu { width: 40px; }
-  .language-trigger { padding: 8px 10px; }
   .drawer { width: min(290px,calc(100vw - 44px)); }
   .drawer-head .drawer-handle { width: 44px; }
   h1 { font-size: 25px; }
@@ -278,10 +271,6 @@ button { touch-action: manipulation; }
   .stat { padding: 0 14px; min-width: 0; }
   .stat b { font-size: 23px; }
   .stat span { font-size: 11px; }
-  .account { padding: 10px 0; flex-wrap: wrap; }
-  .account-who { flex: 1; min-width: 180px; }
-  .account-action { margin-left: 0; width: 100%; justify-content: flex-start; }
-  .account-action .btn { flex: 1; }
   .lesson-grid, .activity-grid { grid-template-columns: 1fr; gap: 10px; }
   .lesson-grid .nav-card { min-height: 100px; }
   .nav-card { padding: 14px; gap: 12px; }
@@ -409,10 +398,6 @@ button { touch-action: manipulation; }
   .home-summary .stat:last-child { padding-right: 0; }
   .home-summary .stat b { font-size: 22px; }
   .home-summary .stat span { font-size: 11px; }
-  .home-summary .account { align-items: flex-start; flex-wrap: wrap; padding: 12px 0; }
-  .home-summary .account-who { flex: 1; min-width: 180px; }
-  .home-summary .account-action { width: 100%; margin: 4px 0 0; }
-  .home-summary .account-action .btn-group { justify-content: flex-start; }
   .home-catalog .lesson-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; }
   .home-catalog .lesson-grid .nav-card { min-height: 102px; padding: 12px; gap: 10px; }
   .home-catalog .lesson-grid .nav-card .meta { margin-top: 5px; font-size: 11px; }
