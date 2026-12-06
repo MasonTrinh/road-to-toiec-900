@@ -2192,7 +2192,7 @@
       "id": "d28-t10-p1",
       "code": "t10-p1",
       "title": "Full Test 10 — Part 1",
-      "subtitle": "Drive homework (self-practice) · AI-generated answers · listen and choose",
+      "subtitle": "Drive homework (self-practice) · official answer key · listen and choose",
       "part": 1,
       "choices": [
         "A",
@@ -2221,7 +2221,7 @@
           "source": {
             "audio": "drive",
             "image": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2240,7 +2240,7 @@
           "source": {
             "audio": "drive",
             "image": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2259,7 +2259,7 @@
           "source": {
             "audio": "drive",
             "image": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2278,7 +2278,7 @@
           "source": {
             "audio": "drive",
             "image": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2297,7 +2297,7 @@
           "source": {
             "audio": "drive",
             "image": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2316,7 +2316,7 @@
           "source": {
             "audio": "drive",
             "image": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         }
@@ -2326,7 +2326,7 @@
       "id": "d28-t10-p2",
       "code": "t10-p2",
       "title": "Full Test 10 — Part 2",
-      "subtitle": "Drive homework (self-practice) · AI-generated answers · listen and choose",
+      "subtitle": "Drive homework (self-practice) · official answer key · listen and choose",
       "part": 2,
       "choices": [
         "A",
@@ -2353,7 +2353,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2371,7 +2371,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2389,7 +2389,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2407,7 +2407,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2425,7 +2425,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2443,7 +2443,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2461,7 +2461,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2479,7 +2479,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2497,7 +2497,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2515,7 +2515,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2533,7 +2533,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2551,7 +2551,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2569,7 +2569,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2587,7 +2587,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2605,7 +2605,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2623,7 +2623,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2641,7 +2641,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2659,7 +2659,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2677,7 +2677,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2695,7 +2695,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2713,7 +2713,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2731,7 +2731,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2749,7 +2749,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2767,7 +2767,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2785,7 +2785,7 @@
           },
           "source": {
             "audio": "drive",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         }
@@ -2795,7 +2795,7 @@
       "id": "d28-t10-p3",
       "code": "t10-p3",
       "title": "Full Test 10 — Part 3",
-      "subtitle": "Drive homework (self-practice) · Part 3 · AI-generated answers · listen and choose",
+      "subtitle": "Drive homework (self-practice) · Part 3 · official answer key · listen and choose",
       "part": 3,
       "choices": [
         "A",
@@ -2827,7 +2827,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2849,7 +2849,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2871,7 +2871,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2893,7 +2893,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2915,7 +2915,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2937,7 +2937,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2959,7 +2959,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -2981,7 +2981,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3003,7 +3003,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3025,7 +3025,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3047,7 +3047,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3069,7 +3069,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3091,7 +3091,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3113,7 +3113,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3135,7 +3135,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3157,7 +3157,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3179,7 +3179,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3201,7 +3201,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3223,7 +3223,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3245,7 +3245,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3267,7 +3267,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3289,7 +3289,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3311,7 +3311,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3333,7 +3333,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3355,7 +3355,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3377,7 +3377,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3399,7 +3399,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3421,7 +3421,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3443,7 +3443,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3465,7 +3465,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3488,7 +3488,7 @@
             "image": "pdf",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3511,7 +3511,7 @@
             "image": "pdf",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3534,7 +3534,7 @@
             "image": "pdf",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3557,7 +3557,7 @@
             "image": "pdf",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3580,7 +3580,7 @@
             "image": "pdf",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3603,7 +3603,7 @@
             "image": "pdf",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3626,7 +3626,7 @@
             "image": "pdf",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3649,7 +3649,7 @@
             "image": "pdf",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3672,7 +3672,7 @@
             "image": "pdf",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         }
@@ -3682,7 +3682,7 @@
       "id": "d28-t10-p4",
       "code": "t10-p4",
       "title": "Full Test 10 — Part 4",
-      "subtitle": "Drive homework (self-practice) · Part 4 · AI-generated answers · listen and choose",
+      "subtitle": "Drive homework (self-practice) · Part 4 · official answer key · listen and choose",
       "part": 4,
       "choices": [
         "A",
@@ -3714,7 +3714,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3736,7 +3736,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3758,7 +3758,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3780,7 +3780,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3802,7 +3802,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3824,7 +3824,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3846,7 +3846,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3868,7 +3868,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3890,7 +3890,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3912,7 +3912,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3934,7 +3934,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3956,7 +3956,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -3978,7 +3978,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -4000,7 +4000,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -4022,7 +4022,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -4044,7 +4044,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -4066,7 +4066,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -4088,7 +4088,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -4110,7 +4110,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -4132,7 +4132,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -4154,7 +4154,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -4176,7 +4176,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -4198,7 +4198,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -4220,7 +4220,7 @@
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -4243,7 +4243,7 @@
             "image": "pdf",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -4266,7 +4266,7 @@
             "image": "pdf",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -4289,7 +4289,7 @@
             "image": "pdf",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -4312,7 +4312,7 @@
             "image": "pdf",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -4335,7 +4335,7 @@
             "image": "pdf",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         },
@@ -4358,7 +4358,7 @@
             "image": "pdf",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
+            "answer": "drive",
             "transcript": "whisper"
           }
         }
@@ -4368,7 +4368,7 @@
       "id": "d28-t4-p4",
       "code": "t4-p4",
       "title": "Test 4 — Part 4",
-      "subtitle": "Drive homework (self-practice) · Part 4 · AI-generated answers · listen and choose",
+      "subtitle": "Drive homework (self-practice) · Part 4 · official answer key · listen and choose",
       "part": 4,
       "choices": [
         "A",
@@ -4395,13 +4395,13 @@
             "D": "Car parts"
           },
           "answer": "C",
-          "transcript": "Hi Ms. Kim, this is Thomas from Super Supplies. We received your order for 50 black 1 inch 3 ring binders. Unfortunately, those binders are no longer being carried by our warehouses. I do have a few alternative options to offer you though. We can send you the same brand but in blue instead of black for the same price. Or we can offer you the same product but made by a different brand for 20 cents more per binder. If neither of these options is suitable, we can cancel your order. Please let me know what you'd like to do. You can reach me directly at 202-555-0146.",
+          "transcript": "Hi, Ms. Kim. This is Thomas from Super Supplies. We received your order for fifty black one-inch three-ring binders. Unfortunately, those binders are no longer being carried by our warehouses. I do have a few alternative options to offer you, though. We can send you the same brand, but in blue instead of black, for the same price. Or we can offer you the same product, but, uh, made by a different brand, for twenty cents more per binder. If neither of these options is suitable, we can cancel your order. Please let me know what you'd like to do. You can reach me directly at 202-555-0146.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -4417,13 +4417,13 @@
             "D": "Accepting an item in a different color or brand"
           },
           "answer": "D",
-          "transcript": "Hi Ms. Kim, this is Thomas from Super Supplies. We received your order for 50 black 1 inch 3 ring binders. Unfortunately, those binders are no longer being carried by our warehouses. I do have a few alternative options to offer you though. We can send you the same brand but in blue instead of black for the same price. Or we can offer you the same product but made by a different brand for 20 cents more per binder. If neither of these options is suitable, we can cancel your order. Please let me know what you'd like to do. You can reach me directly at 202-555-0146.",
+          "transcript": "Hi, Ms. Kim. This is Thomas from Super Supplies. We received your order for fifty black one-inch three-ring binders. Unfortunately, those binders are no longer being carried by our warehouses. I do have a few alternative options to offer you, though. We can send you the same brand, but in blue instead of black, for the same price. Or we can offer you the same product, but, uh, made by a different brand, for twenty cents more per binder. If neither of these options is suitable, we can cancel your order. Please let me know what you'd like to do. You can reach me directly at 202-555-0146.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -4439,13 +4439,13 @@
             "D": "By mailing in a form"
           },
           "answer": "B",
-          "transcript": "Hi Ms. Kim, this is Thomas from Super Supplies. We received your order for 50 black 1 inch 3 ring binders. Unfortunately, those binders are no longer being carried by our warehouses. I do have a few alternative options to offer you though. We can send you the same brand but in blue instead of black for the same price. Or we can offer you the same product but made by a different brand for 20 cents more per binder. If neither of these options is suitable, we can cancel your order. Please let me know what you'd like to do. You can reach me directly at 202-555-0146.",
+          "transcript": "Hi, Ms. Kim. This is Thomas from Super Supplies. We received your order for fifty black one-inch three-ring binders. Unfortunately, those binders are no longer being carried by our warehouses. I do have a few alternative options to offer you, though. We can send you the same brand, but in blue instead of black, for the same price. Or we can offer you the same product, but, uh, made by a different brand, for twenty cents more per binder. If neither of these options is suitable, we can cancel your order. Please let me know what you'd like to do. You can reach me directly at 202-555-0146.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -4461,13 +4461,13 @@
             "D": "Cleaning"
           },
           "answer": "D",
-          "transcript": "Do your kitchen floors refuse to shine? Has your clutter spread beyond your control? Contact the Maids of Midtown for a free consultation. Our highly trained full-time staff will tackle even the most difficult household tasks and get any apartment or house sparkling and ready for visitors. The local community has trusted us for 50 years to keep their spaces spotless, so call us today and join our ranks of satisfied customers. Buy a cleaning package and get your first cleaning for 25% off.",
+          "transcript": "Do your kitchen floors refuse to shine? Has your clutter spread beyond your control? Contact the Maids of Midtown for a free consultation. Our highly trained, full-time staff will tackle even the most difficult household tasks and get any apartment or house sparkling and ready for visitors. The local community has trusted us for fifty years to keep their spaces spotless, so call us today and join our ranks of satisfied customers. Buy a cleaning package and get your first cleaning for twenty-five percent off.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -4483,13 +4483,13 @@
             "D": "It has been operating for a long time."
           },
           "answer": "D",
-          "transcript": "Do your kitchen floors refuse to shine? Has your clutter spread beyond your control? Contact the Maids of Midtown for a free consultation. Our highly trained full-time staff will tackle even the most difficult household tasks and get any apartment or house sparkling and ready for visitors. The local community has trusted us for 50 years to keep their spaces spotless, so call us today and join our ranks of satisfied customers. Buy a cleaning package and get your first cleaning for 25% off.",
+          "transcript": "Do your kitchen floors refuse to shine? Has your clutter spread beyond your control? Contact the Maids of Midtown for a free consultation. Our highly trained, full-time staff will tackle even the most difficult household tasks and get any apartment or house sparkling and ready for visitors. The local community has trusted us for fifty years to keep their spaces spotless, so call us today and join our ranks of satisfied customers. Buy a cleaning package and get your first cleaning for twenty-five percent off.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -4505,13 +4505,13 @@
             "D": "Paying with cash"
           },
           "answer": "B",
-          "transcript": "Do your kitchen floors refuse to shine? Has your clutter spread beyond your control? Contact the Maids of Midtown for a free consultation. Our highly trained full-time staff will tackle even the most difficult household tasks and get any apartment or house sparkling and ready for visitors. The local community has trusted us for 50 years to keep their spaces spotless, so call us today and join our ranks of satisfied customers. Buy a cleaning package and get your first cleaning for 25% off.",
+          "transcript": "Do your kitchen floors refuse to shine? Has your clutter spread beyond your control? Contact the Maids of Midtown for a free consultation. Our highly trained, full-time staff will tackle even the most difficult household tasks and get any apartment or house sparkling and ready for visitors. The local community has trusted us for fifty years to keep their spaces spotless, so call us today and join our ranks of satisfied customers. Buy a cleaning package and get your first cleaning for twenty-five percent off.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -4527,13 +4527,13 @@
             "D": "Beverage equipment"
           },
           "answer": "B",
-          "transcript": "Ready to save money? Big Shop Plus is offering a special 20% off deal on all its paper products for the home or office. Notebooks, planners, calendars and more. Visit aisle four and stock up. Now we have a lot of shoppers here today. Save yourself time in the cashier's lines by using our new automated to check out service. Simply scan your items and swipe your credit card in the machine and you're done. Shopping for the holiday weekend will stay open an extra two hours on Thursday until 11 p.m. We hope you take advantage of these convenient hours.",
+          "transcript": "Ready to save money? Big Shop Plus is offering a special twenty percent off deal on all its paper products for the home or office—notebooks, planners, calendars, and more. Visit Aisle 4 and stock up. Now... we have a lot of shoppers here today. Save yourself time in the cashier's lines by using our new automated check-out service—simply scan your items and swipe your credit card in the machine, and you're done. Shopping for the holiday weekend? We'll stay open an extra two hours on Thursday—until 11 P.M. We hope you take advantage of these convenient hours.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -4549,13 +4549,13 @@
             "D": "To warn about items being out of stock"
           },
           "answer": "C",
-          "transcript": "Ready to save money? Big Shop Plus is offering a special 20% off deal on all its paper products for the home or office. Notebooks, planners, calendars and more. Visit aisle four and stock up. Now we have a lot of shoppers here today. Save yourself time in the cashier's lines by using our new automated to check out service. Simply scan your items and swipe your credit card in the machine and you're done. Shopping for the holiday weekend will stay open an extra two hours on Thursday until 11 p.m. We hope you take advantage of these convenient hours.",
+          "transcript": "Ready to save money? Big Shop Plus is offering a special twenty percent off deal on all its paper products for the home or office—notebooks, planners, calendars, and more. Visit Aisle 4 and stock up. Now... we have a lot of shoppers here today. Save yourself time in the cashier's lines by using our new automated check-out service—simply scan your items and swipe your credit card in the machine, and you're done. Shopping for the holiday weekend? We'll stay open an extra two hours on Thursday—until 11 P.M. We hope you take advantage of these convenient hours.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -4571,13 +4571,13 @@
             "D": "Provide home deliveries"
           },
           "answer": "C",
-          "transcript": "Ready to save money? Big Shop Plus is offering a special 20% off deal on all its paper products for the home or office. Notebooks, planners, calendars and more. Visit aisle four and stock up. Now we have a lot of shoppers here today. Save yourself time in the cashier's lines by using our new automated to check out service. Simply scan your items and swipe your credit card in the machine and you're done. Shopping for the holiday weekend will stay open an extra two hours on Thursday until 11 p.m. We hope you take advantage of these convenient hours.",
+          "transcript": "Ready to save money? Big Shop Plus is offering a special twenty percent off deal on all its paper products for the home or office—notebooks, planners, calendars, and more. Visit Aisle 4 and stock up. Now... we have a lot of shoppers here today. Save yourself time in the cashier's lines by using our new automated check-out service—simply scan your items and swipe your credit card in the machine, and you're done. Shopping for the holiday weekend? We'll stay open an extra two hours on Thursday—until 11 P.M. We hope you take advantage of these convenient hours.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -4593,13 +4593,13 @@
             "D": "A symposium"
           },
           "answer": "D",
-          "transcript": "I've divided up the tasks that we need accomplished for our symposium on Friday. Chen, please create and post signs to direct participants to the auditorium. Mark, you're in charge of meeting the audio visual crew at 8am to show them how we'd like the microphones and podium set up and to us how the videotaping will proceed. Sarah, you will bring the name tags, symposium programmes and sign-in sheets and staff the registration table to greet participants as they arrive. Minjoon, you will come to the reception area 30 minutes before each break to make sure that the catering services have set up the coffee and tea and also help Sarah as needed.",
+          "transcript": "I've divided up the tasks that we need accomplished for our symposium on Friday. Chen, please create and post signs to direct participants to the auditorium. Mark, you're in charge of meeting the audiovisual crew at 8:00 A.M. to show them how we'd like the microphones and podium set up, and to discuss how the videotaping will proceed. Sarah, you will bring the, uh, nametags, symposium programs, and sign-in sheets, and staff the registration table to greet participants as they arrive. Min-Joon, you will come to the reception area thirty minutes before each break to make sure that the catering services have set up the coffee and tea, and also help Sarah as needed.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -4615,13 +4615,13 @@
             "D": "It will have 80 participants."
           },
           "answer": "A",
-          "transcript": "I've divided up the tasks that we need accomplished for our symposium on Friday. Chen, please create and post signs to direct participants to the auditorium. Mark, you're in charge of meeting the audio visual crew at 8am to show them how we'd like the microphones and podium set up and to us how the videotaping will proceed. Sarah, you will bring the name tags, symposium programmes and sign-in sheets and staff the registration table to greet participants as they arrive. Minjoon, you will come to the reception area 30 minutes before each break to make sure that the catering services have set up the coffee and tea and also help Sarah as needed.",
+          "transcript": "I've divided up the tasks that we need accomplished for our symposium on Friday. Chen, please create and post signs to direct participants to the auditorium. Mark, you're in charge of meeting the audiovisual crew at 8:00 A.M. to show them how we'd like the microphones and podium set up, and to discuss how the videotaping will proceed. Sarah, you will bring the, uh, nametags, symposium programs, and sign-in sheets, and staff the registration table to greet participants as they arrive. Min-Joon, you will come to the reception area thirty minutes before each break to make sure that the catering services have set up the coffee and tea, and also help Sarah as needed.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -4637,13 +4637,13 @@
             "D": "Ushering audience members"
           },
           "answer": "C",
-          "transcript": "I've divided up the tasks that we need accomplished for our symposium on Friday. Chen, please create and post signs to direct participants to the auditorium. Mark, you're in charge of meeting the audio visual crew at 8am to show them how we'd like the microphones and podium set up and to us how the videotaping will proceed. Sarah, you will bring the name tags, symposium programmes and sign-in sheets and staff the registration table to greet participants as they arrive. Minjoon, you will come to the reception area 30 minutes before each break to make sure that the catering services have set up the coffee and tea and also help Sarah as needed.",
+          "transcript": "I've divided up the tasks that we need accomplished for our symposium on Friday. Chen, please create and post signs to direct participants to the auditorium. Mark, you're in charge of meeting the audiovisual crew at 8:00 A.M. to show them how we'd like the microphones and podium set up, and to discuss how the videotaping will proceed. Sarah, you will bring the, uh, nametags, symposium programs, and sign-in sheets, and staff the registration table to greet participants as they arrive. Min-Joon, you will come to the reception area thirty minutes before each break to make sure that the catering services have set up the coffee and tea, and also help Sarah as needed.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -4659,13 +4659,13 @@
             "D": "Windy weather"
           },
           "answer": "A",
-          "transcript": "This is Hobart's weather from 7KNF The Scoop. I hope you packed your sunscreen. You're going to need it. There's not a cloud in the sky and without any wind it's going to be bright all day long. This is good news for the charity swim race Hobart Heroes because it won't get rained out like last year. The fundraiser all has a lot of spectators, so expect large crowds on the beach. And don't forget to bring a light coat if you do go out because temperatures might be a little cool, especially in the evening. Now, stay tuned to The Scoop for sports updates from Tim Herbert.",
+          "transcript": "This is Hobart's Weather from 7KNF The Scoop. I hope you packed your sunscreen—you're going to need it. There's not a cloud in the sky, and without any wind, it's going to be bright all day long. This is good news for the charity swim race, Hobart Heroes, because it won't get rained out like last year. The fund-raiser always has a lot of spectators, so expect large crowds on the beach. And don't forget to bring a light coat if you do go out because temperatures might be a little cool, especially in the evening. Now, stay tuned to The Scoop for sports updates from Tim Herbert.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -4681,13 +4681,13 @@
             "D": "It is the last day of a festival."
           },
           "answer": "C",
-          "transcript": "This is Hobart's weather from 7KNF The Scoop. I hope you packed your sunscreen. You're going to need it. There's not a cloud in the sky and without any wind it's going to be bright all day long. This is good news for the charity swim race Hobart Heroes because it won't get rained out like last year. The fundraiser all has a lot of spectators, so expect large crowds on the beach. And don't forget to bring a light coat if you do go out because temperatures might be a little cool, especially in the evening. Now, stay tuned to The Scoop for sports updates from Tim Herbert.",
+          "transcript": "This is Hobart's Weather from 7KNF The Scoop. I hope you packed your sunscreen—you're going to need it. There's not a cloud in the sky, and without any wind, it's going to be bright all day long. This is good news for the charity swim race, Hobart Heroes, because it won't get rained out like last year. The fund-raiser always has a lot of spectators, so expect large crowds on the beach. And don't forget to bring a light coat if you do go out because temperatures might be a little cool, especially in the evening. Now, stay tuned to The Scoop for sports updates from Tim Herbert.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -4703,13 +4703,13 @@
             "D": "An advertisement for swimming gear"
           },
           "answer": "C",
-          "transcript": "This is Hobart's weather from 7KNF The Scoop. I hope you packed your sunscreen. You're going to need it. There's not a cloud in the sky and without any wind it's going to be bright all day long. This is good news for the charity swim race Hobart Heroes because it won't get rained out like last year. The fundraiser all has a lot of spectators, so expect large crowds on the beach. And don't forget to bring a light coat if you do go out because temperatures might be a little cool, especially in the evening. Now, stay tuned to The Scoop for sports updates from Tim Herbert.",
+          "transcript": "This is Hobart's Weather from 7KNF The Scoop. I hope you packed your sunscreen—you're going to need it. There's not a cloud in the sky, and without any wind, it's going to be bright all day long. This is good news for the charity swim race, Hobart Heroes, because it won't get rained out like last year. The fund-raiser always has a lot of spectators, so expect large crowds on the beach. And don't forget to bring a light coat if you do go out because temperatures might be a little cool, especially in the evening. Now, stay tuned to The Scoop for sports updates from Tim Herbert.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -4725,13 +4725,13 @@
             "D": "A software manufacturer"
           },
           "answer": "D",
-          "transcript": "Okay, one last thing before we end this meeting about our marketing mix. So far we've been advertising our companies business software products mostly in business journals you know traditional paper publications we've tried to stay with our old plan for months but to our disappointment the management has once again suggested an action plan that would have us here on this marketing team with focusing exclusively on web-based advertising. Well, I know what you're going to say, so instead what I'd like us to do today is look over some copies of the region's top trade journals and business magazines and see if we might want to advertise in any of them. Here they are.",
+          "transcript": "OK. One last thing before we end this meeting—about our marketing mix. So far we've been advertising our company's business software products mostly in business journals—you know, traditional paper publications. We've tried to stay with our old plan for months. But to our disappointment, the management has once again suggested an action plan that would have us here on this marketing team with focusing exclusively on Web-based advertising. Well, I know what you're going to say. So, instead—what I'd like us to do today is look over some copies of the region's top trade journals and business magazines and see if we might want to advertise in any of them. Here they are.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -4747,13 +4747,13 @@
             "D": "A product needs further testing."
           },
           "answer": "B",
-          "transcript": "Okay, one last thing before we end this meeting about our marketing mix. So far we've been advertising our companies business software products mostly in business journals you know traditional paper publications we've tried to stay with our old plan for months but to our disappointment the management has once again suggested an action plan that would have us here on this marketing team with focusing exclusively on web-based advertising. Well, I know what you're going to say, so instead what I'd like us to do today is look over some copies of the region's top trade journals and business magazines and see if we might want to advertise in any of them. Here they are.",
+          "transcript": "OK. One last thing before we end this meeting—about our marketing mix. So far we've been advertising our company's business software products mostly in business journals—you know, traditional paper publications. We've tried to stay with our old plan for months. But to our disappointment, the management has once again suggested an action plan that would have us here on this marketing team with focusing exclusively on Web-based advertising. Well, I know what you're going to say. So, instead—what I'd like us to do today is look over some copies of the region's top trade journals and business magazines and see if we might want to advertise in any of them. Here they are.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -4769,13 +4769,13 @@
             "D": "Train new interns"
           },
           "answer": "B",
-          "transcript": "Okay, one last thing before we end this meeting about our marketing mix. So far we've been advertising our companies business software products mostly in business journals you know traditional paper publications we've tried to stay with our old plan for months but to our disappointment the management has once again suggested an action plan that would have us here on this marketing team with focusing exclusively on web-based advertising. Well, I know what you're going to say, so instead what I'd like us to do today is look over some copies of the region's top trade journals and business magazines and see if we might want to advertise in any of them. Here they are.",
+          "transcript": "OK. One last thing before we end this meeting—about our marketing mix. So far we've been advertising our company's business software products mostly in business journals—you know, traditional paper publications. We've tried to stay with our old plan for months. But to our disappointment, the management has once again suggested an action plan that would have us here on this marketing team with focusing exclusively on Web-based advertising. Well, I know what you're going to say. So, instead—what I'd like us to do today is look over some copies of the region's top trade journals and business magazines and see if we might want to advertise in any of them. Here they are.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -4791,13 +4791,13 @@
             "D": "To obtain donation information"
           },
           "answer": "C",
-          "transcript": "You have reached the voicemail of Mary Kennedy at the Eastside Community Center. If you are calling to schedule a tour of the facilities, please contact the employee at our reception desk at extension 131. For all other purposes, you can reach me during my regular hours, Monday through Friday, 8 a.m. to 4 p.m., Saturdays from 9 a.m. to 12 p.m. Please leave me a message that states your name, phone number, and the purpose of your call, and I'll get back to you as soon as I can.",
+          "transcript": "You have reached the voice mail of Mary Kennedy at the Eastside Community Center. If you are calling to schedule a tour of the facilities, please contact the employee at our reception desk at extension 131. For all other purposes, you can reach me during my regular hours, Monday through Friday, 8:00 A.M. to 4:00 P.M., and Saturdays from 9:00 A.M. to 12:00 P.M. Please leave me a message that states your name, phone number, and the purpose of your call, and I'll get back to you as soon as I can.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -4813,13 +4813,13 @@
             "D": "At 9 A.M. on Sunday"
           },
           "answer": "C",
-          "transcript": "You have reached the voicemail of Mary Kennedy at the Eastside Community Center. If you are calling to schedule a tour of the facilities, please contact the employee at our reception desk at extension 131. For all other purposes, you can reach me during my regular hours, Monday through Friday, 8 a.m. to 4 p.m., Saturdays from 9 a.m. to 12 p.m. Please leave me a message that states your name, phone number, and the purpose of your call, and I'll get back to you as soon as I can.",
+          "transcript": "You have reached the voice mail of Mary Kennedy at the Eastside Community Center. If you are calling to schedule a tour of the facilities, please contact the employee at our reception desk at extension 131. For all other purposes, you can reach me during my regular hours, Monday through Friday, 8:00 A.M. to 4:00 P.M., and Saturdays from 9:00 A.M. to 12:00 P.M. Please leave me a message that states your name, phone number, and the purpose of your call, and I'll get back to you as soon as I can.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -4835,13 +4835,13 @@
             "D": "A registration number"
           },
           "answer": "B",
-          "transcript": "You have reached the voicemail of Mary Kennedy at the Eastside Community Center. If you are calling to schedule a tour of the facilities, please contact the employee at our reception desk at extension 131. For all other purposes, you can reach me during my regular hours, Monday through Friday, 8 a.m. to 4 p.m., Saturdays from 9 a.m. to 12 p.m. Please leave me a message that states your name, phone number, and the purpose of your call, and I'll get back to you as soon as I can.",
+          "transcript": "You have reached the voice mail of Mary Kennedy at the Eastside Community Center. If you are calling to schedule a tour of the facilities, please contact the employee at our reception desk at extension 131. For all other purposes, you can reach me during my regular hours, Monday through Friday, 8:00 A.M. to 4:00 P.M., and Saturdays from 9:00 A.M. to 12:00 P.M. Please leave me a message that states your name, phone number, and the purpose of your call, and I'll get back to you as soon as I can.",
           "source": {
             "audio": "drive",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -4857,14 +4857,14 @@
             "D": "An art festival"
           },
           "answer": "D",
-          "transcript": "Hi Brad, I'm calling to give you a couple of instructions regarding the booth we'll be operating at Corbin Arena for the Art Festival on Saturday. All the paintings and drawings we're selling are in boxes in the storage room. What you need to do is pick up the boxes and unload them at our booth. I've emailed you a map of the arena. Our booth will be located directly in front of the entrance, so just walk straight after you enter through the gates. We have a great location next to the gift shop, so it'll be a busy area and good for business. If you have any questions, give me a call. Thanks!",
+          "transcript": "Hi, Brad. I'm calling to give you a couple of instructions regarding the booth we'll be operating at Corbin Arena for the art festival on Saturday. All the paintings and drawings we're selling are in boxes in the storage room. What you need to do is pick up the boxes and unload them at our booth. I've e-mailed you a map of the arena. Our booth will be located directly in front of the entrance. So just walk straight after you enter through the gates. We have a great location next to the gift shop, so it'll be a busy area and good for business. If you have any questions, give me a call. Thanks.",
           "source": {
             "audio": "drive",
             "image": "pdf",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -4880,14 +4880,14 @@
             "D": "Meet near an entrance"
           },
           "answer": "A",
-          "transcript": "Hi Brad, I'm calling to give you a couple of instructions regarding the booth we'll be operating at Corbin Arena for the Art Festival on Saturday. All the paintings and drawings we're selling are in boxes in the storage room. What you need to do is pick up the boxes and unload them at our booth. I've emailed you a map of the arena. Our booth will be located directly in front of the entrance, so just walk straight after you enter through the gates. We have a great location next to the gift shop, so it'll be a busy area and good for business. If you have any questions, give me a call. Thanks!",
+          "transcript": "Hi, Brad. I'm calling to give you a couple of instructions regarding the booth we'll be operating at Corbin Arena for the art festival on Saturday. All the paintings and drawings we're selling are in boxes in the storage room. What you need to do is pick up the boxes and unload them at our booth. I've e-mailed you a map of the arena. Our booth will be located directly in front of the entrance. So just walk straight after you enter through the gates. We have a great location next to the gift shop, so it'll be a busy area and good for business. If you have any questions, give me a call. Thanks.",
           "source": {
             "audio": "drive",
             "image": "pdf",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -4903,14 +4903,14 @@
             "D": "Booth D"
           },
           "answer": "B",
-          "transcript": "Hi Brad, I'm calling to give you a couple of instructions regarding the booth we'll be operating at Corbin Arena for the Art Festival on Saturday. All the paintings and drawings we're selling are in boxes in the storage room. What you need to do is pick up the boxes and unload them at our booth. I've emailed you a map of the arena. Our booth will be located directly in front of the entrance, so just walk straight after you enter through the gates. We have a great location next to the gift shop, so it'll be a busy area and good for business. If you have any questions, give me a call. Thanks!",
+          "transcript": "Hi, Brad. I'm calling to give you a couple of instructions regarding the booth we'll be operating at Corbin Arena for the art festival on Saturday. All the paintings and drawings we're selling are in boxes in the storage room. What you need to do is pick up the boxes and unload them at our booth. I've e-mailed you a map of the arena. Our booth will be located directly in front of the entrance. So just walk straight after you enter through the gates. We have a great location next to the gift shop, so it'll be a busy area and good for business. If you have any questions, give me a call. Thanks.",
           "source": {
             "audio": "drive",
             "image": "pdf",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -4926,14 +4926,14 @@
             "D": "A kitchen-supply company"
           },
           "answer": "C",
-          "transcript": "Attention shoppers! Thank you for shopping at Halport, where we have all the appliances you'll need, from microwaves to laundry machines. In 10 minutes, Halport will be offering a product demonstration of our newest vacuum, Adrenaline. The Cherry Red Adrenaline is the lightest vacuum we have in stock, weighing only 3 pounds, one pound less than Paz. It also comes with a two-year warranty and retails at only $500. One of our friendly staff members will explain how to use this vacuum and customers can see how fast and well it picks up dust and debris. After the demonstration, for those who want to try using the vacuum themselves, please ask a staff member. Thank you!",
+          "transcript": "Attention, shoppers! Thank you for shopping at Halport, where we have all the appliances you'll need from microwaves to laundry machines. In ten minutes, Halport will be offering a product demonstration of our newest vacuum, Adrenaline. The cherry-red Adrenaline is the lightest vacuum we have in stock weighing only three pounds, one pound less than Paz. It also comes with a two-year warranty and retails at only five hundred dollars. One of our friendly staff members will explain how to use this vacuum, and customers can see how fast and well it picks up dust and debris. After the demonstration, for those who want to try using the vacuum themselves, please ask a staff member. Thank you.",
           "source": {
             "audio": "drive",
             "image": "pdf",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -4949,14 +4949,14 @@
             "D": "The warranty"
           },
           "answer": "B",
-          "transcript": "Attention shoppers! Thank you for shopping at Halport, where we have all the appliances you'll need, from microwaves to laundry machines. In 10 minutes, Halport will be offering a product demonstration of our newest vacuum, Adrenaline. The Cherry Red Adrenaline is the lightest vacuum we have in stock, weighing only 3 pounds, one pound less than Paz. It also comes with a two-year warranty and retails at only $500. One of our friendly staff members will explain how to use this vacuum and customers can see how fast and well it picks up dust and debris. After the demonstration, for those who want to try using the vacuum themselves, please ask a staff member. Thank you!",
+          "transcript": "Attention, shoppers! Thank you for shopping at Halport, where we have all the appliances you'll need from microwaves to laundry machines. In ten minutes, Halport will be offering a product demonstration of our newest vacuum, Adrenaline. The cherry-red Adrenaline is the lightest vacuum we have in stock weighing only three pounds, one pound less than Paz. It also comes with a two-year warranty and retails at only five hundred dollars. One of our friendly staff members will explain how to use this vacuum, and customers can see how fast and well it picks up dust and debris. After the demonstration, for those who want to try using the vacuum themselves, please ask a staff member. Thank you.",
           "source": {
             "audio": "drive",
             "image": "pdf",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -4972,14 +4972,14 @@
             "D": "Meet a spokesperson"
           },
           "answer": "B",
-          "transcript": "Attention shoppers! Thank you for shopping at Halport, where we have all the appliances you'll need, from microwaves to laundry machines. In 10 minutes, Halport will be offering a product demonstration of our newest vacuum, Adrenaline. The Cherry Red Adrenaline is the lightest vacuum we have in stock, weighing only 3 pounds, one pound less than Paz. It also comes with a two-year warranty and retails at only $500. One of our friendly staff members will explain how to use this vacuum and customers can see how fast and well it picks up dust and debris. After the demonstration, for those who want to try using the vacuum themselves, please ask a staff member. Thank you!",
+          "transcript": "Attention, shoppers! Thank you for shopping at Halport, where we have all the appliances you'll need from microwaves to laundry machines. In ten minutes, Halport will be offering a product demonstration of our newest vacuum, Adrenaline. The cherry-red Adrenaline is the lightest vacuum we have in stock weighing only three pounds, one pound less than Paz. It also comes with a two-year warranty and retails at only five hundred dollars. One of our friendly staff members will explain how to use this vacuum, and customers can see how fast and well it picks up dust and debris. After the demonstration, for those who want to try using the vacuum themselves, please ask a staff member. Thank you.",
           "source": {
             "audio": "drive",
             "image": "pdf",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -4995,14 +4995,14 @@
             "D": "Platinum"
           },
           "answer": "D",
-          "transcript": "Hello, I called this meeting to discuss the new membership level our fitness centre is offering. As you can see on this chart, among our now four levels this new level has the highest membership fee with no joining fee. Each member is eligible to sign up for group classes, use our saunas and receive two free personal training sessions. Upon registration we're handing out free towels featuring our Fitness Club logo. The towels will be located near the front desk. I'm going to pass out some handouts now which highlight the benefits of this new level in more detail. Please take a look and I'll be happy to answer any questions.",
+          "transcript": "Hello. I called this meeting to discuss the new membership level our fitness center is offering. As you can see on this chart, among our now four levels, this new level has the highest membership fee with no joining fee. Each member is eligible to sign up for group classes, use our saunas, and receive two free personal training sessions. Upon registration, we're handing out free towels featuring our fitness club logo. The towels will be located near the front desk. I'm going to pass out some handouts now which highlight the benefits of this new level in more detail. Please take a look, and I'll be happy to answer any questions.",
           "source": {
             "audio": "drive",
             "image": "pdf",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -5018,14 +5018,14 @@
             "D": "A water bottle"
           },
           "answer": "C",
-          "transcript": "Hello, I called this meeting to discuss the new membership level our fitness centre is offering. As you can see on this chart, among our now four levels this new level has the highest membership fee with no joining fee. Each member is eligible to sign up for group classes, use our saunas and receive two free personal training sessions. Upon registration we're handing out free towels featuring our Fitness Club logo. The towels will be located near the front desk. I'm going to pass out some handouts now which highlight the benefits of this new level in more detail. Please take a look and I'll be happy to answer any questions.",
+          "transcript": "Hello. I called this meeting to discuss the new membership level our fitness center is offering. As you can see on this chart, among our now four levels, this new level has the highest membership fee with no joining fee. Each member is eligible to sign up for group classes, use our saunas, and receive two free personal training sessions. Upon registration, we're handing out free towels featuring our fitness club logo. The towels will be located near the front desk. I'm going to pass out some handouts now which highlight the benefits of this new level in more detail. Please take a look, and I'll be happy to answer any questions.",
           "source": {
             "audio": "drive",
             "image": "pdf",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         },
         {
@@ -5041,14 +5041,14 @@
             "D": "Give an equipment demonstration"
           },
           "answer": "A",
-          "transcript": "Hello, I called this meeting to discuss the new membership level our fitness centre is offering. As you can see on this chart, among our now four levels this new level has the highest membership fee with no joining fee. Each member is eligible to sign up for group classes, use our saunas and receive two free personal training sessions. Upon registration we're handing out free towels featuring our Fitness Club logo. The towels will be located near the front desk. I'm going to pass out some handouts now which highlight the benefits of this new level in more detail. Please take a look and I'll be happy to answer any questions.",
+          "transcript": "Hello. I called this meeting to discuss the new membership level our fitness center is offering. As you can see on this chart, among our now four levels, this new level has the highest membership fee with no joining fee. Each member is eligible to sign up for group classes, use our saunas, and receive two free personal training sessions. Upon registration, we're handing out free towels featuring our fitness club logo. The towels will be located near the front desk. I'm going to pass out some handouts now which highlight the benefits of this new level in more detail. Please take a look, and I'll be happy to answer any questions.",
           "source": {
             "audio": "drive",
             "image": "pdf",
             "question": "pdf",
             "options": "pdf",
-            "answer": "ai",
-            "transcript": "whisper"
+            "answer": "drive",
+            "transcript": "drive"
           }
         }
       ]

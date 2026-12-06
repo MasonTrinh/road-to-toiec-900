@@ -24,7 +24,8 @@ for (const set of day.listening) {
     if (q.image) assert.ok(hasMedia(q.image), q.image);
     if (set.mode === 'dictation') { assert.ok(q.transcript, q.id); continue; }
     assert.ok(set.choices.includes(q.answer), q.id);
-    assert.equal(q.source.answer, 'ai', q.id);
+    // Full Test 10 and Test 4 Part 4 carry the official key from the next day's KEY HW folder; web sets stay AI-answered.
+    assert.equal(q.source.answer, /^(?:t10-|t4-p4)/.test(set.code) ? 'drive' : 'ai', q.id);
     assert.ok(q.transcript, q.id);
     if (set.part === 1) assert.ok(q.image, q.id);
     if (set.part >= 3) for (const letter of set.choices) assert.ok(q.options[letter], q.id);
