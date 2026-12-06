@@ -7,7 +7,8 @@ import { useRef, useState } from 'react';
 import { Icon } from '@/shared/ui/atoms/Icon';
 import { useLanguage } from '@/features/language/LanguageProvider';
 import { LANGUAGES } from '@/features/language/translate';
-import { PALETTES, PALETTE_COOKIE } from '@/features/appearance/palettes';
+import { PALETTES, applyPalette, currentPalette } from '@/features/appearance/palettes';
+import { useCustomer } from '@/features/customer/CustomerProvider';
 
 const FLAGS = { en: '🇬🇧', vi: '🇻🇳', zh: '🇨🇳', ko: '🇰🇷' };
 const TABS = [
@@ -17,12 +18,13 @@ const TABS = [
 
 function AppearanceTab({ initialPalette }) {
   const { t } = useLanguage();
-  const [selected, setSelected] = useState(initialPalette);
+  const { savePreference } = useCustomer();
+  const [selected, setSelected] = useState(() => currentPalette() || initialPalette);
 
   function choose(id) {
     setSelected(id);
-    document.documentElement.dataset.palette = id;
-    document.cookie = `${PALETTE_COOKIE}=${id};path=/;max-age=31536000;SameSite=Lax`;
+    applyPalette(id);
+    savePreference({ palette: id });
   }
 
   return (
@@ -45,6 +47,7 @@ function AppearanceTab({ initialPalette }) {
 
 function LanguageTab() {
   const { locale, setLocale, t } = useLanguage();
+  const { savePreference } = useCustomer();
   const options = useRef([]);
 
   function onKeyDown(event, index) {
@@ -72,7 +75,7 @@ function LanguageTab() {
             aria-checked={locale === language.code}
             tabIndex={locale === language.code ? 0 : -1}
             className={`language-option ${locale === language.code ? 'is-selected' : ''}`}
-            onClick={() => setLocale(language.code)}
+            onClick={() => { setLocale(language.code); savePreference({ locale: language.code }); }}
             onKeyDown={(event) => onKeyDown(event, index)}
           >
             <span className="language-symbol" aria-hidden="true">{FLAGS[language.code]}</span>
@@ -90,6 +93,8 @@ export function SettingsDialog({ initialPalette }) {
   const dialog = useRef(null);
   const tabs = useRef([]);
   const [tab, setTab] = useState('appearance');
+  // Mỗi lần mở dựng lại tab màu để nó đọc đúng màu đang áp (cloud có thể vừa đổi nó).
+  const [opened, setOpened] = useState(0);
 
   function onTabKeyDown(event, index) {
     if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft') return;
@@ -101,7 +106,7 @@ export function SettingsDialog({ initialPalette }) {
 
   return (
     <>
-      <button type="button" className="icon-btn settings-trigger" aria-label={t('Settings')} aria-haspopup="dialog" onClick={() => dialog.current.showModal()}>
+      <button type="button" className="icon-btn settings-trigger" aria-label={t('Settings')} aria-haspopup="dialog" onClick={() => { setOpened((n) => n + 1); dialog.current.showModal(); }}>
         <Icon name="settings" />
       </button>
       <dialog
@@ -140,7 +145,7 @@ export function SettingsDialog({ initialPalette }) {
         </div>
 
         <div role="tabpanel" id={`settings-panel-${tab}`} aria-labelledby={`settings-tab-${tab}`}>
-          {tab === 'appearance' ? <AppearanceTab initialPalette={initialPalette} /> : <LanguageTab />}
+          {tab === 'appearance' ? <AppearanceTab key={opened} initialPalette={initialPalette} /> : <LanguageTab />}
         </div>
       </dialog>
     </>

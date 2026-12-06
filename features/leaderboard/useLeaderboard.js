@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useAuth } from '@/features/auth/AuthProvider';
 import { readAll } from '@/features/progress/localStore';
-import { fetchTop, publishEntry } from '@/services/leaderboardService';
+import { fetchTopScores, publishScore } from '@/services/customerService';
 import { totalScore } from './score';
 
 // Chờ tiến độ lắng xuống rồi mới ghi điểm.
@@ -30,7 +30,7 @@ export function useLeaderboard({ enabled = true } = {}) {
   const [myScore, setMyScore] = useState(0);
 
   const load = useCallback(async () => {
-    const { rows: got, error: err } = await fetchTop();
+    const { rows: got, error: err } = await fetchTopScores();
     setRows(got);
     setError(err);
     setLoading(false);
@@ -70,7 +70,7 @@ export function useLeaderboard({ enabled = true } = {}) {
 
       // Ghi xong chỉ tải lại khi bảng ĐANG mở — đóng thì chẳng ai nhìn, mà lần
       // mở sau vẫn tải mới.
-      if (await publishEntry({ uid, name: label, photo, score })) {
+      if (await publishScore({ uid, name: label, photo, score })) {
         if (alive && enabledRef.current) load();
       }
     }, SETTLE);

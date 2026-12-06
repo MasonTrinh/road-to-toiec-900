@@ -7,3 +7,12 @@ export const PALETTES = [
   { id: 'amber', label: 'Golden amber', color: '#8a5712', tint: '#faf1df' },
 ];
 export const paletteOf = (value) => PALETTES.some((palette) => palette.id === value) ? value : 'violet';
+
+/** Đổi bảng màu ngay trên trang và nhớ vào cookie (server đọc để dựng trang đúng màu). */
+export function applyPalette(id) {
+  document.documentElement.dataset.palette = id;
+  document.cookie = `${PALETTE_COOKIE}=${id};path=/;max-age=31536000;SameSite=Lax`;
+}
+
+// Chạy được cả lúc render phía server (không có `document`): khi đó trả undefined.
+export const currentPalette = () => (typeof document === 'undefined' ? undefined : document.documentElement.dataset.palette);

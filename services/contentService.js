@@ -11,19 +11,6 @@ import { collection, doc, getDoc, getDocs } from 'firebase/firestore';
 import { db } from './firebase';
 import { paths } from './paths';
 
-/** Slug các buổi, theo `meta/days`. */
-export async function listDaySlugs() {
-  const store = db();
-  if (!store) return [];
-  try {
-    const snap = await getDoc(doc(store, ...paths.dayList()));
-    return snap.exists() ? [...new Set(snap.data().days || [])] : [];
-  } catch (e) {
-    console.warn('[content] không đọc được danh sách buổi từ Firestore:', e.message);
-    return [];
-  }
-}
-
 /**
  * Các tài liệu thô của một buổi: `{ day, <collection>: data, … }`, hoặc null nếu
  * không có. Chỉ nhận những collection nằm trong \`allowed\`.

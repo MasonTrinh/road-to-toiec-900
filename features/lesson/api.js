@@ -9,7 +9,7 @@
 //
 // Ảnh và audio KHÔNG nằm ở đây — chúng ở CDN (Hugging Face), JSON chỉ giữ URL.
 
-import { fetchDayFiles, listDayMeta, listDaySlugs } from '@/services/contentService';
+import { fetchDayFiles, listDayMeta } from '@/services/contentService';
 import { assemble } from './schema';
 import { englishMetadata } from '@/shared/lib/englishLabels';
 
@@ -21,9 +21,6 @@ const COLLECTIONS = [
   'quiz',
   'exercises',
 ];
-
-/** Danh sách slug các buổi học. */
-export const fetchDayList = listDaySlugs;
 
 /**
  * Một buổi học đầy đủ. Firestore lưu mỗi collection là một document trong
@@ -41,12 +38,32 @@ export async function fetchDay(slug) {
  * Cố ý KHÔNG tải nội dung: drawer nằm ở mọi trang, mà fetchDay kéo về cả từ
  * vựng lẫn bài nghe của từng buổi. Mười buổi là mười lần tải thừa mỗi lần mở
  * trang, chỉ để vẽ mấy dòng chữ.
+ *
+ * Trang chủ (tab Phase, các con số) và drawer cùng cần danh sách này, nên gọi một lần
+ * rồi dùng chung — không thì mỗi lần mở trang đọc mọi doc `days` hai lượt. Kết quả
+ * rỗng hoặc lỗi thì KHÔNG nhớ, để lần sau thử lại.
  */
-export async function fetchDayIndex() {
+let indexRequest = null;
+export function fetchDayIndex() {
+  if (!indexRequest) {
+    indexRequest = loadDayIndex()
+      .then((list) => {
+        if (!list.length) indexRequest = null;
+        return list;
+      })
+      .catch((e) => {
+        indexRequest = null;
+        throw e;
+      });
+  }
+  return indexRequest;
+}
+
+async function loadDayIndex() {
   return (await listDayMeta())
     .map((doc) => englishMetadata(doc))
-    .map(({ slug, no, title, subtitle, phase, exerciseLabel, collections }) => ({
-      slug, no, title, subtitle, phase, exerciseLabel, collections: collections || [],
+    .map(({ slug, no, title, subtitle, phase, exerciseLabel, collections, counts }) => ({
+      slug, no, title, subtitle, phase, exerciseLabel, collections: collections || [], counts: counts || {},
     }))
     .sort((a, b) => (a.no || 0) - (b.no || 0));
 }

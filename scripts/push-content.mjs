@@ -9,7 +9,7 @@
 // là hiểu ngay đang có gì:
 //
 //   meta/days                              { days: ["day-1", ...] }
-//   days/<slug>                            nội dung day.json
+//   days/<slug>                            nội dung day.json + counts (số từ, số câu)
 //   days/<slug>/collections/<tên>          nội dung <tên>.json
 //
 // Cần service account key. Tải ở Firebase Console → Project settings →
@@ -26,6 +26,18 @@ const ROOT = path.resolve(import.meta.dirname, '..');
 const KEY_PATH = path.join(ROOT, '.cache', 'firebase-admin.json');
 
 const readJson = async (p) => JSON.parse(await readFile(p, 'utf8'));
+
+// Số lượng của một buổi, ghi kèm vào doc meta `days/<slug>`: trang chủ cần tổng số
+// từ và câu nghe của MỌI buổi mà không được tải nội dung của từng buổi.
+const countQuestions = (data) => (data.items || []).reduce((n, set) => n + (set.questions || []).length, 0);
+async function countsOf(dir, day) {
+  const read = async (name) => (day.collections.includes(name) && existsSync(path.join(dir, `${name}.json`)) ? readJson(path.join(dir, `${name}.json`)) : { items: [] });
+  return {
+    vocabulary: (await read('vocabulary')).items.length,
+    listening: countQuestions(await read('listening')),
+    exercises: countQuestions(await read('exercises')),
+  };
+}
 
 async function main() {
   const args = process.argv.slice(2);
@@ -60,8 +72,9 @@ async function main() {
 
     const day = await readJson(path.join(dir, 'day.json'));
     console.log(`\n${slug}`);
-    console.log(`  days/${slug}  ← day.json`);
-    if (store) await store.doc(`days/${slug}`).set(day);
+    const counts = await countsOf(dir, day);
+    console.log(`  days/${slug}  ← day.json  ${JSON.stringify(counts)}`);
+    if (store) await store.doc(`days/${slug}`).set({ ...day, counts });
 
     const files = (await readdir(dir)).filter((f) => f.endsWith('.json') && f !== 'day.json');
     for (const f of files) {
