@@ -29,7 +29,10 @@ export function classifySet(set, collection) {
   if (typeof set.type === 'string') {
     const m = /^part-([1-7])$/.exec(set.type);
     if (m) return partResult(Number(m[1]));
-    if (PRACTICE_TYPES[set.type]) return practiceResult(set.type, { relatedPart: getPart(set.part) ? set.part : null });
+    if (PRACTICE_TYPES[set.type]) {
+      const related = PRACTICE_TYPES[set.type].relatesToPart && getPart(set.part) ? set.part : null;
+      return practiceResult(set.type, { relatedPart: related });
+    }
   }
 
   if (collection === 'listening') {
