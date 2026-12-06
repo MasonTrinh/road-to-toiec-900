@@ -2,6 +2,7 @@
 
 import { useTranslation } from '@/features/language/LanguageProvider';
 import { useEffect } from 'react';
+import { createPortal } from 'react-dom';
 
 /**
  * Hộp thoại nổi lên giữa màn. Không biết bên trong là gì.
@@ -29,7 +30,9 @@ export function Modal({ open, onClose, title, children }) {
 
   if (!open) return null;
 
-  return (
+  // Vẽ thẳng vào <body>: gọi từ thanh trên cùng (đang là một stacking context) thì
+  // hộp thoại sẽ bị ngăn kéo bên trái đè lên.
+  return createPortal(
     <div className="modal-scrim" onClick={onClose}>
       {/* Bấm trong hộp thì không tính là bấm ra ngoài. */}
       <div
@@ -47,6 +50,7 @@ export function Modal({ open, onClose, title, children }) {
         </header>
         <div className="modal-body">{children}</div>
       </div>
-    </div>
+    </div>,
+    document.body
   );
 }
