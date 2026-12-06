@@ -19,9 +19,12 @@
 //       updatedAt: "2026-09-04T10:22:00.000Z"
 //   } }
 //
-// Doc trên Firestore ở progress/<uid>/days/<slug>, với uid là người đang đăng
-// nhập (xem features/auth/AuthProvider). Ẩn danh thì uid gắn với đúng trình duyệt
-// này; đăng nhập Google rồi thì uid theo người, mở máy nào cũng là một tiến độ.
+// Doc trên Firestore ở progress/<uid>/days/<slug>, với uid là người đã đăng nhập Google
+// (xem features/auth/AuthProvider): mở máy nào cũng là một tiến độ.
+//
+// KHÁCH (chưa đăng nhập) thì CHỈ lưu localStorage, không chạm Firestore: mỗi trình duyệt
+// đẻ một uid ẩn danh riêng nên doc ghi lên chỉ là rác không ai dùng lại. Đăng nhập xong
+// mới đẩy toàn bộ tiến độ ở máy lên tài khoản — xem mergeLocalIntoAccount.
 
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { getDayProgress, saveDayProgress } from '@/services/progressService';
@@ -32,7 +35,7 @@ import { readDay, writeDay } from './localStore';
 const SYNC_DELAY = 1200; // gộp nhiều thay đổi liên tiếp thành một lần ghi
 
 export function useProgress(daySlug) {
-  const { uid, cloud } = useAuth();
+  const { uid, anonymous, cloud } = useAuth();
 
   // Không đọc localStorage lúc render đầu — server và client phải khớp,
   // nếu không React báo hydration mismatch.
@@ -45,7 +48,7 @@ export function useProgress(daySlug) {
 
   // 1) Đọc local trước để render ngay.
   // 2) Rồi lấy bản trên Firestore và GỘP hai bên — không bên nào đè bên nào.
-  // Chạy lại mỗi khi uid đổi (đăng nhập / đăng xuất).
+  // Chạy lại mỗi khi uid đổi (đăng nhập / đăng xuất). Khách thì dừng ở bước đọc local.
   useEffect(() => {
     let alive = true;
 
@@ -54,7 +57,7 @@ export function useProgress(daySlug) {
     setDay(local);
     setReady(true);
 
-    if (!cloud || !uid) return undefined;
+    if (!cloud || !uid || anonymous) return undefined;
 
     (async () => {
       let remote;
@@ -86,12 +89,12 @@ export function useProgress(daySlug) {
     return () => {
       alive = false;
     };
-  }, [daySlug, uid, cloud]);
+  }, [daySlug, uid, anonymous, cloud]);
 
   /** Đẩy lên Firestore, có debounce. Lỗi mạng thì bỏ qua — local vẫn giữ nguyên. */
   const scheduleSync = useCallback(
     (next) => {
-      if (!cloud || !uid) return;
+      if (!cloud || !uid || anonymous) return; // khách: chỉ lưu ở máy
       clearTimeout(timerRef.current);
       timerRef.current = setTimeout(async () => {
         setSyncing(true);
@@ -104,7 +107,7 @@ export function useProgress(daySlug) {
         }
       }, SYNC_DELAY);
     },
-    [daySlug, uid, cloud],
+    [daySlug, uid, anonymous, cloud],
   );
 
   useEffect(() => () => clearTimeout(timerRef.current), []);

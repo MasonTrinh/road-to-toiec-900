@@ -69,14 +69,11 @@ export function AuthProvider({ children }) {
     try {
       const res = await signInWithGoogle();
 
-      if (res.kind === 'switched') {
-        // uid đổi → tiến độ đang có ở máy phải được gộp vào tài khoản mới.
-        setBusy('merge');
-        await mergeLocalIntoAccount(res.uid);
-      } else {
-        // 'linked': uid giữ nguyên, doc progress/<uid> vẫn là doc cũ.
-        writeOwner(res.uid);
-      }
+      // Khách chỉ lưu ở máy, nên dù uid đổi ('switched') hay giữ nguyên ('linked') thì lúc
+      // này Firestore cũng chưa có gì của người này: gộp toàn bộ tiến độ ở máy vào tài
+      // khoản (cộng với những gì tài khoản đó đã có sẵn nếu là tài khoản cũ).
+      setBusy('merge');
+      await mergeLocalIntoAccount(res.uid);
     } catch (e) {
       if (!isCancelled(e)) setError(messageFor(e));
     } finally {

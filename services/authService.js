@@ -14,6 +14,18 @@ import {
 import { auth } from './firebase';
 
 /**
+ * Lấy lại ID token ngay sau khi đăng nhập. Firestore rules đòi claim `email` (khách không
+ * có), mà token cũ của phiên ẩn danh chưa có nó — ghi tiến độ lên ngay sẽ bị từ chối.
+ */
+async function refreshClaims(user) {
+  try {
+    await user.getIdToken(true);
+  } catch (e) {
+    console.warn('[auth] không làm mới được token:', e.message);
+  }
+}
+
+/**
  * Theo dõi người dùng hiện tại.
  *
  * Chưa ai đăng nhập thì tự đăng nhập ẩn danh — vào app là học được ngay, không
@@ -64,6 +76,7 @@ export async function signInWithGoogle() {
   if (anon) {
     try {
       const cred = await linkWithPopup(anon, provider);
+      await refreshClaims(cred.user);
       return { uid: cred.user.uid, kind: 'linked' };
     } catch (e) {
       const taken = e.code === 'auth/credential-already-in-use' || e.code === 'auth/email-already-in-use';
@@ -74,11 +87,13 @@ export async function signInWithGoogle() {
       const credential = GoogleAuthProvider.credentialFromError(e);
       if (!credential) throw e;
       const cred = await signInWithCredential(a, credential);
+      await refreshClaims(cred.user);
       return { uid: cred.user.uid, kind: 'switched' };
     }
   }
 
   const cred = await signInWithPopup(a, provider);
+  await refreshClaims(cred.user);
   return { uid: cred.user.uid, kind: 'switched' };
 }
 

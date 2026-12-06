@@ -14,9 +14,9 @@ import { readAll, writeAll, writeOwner } from './localStore';
  * Gộp toàn bộ tiến độ đang có ở máy vào tài khoản `uid`, cộng với những gì tài
  * khoản đó đã có sẵn trên Firestore.
  *
- * Dùng khi đăng nhập Google mà uid ĐỔI ('switched'): tiến độ ẩn danh nằm ở
- * progress/<uid-ẩn-danh>, mà rules không cho đọc doc của uid khác, nên nguồn
- * để gộp là bản localStorage — thứ duy nhất còn cầm được sau khi đổi tài khoản.
+ * Gọi mỗi lần đăng nhập Google. Khách chỉ lưu tiến độ ở localStorage (Firestore không
+ * có gì của họ, và rules cũng không cho đọc doc của uid ẩn danh), nên nguồn để gộp luôn
+ * là bản localStorage — dù uid giữ nguyên ('linked') hay đổi sang tài khoản cũ ('switched').
  */
 export async function mergeLocalIntoAccount(uid) {
   const all = readAll();
