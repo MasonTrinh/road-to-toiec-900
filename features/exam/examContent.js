@@ -9,8 +9,7 @@
 // Mỗi document trong `exam/` là MỘT đề trọn vẹn, sắp theo số đề (`no`). Không
 // có bảng khai đề riêng: đề nào gồm câu nào thì nằm ngay trong đề.
 
-import { collection, getDocs } from 'firebase/firestore';
-import { db } from '@/lib/firebase';
+import { fetchExamDocs } from '@/services/contentService';
 import { isCompleteForm } from './rules';
 
 const SCHEMA_VERSION = 2;
@@ -27,15 +26,10 @@ const usable = (forms) =>
 
 /** Mọi đề đang có, theo thứ tự "Đề số 1, 2, 3…". */
 export async function fetchExamForms() {
-  const store = db();
-  if (store) {
-    try {
-      const snap = await getDocs(collection(store, 'exam'));
-      const forms = usable(snap.docs.map((d) => d.data()));
-      if (forms.length) return forms;
-    } catch (e) {
-      console.warn('[exam] không đọc được đề từ Firestore:', e.message);
-    }
+  try {
+    return usable(await fetchExamDocs());
+  } catch (e) {
+    console.warn('[exam] không đọc được đề từ Firestore:', e.message);
+    return [];
   }
-  return [];
 }

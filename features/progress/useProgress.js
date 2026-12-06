@@ -24,8 +24,7 @@
 // này; đăng nhập Google rồi thì uid theo người, mở máy nào cũng là một tiến độ.
 
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { doc, getDoc, setDoc } from 'firebase/firestore';
-import { db } from '@/lib/firebase';
+import { getDayProgress, saveDayProgress } from '@/services/progressService';
 import { useAuth } from '@/features/auth/AuthProvider';
 import { EMPTY, mergeDay } from './merge';
 import { readDay, writeDay } from './localStore';
@@ -58,12 +57,11 @@ export function useProgress(daySlug) {
     if (!cloud || !uid) return undefined;
 
     (async () => {
-      const ref = doc(db(), 'progress', uid, 'days', daySlug);
       let remote;
       try {
-        const snap = await getDoc(ref);
-        if (!alive || !snap.exists()) return;
-        remote = { ...EMPTY, ...snap.data() };
+        const data = await getDayProgress(uid, daySlug);
+        if (!alive || !data) return;
+        remote = { ...EMPTY, ...data };
       } catch (e) {
         console.warn('[progress] không đọc được tiến độ từ Firestore:', e.message);
         return;
@@ -78,7 +76,7 @@ export function useProgress(daySlug) {
       // Bản gộp có gì mà cloud chưa có thì đẩy ngược lên, để máy kia mở ra là thấy.
       if (JSON.stringify(merged) !== JSON.stringify(remote)) {
         try {
-          await setDoc(ref, merged);
+          await saveDayProgress(uid, daySlug, merged);
         } catch (e) {
           console.warn('[progress] không ghi được bản gộp lên Firestore:', e.message);
         }
@@ -98,7 +96,7 @@ export function useProgress(daySlug) {
       timerRef.current = setTimeout(async () => {
         setSyncing(true);
         try {
-          await setDoc(doc(db(), 'progress', uid, 'days', daySlug), next);
+          await saveDayProgress(uid, daySlug, next);
         } catch (e) {
           console.warn('[progress] không ghi được lên Firestore:', e.message);
         } finally {

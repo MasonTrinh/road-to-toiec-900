@@ -7,7 +7,8 @@
 // useProgress cho mỗi buổi, để chúng tự gộp là chạy đua với nhau.
 
 import { createContext, useCallback, useContext, useEffect, useRef, useState } from 'react';
-import { isConfigured, signInWithGoogle, signOutUser, watchUser } from '@/lib/firebase';
+import { isConfigured } from '@/services/firebase';
+import { signInWithGoogle, signOutUser, watchUser } from '@/services/authService';
 import { clearLocal, readOwner, writeOwner } from '@/features/progress/localStore';
 import { mergeLocalIntoAccount } from '@/features/progress/accountMerge';
 import { isCancelled, messageFor } from './authErrors';

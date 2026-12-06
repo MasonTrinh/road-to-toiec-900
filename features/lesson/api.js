@@ -1,6 +1,7 @@
 'use client';
 
-// Nguồn nội dung bài học.
+// Nội dung bài học cho giao diện: lấy dữ liệu thô từ services/contentService rồi
+// lắp ráp thành bài học. File này KHÔNG biết Firebase.
 //
 // Nội dung CHỈ đọc từ Firestore. Cố ý không có bản bundle trong app hay trong
 // git: bundle sẽ phơi toàn bộ nội dung (đáp án, lời thoại, đề) cho bất kỳ ai tải
@@ -8,8 +9,7 @@
 //
 // Ảnh và audio KHÔNG nằm ở đây — chúng ở CDN (Hugging Face), JSON chỉ giữ URL.
 
-import { collection, doc, getDoc, getDocs } from 'firebase/firestore';
-import { db, isConfigured } from '@/lib/firebase';
+import { fetchDayFiles, listDayMeta, listDaySlugs } from '@/services/contentService';
 import { assemble } from './schema';
 import { englishMetadata } from '@/shared/lib/englishLabels';
 
@@ -23,49 +23,16 @@ const COLLECTIONS = [
 ];
 
 /** Danh sách slug các buổi học. */
-export async function fetchDayList() {
-  const store = db();
-  if (store) {
-    try {
-      const snap = await getDoc(doc(store, 'meta', 'days'));
-      if (snap.exists()) return [...new Set(snap.data().days || [])];
-    } catch (e) {
-      console.warn('[lesson] không đọc được danh sách buổi từ Firestore:', e.message);
-    }
-  }
-  return [];
-}
+export const fetchDayList = listDaySlugs;
 
 /**
- * Một buổi học đầy đủ.
- * Firestore lưu mỗi collection là một document trong `days/<slug>/collections/`,
- * đúng cấu trúc file trong repo — nhìn ở console là hiểu ngay đang có gì.
+ * Một buổi học đầy đủ. Firestore lưu mỗi collection là một document trong
+ * `days/<slug>/collections/` — nhìn ở console là hiểu ngay đang có gì.
  */
 export async function fetchDay(slug) {
-  const store = db();
-
-  if (store) {
-    try {
-      const daySnap = await getDoc(doc(store, 'days', slug));
-      if (daySnap.exists()) {
-        const files = { day: daySnap.data() };
-
-        const colSnap = await getDocs(collection(store, 'days', slug, 'collections'));
-        colSnap.forEach((d) => {
-          if (COLLECTIONS.includes(d.id)) files[d.id] = d.data();
-        });
-
-        return assemble(slug, files);
-      }
-    } catch (e) {
-      console.warn(`[lesson] không đọc được ${slug} từ Firestore:`, e.message);
-    }
-  }
-
-  return null;
+  const files = await fetchDayFiles(slug, COLLECTIONS);
+  return files ? assemble(slug, files) : null;
 }
-
-export const usingFirestore = () => isConfigured;
 
 /**
  * Danh sách buổi RÚT GỌN cho drawer: slug, số, tiêu đề, và buổi đó có những
@@ -76,21 +43,10 @@ export const usingFirestore = () => isConfigured;
  * trang, chỉ để vẽ mấy dòng chữ.
  */
 export async function fetchDayIndex() {
-  const store = db();
-
-  if (store) {
-    try {
-      const snap = await getDocs(collection(store, 'days'));
-      if (!snap.empty) {
-        return snap.docs
-          .map((doc) => englishMetadata(doc.data()))
-          .map(({ slug, no, title, subtitle, phase, exerciseLabel, collections }) => ({ slug, no, title, subtitle, phase, exerciseLabel, collections: collections || [] }))
-          .sort((a, b) => (a.no || 0) - (b.no || 0));
-      }
-    } catch (e) {
-      console.warn('[lesson] không đọc được danh sách buổi rút gọn:', e.message);
-    }
-  }
-
-  return [];
+  return (await listDayMeta())
+    .map((doc) => englishMetadata(doc))
+    .map(({ slug, no, title, subtitle, phase, exerciseLabel, collections }) => ({
+      slug, no, title, subtitle, phase, exerciseLabel, collections: collections || [],
+    }))
+    .sort((a, b) => (a.no || 0) - (b.no || 0));
 }

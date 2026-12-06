@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useAuth } from '@/features/auth/AuthProvider';
 import { readAll } from '@/features/progress/localStore';
-import { fetchTop, publishEntry } from './api';
+import { fetchTop, publishEntry } from '@/services/leaderboardService';
 import { totalScore } from './score';
 
 // Chờ tiến độ lắng xuống rồi mới ghi điểm.

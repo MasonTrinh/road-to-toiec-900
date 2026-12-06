@@ -5,8 +5,8 @@
 // Tách khỏi useProgress.js vì features/auth cũng gọi, mà useProgress lại đi
 // ngược lại đọc useAuth — để chung một file là import vòng.
 
-import { doc, getDoc, setDoc } from 'firebase/firestore';
-import { db } from '@/lib/firebase';
+import { getDayProgress, saveDayProgress } from '@/services/progressService';
+import { isConfigured } from '@/services/firebase';
 import { EMPTY, mergeDay } from './merge';
 import { readAll, writeAll, writeOwner } from './localStore';
 
@@ -19,10 +19,9 @@ import { readAll, writeAll, writeOwner } from './localStore';
  * để gộp là bản localStorage — thứ duy nhất còn cầm được sau khi đổi tài khoản.
  */
 export async function mergeLocalIntoAccount(uid) {
-  const store = db();
   const all = readAll();
   const slugs = Object.keys(all);
-  if (!store || !uid || !slugs.length) {
+  if (!isConfigured || !uid || !slugs.length) {
     writeOwner(uid);
     return { days: 0 };
   }
@@ -30,12 +29,11 @@ export async function mergeLocalIntoAccount(uid) {
   let done = 0;
   for (const slug of slugs) {
     const local = { ...EMPTY, ...all[slug] };
-    const ref = doc(store, 'progress', uid, 'days', slug);
 
     let remote = EMPTY;
     try {
-      const snap = await getDoc(ref);
-      if (snap.exists()) remote = { ...EMPTY, ...snap.data() };
+      const data = await getDayProgress(uid, slug);
+      if (data) remote = { ...EMPTY, ...data };
     } catch (e) {
       console.warn(`[progress] không đọc được progress/${uid}/days/${slug}:`, e.message);
       continue; // đọc hỏng thì bỏ qua buổi này, đừng ghi đè lên bản trên cloud
@@ -44,7 +42,7 @@ export async function mergeLocalIntoAccount(uid) {
     const merged = mergeDay(local, remote);
     all[slug] = merged;
     try {
-      await setDoc(ref, merged);
+      await saveDayProgress(uid, slug, merged);
       done += 1;
     } catch (e) {
       console.warn(`[progress] không ghi được progress/${uid}/days/${slug}:`, e.message);

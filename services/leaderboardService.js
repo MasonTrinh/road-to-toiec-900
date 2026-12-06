@@ -15,9 +15,8 @@
 //      chủ phải đọc mọi doc của mọi người.
 
 import { collection, deleteDoc, doc, getDocs, limit, orderBy, query, setDoc } from 'firebase/firestore';
-import { db } from '@/lib/firebase';
-
-const COL = 'leaderboard';
+import { db } from './firebase';
+import { paths } from './paths';
 
 /**
  * Ghi điểm của chính mình lên bảng.
@@ -29,7 +28,7 @@ export async function publishEntry({ uid, name, photo, score }) {
   if (!store || !uid || !name) return false;
 
   try {
-    await setDoc(doc(store, COL, uid), {
+    await setDoc(doc(store, ...paths.leaderboardEntry(uid)), {
       name: name.slice(0, 60),
       photo: photo || null,
       score,
@@ -56,7 +55,7 @@ export async function fetchTop(max = 20) {
   if (!store) return { rows: [], error: null };
 
   try {
-    const snap = await getDocs(query(collection(store, COL), orderBy('score', 'desc'), limit(max)));
+    const snap = await getDocs(query(collection(store, ...paths.leaderboard()), orderBy('score', 'desc'), limit(max)));
     return { rows: snap.docs.map((d) => ({ uid: d.id, ...d.data() })), error: null };
   } catch (e) {
     console.warn('[leaderboard] không đọc được bảng:', e.message);
@@ -75,7 +74,7 @@ export async function removeEntry(uid) {
   const store = db();
   if (!store || !uid) return;
   try {
-    await deleteDoc(doc(store, COL, uid));
+    await deleteDoc(doc(store, ...paths.leaderboardEntry(uid)));
   } catch (e) {
     console.warn('[leaderboard] không xoá được:', e.message);
   }
