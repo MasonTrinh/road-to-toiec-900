@@ -8,6 +8,7 @@ import { LanguageProvider } from '@/features/language/LanguageProvider';
 import { LANGUAGE_COOKIE, languageOf } from '@/features/language/translate';
 import { AuthProvider } from '@/features/auth/AuthProvider';
 import { CustomerProvider } from '@/features/customer/CustomerProvider';
+import { ProgressProvider } from '@/features/progress/ProgressProvider';
 import { AppShell } from '@/features/navigation/AppShell';
 import { EventProvider } from '@/shared/lib/EventProvider';
 
@@ -22,9 +23,11 @@ export async function SiteDocument({ event, children }) {
         <EventProvider event={event}>
           <LanguageProvider initialLocale={locale}>
             <AuthProvider>
-              <CustomerProvider>
-                <AppShell initialPalette={palette}>{children}</AppShell>
-              </CustomerProvider>
+              <ProgressProvider>
+                <CustomerProvider>
+                  <AppShell initialPalette={palette}>{children}</AppShell>
+                </CustomerProvider>
+              </ProgressProvider>
             </AuthProvider>
           </LanguageProvider>
         </EventProvider>

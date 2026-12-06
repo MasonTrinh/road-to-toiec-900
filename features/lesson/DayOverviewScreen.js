@@ -1,7 +1,7 @@
 'use client';
 
 import { useTranslation } from '@/features/language/LanguageProvider';
-import { useProgress } from '@/features/progress/useProgress';
+import { useProgress } from '@/features/progress/ProgressProvider';
 import { summarize } from '@/features/progress/summarize';
 import { Badge } from '@/shared/ui/atoms/Badge';
 import { Progress } from '@/shared/ui/atoms/Progress';
@@ -16,7 +16,7 @@ const percentOf = (done, total) => (total ? (done / total) * 100 : 0);
 
 export function DayOverviewScreen({ slug, day }) {
   const t = useTranslation();
-  const { day: state, ready } = useProgress(slug);
+  const { progress: state, ready } = useProgress();
   const s = summarize(state, day);
   const activityCount = Number(day.has('grammar') || day.has('theory')) + Number(day.has('vocabulary')) * 3 + ['exercises', 'listening'].filter((name) => day.has(name)).length;
   const base = `/day/${slug}`;

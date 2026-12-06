@@ -2,15 +2,13 @@
 
 // Ai đang học — một chỗ duy nhất cho cả app.
 //
-// Vì sao phải là provider chứ không để mỗi useProgress tự lo: việc gộp tiến độ
-// lúc đăng nhập phải xảy ra ĐÚNG MỘT LẦN cho mọi buổi học. Trang chủ render một
-// useProgress cho mỗi buổi, để chúng tự gộp là chạy đua với nhau.
+// Provider chứ không để mỗi màn tự lo: ai đang học là chuyện của cả app. Việc đồng bộ tiến độ
+// khi đăng nhập nằm ở features/progress/ProgressProvider, phản ứng theo uid ở đây.
 
-import { createContext, useCallback, useContext, useEffect, useRef, useState } from 'react';
+import { createContext, useCallback, useContext, useEffect, useState } from 'react';
 import { isConfigured } from '@/services/firebase';
 import { signInWithGoogle, signOutUser, watchUser } from '@/services/authService';
-import { clearLocal, readOwner, writeOwner } from '@/features/progress/localStore';
-import { mergeLocalIntoAccount } from '@/features/progress/accountMerge';
+import { clearLocal } from '@/features/progress/localStore';
 import { isCancelled, messageFor } from './authErrors';
 
 const AuthContext = createContext(null);
@@ -36,12 +34,8 @@ function profileOf(user) {
 export function AuthProvider({ children }) {
   const [user, setUser] = useState(null);
   const [ready, setReady] = useState(!isConfigured);
-  const [busy, setBusy] = useState(null); // 'in' | 'merge' | 'out'
+  const [busy, setBusy] = useState(null); // 'in' | 'out'
   const [error, setError] = useState(null);
-
-  // Đang tự tay đổi tài khoản: khóa cái effect canh chủ sở hữu bên dưới lại,
-  // không thì nó xóa mất bản ở máy ngay giữa lúc đang gộp.
-  const claiming = useRef(false);
 
   useEffect(() => {
     if (!isConfigured) return undefined;
@@ -51,33 +45,16 @@ export function AuthProvider({ children }) {
     });
   }, []);
 
-  // uid đổi mà không đi qua signIn() ở tab này — ví dụ đăng nhập ở tab khác, hay
-  // phiên ẩn danh cũ hết hạn. Bản ở máy khi đó là của người khác: xóa đi.
-  // Thà tải lại từ cloud còn hơn để tiến độ của tài khoản trước rò sang.
-  useEffect(() => {
-    if (!user || claiming.current) return;
-    const owner = readOwner();
-    if (owner === user.uid) return;
-    if (owner) clearLocal();
-    writeOwner(user.uid);
-  }, [user]);
-
   const signIn = useCallback(async () => {
     setBusy('in');
     setError(null);
-    claiming.current = true;
     try {
-      const res = await signInWithGoogle();
-
-      // Khách chỉ lưu ở máy, nên dù uid đổi ('switched') hay giữ nguyên ('linked') thì lúc
-      // này Firestore cũng chưa có gì của người này: gộp toàn bộ tiến độ ở máy vào tài
-      // khoản (cộng với những gì tài khoản đó đã có sẵn nếu là tài khoản cũ).
-      setBusy('merge');
-      await mergeLocalIntoAccount(res.uid);
+      // Tiến độ của khách (chỉ ở máy) được ProgressProvider đưa lên tài khoản ngay khi uid đổi —
+      // dù uid giữ nguyên ('linked') hay đổi sang tài khoản cũ ('switched').
+      await signInWithGoogle();
     } catch (e) {
       if (!isCancelled(e)) setError(messageFor(e));
     } finally {
-      claiming.current = false;
       setBusy(null);
     }
   }, []);
@@ -85,7 +62,6 @@ export function AuthProvider({ children }) {
   const signOut = useCallback(async () => {
     setBusy('out');
     setError(null);
-    claiming.current = true;
     try {
       // Xóa trước rồi mới đăng xuất: phiên ẩn danh mới dựng lên ngay sau đó
       // không được thừa hưởng tiến độ của tài khoản vừa thoát.
@@ -94,7 +70,6 @@ export function AuthProvider({ children }) {
     } catch (e) {
       setError(messageFor(e));
     } finally {
-      claiming.current = false;
       setBusy(null);
     }
   }, []);

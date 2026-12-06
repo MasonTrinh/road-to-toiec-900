@@ -1,6 +1,6 @@
 'use client';
 
-import { useProgress } from '@/features/progress/useProgress';
+import { useProgress } from '@/features/progress/ProgressProvider';
 import { summarize } from '@/features/progress/summarize';
 import { LessonNumberArt } from './LessonNumberArt';
 import { NavCard } from '@/shared/ui/molecules/NavCard';
@@ -9,11 +9,10 @@ import { countExercises, countQuestions } from './stats';
 /**
  * Một buổi học trên trang chủ.
  *
- * Là component riêng vì mỗi buổi phải gọi useProgress của RIÊNG nó — hook nhận
- * một slug, không gọi trong vòng lặp được.
+ * Là component riêng cho mỗi hàng; tiến độ lấy từ kho chung và đếm theo từ của buổi này.
  */
 export function DayRow({ day }) {
-  const { day: state, ready } = useProgress(day.slug);
+  const { progress: state, ready } = useProgress();
   const s = summarize(state, day);
 
   return (

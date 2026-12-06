@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import dynamic from 'next/dynamic';
 import { useTranslation } from '@/features/language/LanguageProvider';
-import { useProgress } from '@/features/progress/useProgress';
+import { useProgress } from '@/features/progress/ProgressProvider';
 import { GameSkeleton } from './GameSkeleton';
 import { MODES, practiceWords, selectWords } from './practice';
 import { GameArt } from './GameArt';
@@ -30,7 +30,7 @@ function warmGame(id) {
 
 /** Game của MỘT buổi: tiến độ lấy theo buổi đó. */
 export function GameScreen({ slug, day }) {
-  const { ready, day: progress, setVocab, setStar } = useProgress(slug);
+  const { ready, progress, setVocab, setStar } = useProgress();
   return <VocabularyGames day={day} ready={ready} progress={progress} setVocab={setVocab} setStar={setStar} />;
 }
 

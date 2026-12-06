@@ -2,7 +2,7 @@
 
 import { useTranslation } from '@/features/language/LanguageProvider';
 import { useState } from 'react';
-import { useProgress } from '@/features/progress/useProgress';
+import { useProgress } from '@/features/progress/ProgressProvider';
 import { Badge } from '@/shared/ui/atoms/Badge';
 import { Button } from '@/shared/ui/atoms/Button';
 import { Card } from '@/shared/ui/atoms/Card';
@@ -25,7 +25,7 @@ import { StepList } from '@/shared/ui/molecules/StepList';
 export function ExerciseSetScreen({ slug, setId, day }) {
   const t = useTranslation();
   const set = day.exercises.find((s) => s.code === setId);
-  const { day: state, ready, answer } = useProgress(slug);
+  const { progress: state, ready, answer } = useProgress();
   const [idx, setIdx] = useState(0);
 
   if (!set) {
