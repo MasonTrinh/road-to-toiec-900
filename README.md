@@ -268,6 +268,10 @@ the alias table, not the components.
 The app is a standard Next.js project and deploys to Vercel with no extra configuration.
 Add the six `NEXT_PUBLIC_FIREBASE_*` variables in the Vercel project settings.
 
+A push does **not** deploy by default. To deploy, put `[deploy]` anywhere in the commit
+message (`vercel.json` `ignoreCommand` skips every build whose message lacks it). The Git
+integration must be connected on the Vercel project for this to work.
+
 Firestore rules live in `firestore.rules`. Content is world-readable and not writable from
 the browser — only the Admin SDK used by `push-content` can write it. Progress is readable
 and writable only by the user who owns it.
