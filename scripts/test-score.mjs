@@ -3,7 +3,7 @@
 //   npm run test:score
 
 import assert from 'node:assert/strict';
-import { scoreOfDay, totalScore, displayNameOf } from '../features/leaderboard/score.js';
+import { scoreOfProgress as scoreOfDay, displayNameOf } from '../features/leaderboard/score.js';
 
 const empty = { vocab: {}, star: {}, listen: {}, dictation: {} };
 
@@ -36,38 +36,15 @@ const empty = { vocab: {}, star: {}, listen: {}, dictation: {} };
   console.log('✓ bài chép chưa vào điểm');
 }
 
-// 5. Cộng dồn qua nhiều buổi
-{
-  const all = {
-    'day-1': { ...empty, vocab: { a: 'known', b: 'known' } },
-    'day-2': { ...empty, listen: { q: { correct: true } } },
-  };
-  assert.equal(totalScore(all), 3);
-  console.log('✓ cộng dồn qua mọi buổi');
-}
-
-// 6. Khoá lạ trong localStorage không được tính vào điểm
-{
-  const all = {
-    'day-1': { ...empty, vocab: { a: 'known' } },
-    'toeic900:owner': 'uid-nao-do',
-    linh_tinh: { vocab: { z: 'known' } },
-  };
-  assert.equal(totalScore(all), 1, 'chỉ khoá bắt đầu bằng day- mới được tính');
-  console.log('✓ bỏ qua khoá không phải buổi học');
-}
-
-// 7. Doc thiếu bucket (ghi từ bản cũ trước khi có tính năng) không làm vỡ
+// 5. Doc thiếu bucket (ghi từ bản cũ trước khi có tính năng) không làm vỡ
 {
   assert.equal(scoreOfDay({ vocab: { a: 'known' } }), 1);
   assert.equal(scoreOfDay({}), 0);
   assert.equal(scoreOfDay(null), 0);
-  assert.equal(totalScore(null), 0);
-  assert.equal(totalScore({}), 0);
   console.log('✓ doc thiếu bucket hoặc rỗng vẫn tính được');
 }
 
-// 8. Tên hiển thị: có tên thì dùng tên, không thì lấy phần trước @
+// 6. Tên hiển thị: có tên thì dùng tên, không thì lấy phần trước @
 {
   assert.equal(displayNameOf({ name: 'Minh Hoàng Trịnh' }), 'Minh Hoàng Trịnh');
   assert.equal(displayNameOf({ name: '   ', email: 'abc@gmail.com' }), 'abc');
@@ -76,4 +53,4 @@ const empty = { vocab: {}, star: {}, listen: {}, dictation: {} };
   console.log('✓ tên hiển thị có đường lui khi thiếu tên');
 }
 
-console.log('\n8/8 pass');
+console.log('\n6/6 pass');

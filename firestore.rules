@@ -51,17 +51,15 @@ service cloud.firestore {
     // Rule này CỐ Ý không nới ra cho bảng xếp hạng. Bảng xếp hạng chỉ cần tên và
     // điểm; mở /progress ra là phơi luôn từng chữ người ta gõ sai lúc chép chính
     // tả và sai mấy lần — thứ không ai cần thấy để biết ai đang dẫn đầu.
-    // Kết quả phòng thi cũng nằm dưới đây, ở doc `exam-room` — nó dùng chung
-    // đường ghi với tiến độ buổi học nên không cần rule riêng.
-    //
-    // Tiến độ tách thành các collection phẳng để truy vấn xuyên buổi (xem services/progressShape.js):
-    // vocabulary (sao, trạng thái nhớ), answers (câu nghe/ngữ pháp), exams (lượt thi), days (chép chính tả).
-    // Cả bốn cùng một luật: chỉ chính chủ, và phải đã đăng nhập thật.
+    // Tiến độ là các collection phẳng khoá theo id item, không theo buổi (xem services/progressShape.js):
+    // vocabulary (sao, trạng thái nhớ), answers (câu nghe/ngữ pháp), dictation (chép chính tả) và exams
+    // (lượt thi). `days` là dạng cũ theo buổi, giữ tới khi chạy migrate-progress --delete-old.
+    // Cùng một luật: chỉ chính chủ, và phải đã đăng nhập thật.
     match /progress/{uid}/{collection}/{id} {
       allow read, write: if request.auth != null
         && request.auth.uid == uid
         && request.auth.token.email != null
-        && collection in ['vocabulary', 'answers', 'exams', 'days'];
+        && collection in ['vocabulary', 'answers', 'dictation', 'exams', 'days'];
     }
 
     // NGƯỜI HỌC — `customer/{uid}`: hồ sơ xếp hạng cộng tuỳ chọn riêng.

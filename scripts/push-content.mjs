@@ -13,6 +13,7 @@
 //   days/{slug}                     thông tin buổi + counts (trang chủ đọc cả bộ này, nên giữ nhẹ)
 //   bundles/{slug}                  BẢN ĐÓNG GÓI cả buổi, ráp sẵn: app đọc đúng 1 doc này để mở buổi
 //   meta/vocabulary-{phase}         chỉ mục từ vựng cả Phase cho game xuyên buổi
+//   meta/vocabulary-phase           bảng { wordId: phase } để biết phải tải chỉ mục Phase nào
 //   meta/days                       { days: [slug…] }
 //   days/{slug}/collections/{name}  BẢN CŨ, vẫn ghi để bản web chưa deploy đọc được (bỏ bằng --no-legacy)
 //
@@ -121,6 +122,11 @@ async function main() {
     console.log(`meta/vocabulary-${phase}  ← ${words.length} từ  (${kb(words)})`);
     set(`meta/vocabulary-${phase}`, { phase, words });
   }
+
+  const phaseOfWord = {};
+  for (const [phase, words] of vocabIndex) for (const w of words) phaseOfWord[w.id] = phase;
+  console.log(`meta/vocabulary-phase  ← ${Object.keys(phaseOfWord).length} từ`);
+  set('meta/vocabulary-phase', { phases: phaseOfWord });
 
   const list = only ? Array.from(new Set([...index, only])) : index;
   console.log(`\nmeta/days  ← [${list.join(', ')}]`);

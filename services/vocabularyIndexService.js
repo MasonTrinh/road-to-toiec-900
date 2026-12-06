@@ -26,3 +26,21 @@ export function getVocabularyIndex(phase) {
   }
   return cache.get(phase);
 }
+
+let phases = null;
+
+/** Bảng "từ nào thuộc Phase nào": { [wordId]: phase } — để biết phải tải chỉ mục Phase nào cho một tập từ. */
+export function getVocabularyPhases() {
+  if (!phases) {
+    phases = (async () => {
+      const store = db();
+      if (!store) return {};
+      const snap = await getDoc(doc(store, ...paths.vocabularyPhases()));
+      return snap.exists() ? snap.data().phases || {} : {};
+    })().catch((e) => {
+      phases = null;
+      throw e;
+    });
+  }
+  return phases;
+}
