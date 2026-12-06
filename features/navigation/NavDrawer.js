@@ -44,6 +44,7 @@ export function NavDrawer({ open, onClose, onNavigate, currentPath }) {
         <div className="nav-primary">
           <Link href="/" onClick={onNavigate} className={`nav-link ${currentPath === '/' ? 'is-current' : ''}`} aria-current={currentPath === '/' ? 'page' : undefined}><Icon name="home" />{t('Lessons')}</Link>
           <Link href="/exam" onClick={onNavigate} className={`nav-link ${currentPath.startsWith('/exam') ? 'is-current' : ''}`} aria-current={currentPath.startsWith('/exam') ? 'page' : undefined}><Icon name="exam" />{t('Exam room')}</Link>
+          <Link href="/vocabulary" onClick={onNavigate} className={`nav-link ${currentPath.startsWith('/vocabulary') ? 'is-current' : ''}`} aria-current={currentPath.startsWith('/vocabulary') ? 'page' : undefined}><Icon name="book" />{t('Vocabulary')}</Link>
         </div>
         <p className="nav-section-label">{t('Lesson navigation')}</p>
         {loading ? (

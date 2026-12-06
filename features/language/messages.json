@@ -4658,5 +4658,40 @@
     "vi": "Xin chào, {0}",
     "zh": "你好，{0}",
     "ko": "안녕하세요, {0}님"
+  },
+  "All lessons": {
+    "vi": "Tất cả buổi học",
+    "zh": "所有课程",
+    "ko": "모든 수업"
+  },
+  "Review starred words, or play games across every lesson.": {
+    "vi": "Xem lại từ đã gắn sao, hoặc chơi game với từ của mọi buổi học.",
+    "zh": "复习加星单词，或用所有课程的单词玩游戏。",
+    "ko": "별표한 단어를 복습하거나 모든 수업의 단어로 게임을 하세요."
+  },
+  "Play games": {
+    "vi": "Chơi game",
+    "zh": "玩游戏",
+    "ko": "게임 하기"
+  },
+  "Loading words": {
+    "vi": "Đang tải từ vựng",
+    "zh": "正在加载单词",
+    "ko": "단어를 불러오는 중"
+  },
+  "Could not load the words.": {
+    "vi": "Không tải được từ vựng.",
+    "zh": "无法加载单词。",
+    "ko": "단어를 불러오지 못했습니다."
+  },
+  "Back to the word list": {
+    "vi": "Về danh sách từ",
+    "zh": "返回单词列表",
+    "ko": "단어 목록으로"
+  },
+  "Listen, spell, and match the words from all your lessons.": {
+    "vi": "Nghe, chép và ghép từ của mọi buổi học.",
+    "zh": "听写并配对所有课程中的单词。",
+    "ko": "모든 수업의 단어를 듣고, 쓰고, 짝지어 보세요."
   }
 }

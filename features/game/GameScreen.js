@@ -28,9 +28,19 @@ function warmGame(id) {
   void load().catch(() => {});
 }
 
+/** Game của MỘT buổi: tiến độ lấy theo buổi đó. */
 export function GameScreen({ slug, day }) {
-  const t = useTranslation();
   const { ready, day: progress, setVocab, setStar } = useProgress(slug);
+  return <VocabularyGames day={day} ready={ready} progress={progress} setVocab={setVocab} setStar={setStar} />;
+}
+
+/**
+ * Bộ game từ vựng cho một mảng từ bất kỳ (`day.vocabulary`) — của một buổi, hoặc xuyên
+ * nhiều buổi (xem features/vocabulary/VocabularyBookScreen). Tiến độ và hai hàm ghi do
+ * bên gọi đưa vào, vì từ ở buổi nào thì ghi vào buổi đó.
+ */
+export function VocabularyGames({ day, ready, progress, setVocab, setStar, subtitle, onExit }) {
+  const t = useTranslation();
   const [filter, setFilter] = useState('all');
   const [accent, setAccent] = useState('us');
   const [mode, setMode] = useState(null);
@@ -45,6 +55,7 @@ export function GameScreen({ slug, day }) {
     window.scrollTo({ top: 0, behavior: 'instant' });
   }
   function home() { setMode(null); window.scrollTo({ top: 0, behavior: 'instant' }); }
+  const exit = onExit ? <button type="button" className="arcade-secondary" onClick={onExit}>← {t('Back to the word list')}</button> : null;
 
   if (!ready) return <GameSkeleton />;
   if (mode === 'classic') return <div className="arcade"><button className="arcade-secondary" onClick={home}>← {t('Back to games')}</button><ClassicGameScreen day={day} ready={ready} onMiss={(word) => setVocab(word.id, 'unknown')} /></div>;
@@ -58,7 +69,8 @@ export function GameScreen({ slug, day }) {
 
   return (
     <div className="arcade arcade-home">
-      <PageHeader eyebrow={day.title} title={t('Vocabulary game')} subtitle={t('Listen, spell, and match the words in this lesson.')} />
+      {exit}
+      <PageHeader eyebrow={day.title} title={t('Vocabulary game')} subtitle={subtitle || t('Listen, spell, and match the words in this lesson.')} />
       <div className="arcade-settings">
         <div className="arcade-filters" role="group" aria-label={t('Choose your words')}>
           {[['all', 'All words'], ['starred', 'Starred'], ['review', 'To review']].map(([id, label]) => <button key={id} type="button" aria-pressed={filter === id} onClick={() => setFilter(id)}>{t(label)}</button>)}
