@@ -1,17 +1,13 @@
 'use client';
 
-// Nạp các đề của phòng thi. Ưu tiên Firestore, không có thì dùng bản bundle.
-//
-// Bày bản bundle ra NGAY từ lần render đầu rồi mới thay bằng bản trên mạng:
-// không có nó thì mở phòng thi là thấy một khoảng trống, trong khi nội dung đã
-// nằm sẵn trong repo.
+// Nạp các đề của phòng thi từ Firestore.
 
 import { useEffect, useState } from 'react';
-import { bundledForms, fetchExamForms } from './examContent';
+import { fetchExamForms } from './examContent';
 
 export function useExamContent() {
-  const [forms, setForms] = useState(bundledForms);
-  const [source, setSource] = useState('repo');
+  const [forms, setForms] = useState([]);
+  const [source, setSource] = useState('loading');
 
   useEffect(() => {
     let alive = true;
@@ -22,7 +18,7 @@ export function useExamContent() {
         setSource('firestore');
       })
       .catch(() => {
-        // Đọc hỏng thì giữ bản bundle đang bày — phòng thi vẫn chạy được.
+        // Đọc hỏng thì giữ danh sách rỗng.
       });
     return () => {
       alive = false;

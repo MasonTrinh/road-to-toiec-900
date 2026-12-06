@@ -20,8 +20,10 @@ public/assets/*/extra/
 # đẩy lên, đổi đường dẫn trong content sang link CDN rồi xoá bản trên máy.
 public/assets/
 
-# --- CÓ commit, vì deploy cần ---
-# content/**/*.json        nội dung bài học
+# Nội dung bài học và đề thi (đáp án, lời thoại, đề): KHÔNG commit.
+# Nguồn gốc nằm ở máy, đưa lên Firestore bằng `npm run push-content` / `push-exam`;
+# app chỉ đọc từ Firestore, không bundle nội dung. Nhớ sao lưu thư mục này.
+content/
 
 # WebStorm
 .idea/

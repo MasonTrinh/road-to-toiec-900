@@ -2,17 +2,15 @@
 
 // Nguồn nội dung bài học.
 //
-// Ưu tiên Firestore; không có thì rơi về bộ JSON bundle sẵn trong repo.
-// Có fallback nên: chưa cấu hình Firebase vẫn chạy, mất mạng vẫn chạy,
-// và Firestore hỏng thì app không trắng màn hình.
+// Nội dung CHỈ đọc từ Firestore. Cố ý không có bản bundle trong app hay trong
+// git: bundle sẽ phơi toàn bộ nội dung (đáp án, lời thoại, đề) cho bất kỳ ai tải
+// JS về. Chưa cấu hình Firebase hoặc mất mạng thì không có buổi nào hiện ra.
 //
-// Ảnh và audio KHÔNG nằm ở đây — chúng ở public/assets, đi theo repo.
+// Ảnh và audio KHÔNG nằm ở đây — chúng ở CDN (Hugging Face), JSON chỉ giữ URL.
 
 import { collection, doc, getDoc, getDocs } from 'firebase/firestore';
 import { db, isConfigured } from '@/lib/firebase';
 import { assemble } from './schema';
-import { mergeVocabularyAudio } from './recordings';
-import { bundledDays, getBundledDay, getBundledFiles } from './bundled';
 import { englishMetadata } from '@/shared/lib/englishLabels';
 
 const COLLECTIONS = [
@@ -30,12 +28,12 @@ export async function fetchDayList() {
   if (store) {
     try {
       const snap = await getDoc(doc(store, 'meta', 'days'));
-      if (snap.exists()) return [...new Set([...(snap.data().days || []), ...bundledDays.map((day) => day.slug)])];
+      if (snap.exists()) return [...new Set(snap.data().days || [])];
     } catch (e) {
       console.warn('[lesson] không đọc được danh sách buổi từ Firestore:', e.message);
     }
   }
-  return bundledDays.map((d) => d.slug);
+  return [];
 }
 
 /**
@@ -50,27 +48,21 @@ export async function fetchDay(slug) {
     try {
       const daySnap = await getDoc(doc(store, 'days', slug));
       if (daySnap.exists()) {
-        const bundled = getBundledFiles(slug);
-        const remoteDay = daySnap.data();
-        const files = { ...bundled, day: {
-          ...remoteDay,
-          collections: [...new Set([...(remoteDay.collections || []), ...(bundled?.day.collections || [])])],
-        } };
+        const files = { day: daySnap.data() };
 
         const colSnap = await getDocs(collection(store, 'days', slug, 'collections'));
         colSnap.forEach((d) => {
           if (COLLECTIONS.includes(d.id)) files[d.id] = d.data();
         });
 
-        const lesson = assemble(slug, files);
-        return { ...lesson, vocabulary: mergeVocabularyAudio(lesson.vocabulary, getBundledDay(slug)?.vocabulary || []) };
+        return assemble(slug, files);
       }
     } catch (e) {
       console.warn(`[lesson] không đọc được ${slug} từ Firestore:`, e.message);
     }
   }
 
-  return getBundledDay(slug) || null;
+  return null;
 }
 
 export const usingFirestore = () => isConfigured;
@@ -90,27 +82,15 @@ export async function fetchDayIndex() {
     try {
       const snap = await getDocs(collection(store, 'days'));
       if (!snap.empty) {
-        const merged = new Map(bundledDays.map(({ slug, no, title, subtitle, phase, exerciseLabel, collections }) =>
-          [slug, { slug, no, title, subtitle, phase, exerciseLabel, collections }]));
-        snap.docs.forEach((doc) => {
-          const day = englishMetadata(doc.data());
-          const local = merged.get(day.slug);
-          merged.set(day.slug, { ...local, ...day, collections: [...new Set([...(day.collections || []), ...(local?.collections || [])])] });
-        });
-        return [...merged.values()].sort((a, b) => (a.no || 0) - (b.no || 0));
+        return snap.docs
+          .map((doc) => englishMetadata(doc.data()))
+          .map(({ slug, no, title, subtitle, phase, exerciseLabel, collections }) => ({ slug, no, title, subtitle, phase, exerciseLabel, collections: collections || [] }))
+          .sort((a, b) => (a.no || 0) - (b.no || 0));
       }
     } catch (e) {
       console.warn('[lesson] không đọc được danh sách buổi rút gọn:', e.message);
     }
   }
 
-  return bundledDays.map(({ slug, no, title, subtitle, phase, exerciseLabel, collections }) => ({
-    slug,
-    no,
-    title,
-    subtitle,
-    phase,
-    exerciseLabel,
-    collections,
-  }));
+  return [];
 }
