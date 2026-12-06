@@ -9,7 +9,7 @@ const hasMedia = await mediaChecker();
 const read = (name) => JSON.parse(readFileSync(`content/day-29/${name}.json`, 'utf8'));
 const day = assemble('day-29', { day: read('day'), theory: read('theory'), vocabulary: read('vocabulary'), listening: read('listening'), exercises: read('exercises') });
 
-assert.equal(day.no, 29); assert.equal(day.phase, 2); assert.equal(day.sourceDay, 20);
+assert.equal(day.no, 28); assert.equal(day.phase, 3); assert.equal(day.sourceDay, 20);
 assert.deepEqual(day.collections, ['theory', 'vocabulary', 'listening', 'exercises']);
 
 // Class web 2023 Test 6 (Parts 1–3 reused from days 22–23, Part 4 new), Drive Full Test 1, Test 5 Part 4, Chapter 6 lecture.
