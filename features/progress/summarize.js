@@ -18,12 +18,10 @@ export function summarize(progress, day) {
   const listenDone = countCorrectIn(day.listening, progress.listen);
   const drillTotal = countExercises(day);
   const drillDone = countCorrectIn(day.exercises, progress.listen);
-  const transTotal = day.translation.length;
-  const transDone = Object.values(progress.trans).filter((t) => t?.done).length;
 
-  const denominator = total + listenTotal + transTotal + drillTotal;
+  const denominator = total + listenTotal + drillTotal;
   const percent = denominator
-    ? Math.round(((known + listenDone + transDone + drillDone) / denominator) * 100)
+    ? Math.round(((known + listenDone + drillDone) / denominator) * 100)
     : 0;
 
   return {
@@ -32,8 +30,6 @@ export function summarize(progress, day) {
     total,
     listenDone,
     listenTotal,
-    transDone,
-    transTotal,
     drillDone,
     drillTotal,
     percent,

@@ -82,6 +82,17 @@ async function main() {
       console.log(`  days/${slug}/collections/${name}  ← ${f}  (${(bytes / 1024).toFixed(0)} KB)`);
       if (store) await store.doc(`days/${slug}/collections/${name}`).set(data);
     }
+
+    // Collection đã bỏ khỏi day.json thì xóa luôn tài liệu cũ trên Firestore,
+    // không thì app vẫn đọc được bản cũ và hiện lại phần đã gỡ.
+    if (store) {
+      const stored = await store.collection(`days/${slug}/collections`).get();
+      for (const d of stored.docs) {
+        if (day.collections.includes(d.id)) continue;
+        console.log(`  ✂ xóa days/${slug}/collections/${d.id} (không còn trong day.json)`);
+        await d.ref.delete();
+      }
+    }
   }
 
   const list = only ? Array.from(new Set([...index.days, only])) : index.days;

@@ -15,9 +15,8 @@ export function scoreOfDay(day) {
 
   const known = Object.values(day.vocab || {}).filter((s) => s === 'known').length;
   const listen = Object.values(day.listen || {}).filter((a) => a?.correct).length;
-  const trans = Object.values(day.trans || {}).filter((t) => t?.done).length;
 
-  return known + listen + trans;
+  return known + listen;
 }
 
 /**

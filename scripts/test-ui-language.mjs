@@ -16,7 +16,7 @@ for (const slug of readdirSync('content').filter((name) => /^day-\d+$/.test(name
   const original = JSON.stringify(files);
   const day = assemble(slug, files);
 
-  for (const item of [day, ...day.listening, ...day.exercises, ...day.pictures, ...day.theory, ...day.vocabulary]) {
+  for (const item of [day, ...day.listening, ...day.exercises, ...day.theory, ...day.vocabulary]) {
     const metadata = englishMetadata(item);
     for (const key of ['title', 'subtitle', 'group']) {
       if (typeof metadata[key] === 'string') {

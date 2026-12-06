@@ -12,12 +12,10 @@ export const EMPTY = {
   vocab: {},
   star: {},
   listen: {},
-  trans: {},
-  picture: {},
   dictation: {},
   exams: {},
 };
-const BUCKETS = ['vocab', 'star', 'listen', 'trans', 'picture', 'dictation', 'exams'];
+const BUCKETS = ['vocab', 'star', 'listen', 'dictation', 'exams'];
 
 /**
  * Gộp hai bản tiến độ của CÙNG một buổi học.
@@ -28,7 +26,7 @@ const BUCKETS = ['vocab', 'star', 'listen', 'trans', 'picture', 'dictation', 'ex
  *
  *   - id chỉ có ở một bên              → giữ
  *   - id có ở cả hai bên               → lấy của bản updatedAt mới hơn
- *   - riêng cái ĐÃ ĐẠT thì dính luôn   → listen.correct, trans.done/correct
+ *   - riêng cái ĐÃ ĐẠT thì dính luôn   → listen.correct
  *     không bao giờ bị một bản cũ hơn gỡ xuống, và listen.tries lấy max
  *
  * `star` cố ý KHÔNG dính: nó là công tắc do người học tự bật tắt, gỡ sao ở máy
@@ -47,24 +45,17 @@ export function mergeDay(a = EMPTY, b = EMPTY) {
   for (const bucket of BUCKETS) {
     const merged = { ...(lose[bucket] || {}), ...(win[bucket] || {}) };
 
-    if (bucket === 'listen' || bucket === 'trans') {
+    if (bucket === 'listen') {
       for (const id of Object.keys(merged)) {
         const x = a[bucket]?.[id];
         const y = b[bucket]?.[id];
         if (!x || !y || !merged[id]) continue;
 
-        merged[id] =
-          bucket === 'listen'
-            ? {
-                ...merged[id],
-                correct: Boolean(x.correct || y.correct),
-                tries: Math.max(x.tries || 0, y.tries || 0),
-              }
-            : {
-                ...merged[id],
-                done: Boolean(x.done || y.done),
-                correct: Boolean(x.correct || y.correct),
-              };
+        merged[id] = {
+          ...merged[id],
+          correct: Boolean(x.correct || y.correct),
+          tries: Math.max(x.tries || 0, y.tries || 0),
+        };
       }
     }
 

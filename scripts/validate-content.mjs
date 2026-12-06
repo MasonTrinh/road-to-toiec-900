@@ -124,15 +124,6 @@ async function validateDay(slug) {
       if (noImage) warn(file, `${noImage} từ chưa có ảnh cho mặt sau thẻ`);
     }
 
-    if (name === 'translation') {
-      for (const t of data.items) {
-        if (t.tokens?.length !== t.key?.length)
-          err(file, `${t.id} tokens (${t.tokens?.length}) lệch key (${t.key?.length})`);
-        if (!t.key?.some((k) => k === 'S')) warn(file, `${t.id} không có cụm nào gán S`);
-        if (!t.vi) err(file, `${t.id} thiếu bản dịch mẫu`);
-      }
-    }
-
     if (name === 'listening') {
       for (const set of data.items) {
         if (!set.code) err(file, `${set.id} thiếu code (dùng làm URL)`);
@@ -210,17 +201,6 @@ async function validateDay(slug) {
       }
     }
 
-    if (name === 'pictures') {
-      for (const set of data.items) {
-        if (!Array.isArray(set.questions)) continue;
-        checkIds(file, set.questions, seen, 'question id');
-        for (const q of set.questions) {
-          if (!(await assetExists(q.image))) err(file, `${q.id} ảnh không tồn tại: ${q.image}`);
-        }
-        const noAnswer = set.questions.filter((q) => !q.answer).length;
-        if (noAnswer) warn(file, `${set.title}: ${noAnswer}/${set.questions.length} ảnh chưa gán đáp án`);
-      }
-    }
   }
 }
 

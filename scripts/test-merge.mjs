@@ -7,7 +7,7 @@ import { mergeDay } from '../features/progress/merge.js';
 
 const OLD = '2026-09-01T00:00:00.000Z';
 const NEW = '2026-09-02T00:00:00.000Z';
-const base = { vocab:{}, star:{}, listen:{}, trans:{}, picture:{}, dictation:{} };
+const base = { vocab:{}, star:{}, listen:{}, dictation:{} };
 
 // 1. Hợp nhất id chỉ có ở một bên — kịch bản 2 máy học 2 phần khác nhau
 {
@@ -37,17 +37,6 @@ const base = { vocab:{}, star:{}, listen:{}, trans:{}, picture:{}, dictation:{} 
   console.log('✓ listen: correct dính, tries=max, picked theo bản mới');
 }
 
-// 4. trans: done/correct dính
-{
-  const a = { ...base, trans:{ t:{ done:true, correct:true, draft:'xong' } }, updatedAt: OLD };
-  const b = { ...base, trans:{ t:{ done:false, correct:false, draft:'dở' } }, updatedAt: NEW };
-  const m = mergeDay(a,b).trans.t;
-  assert.equal(m.done, true);
-  assert.equal(m.correct, true);
-  assert.equal(m.draft, 'dở');
-  console.log('✓ trans: done/correct dính, draft theo bản mới');
-}
-
 // 5. bia mộ: reset ở bản mới hơn phải xóa được ở bản cũ
 {
   const cloud = { ...base, vocab:{ 'd1-v01':'known', 'd1-v02':'known' }, updatedAt: OLD };
@@ -66,18 +55,10 @@ const base = { vocab:{}, star:{}, listen:{}, trans:{}, picture:{}, dictation:{} 
   console.log('✓ tombstone cũ không đè lên lần học lại');
 }
 
-// 7. trans có thể là null (setTrans xóa) — không được nổ
-{
-  const a = { ...base, trans:{ t:null }, updatedAt: NEW };
-  const b = { ...base, trans:{ t:{ done:true, correct:true } }, updatedAt: OLD };
-  assert.equal(mergeDay(a,b).trans.t, null);
-  console.log('✓ trans null không làm vỡ merge');
-}
-
 // 8. gộp với bản rỗng (tài khoản Google lần đầu) — giữ nguyên tất cả
 {
   const local = { ...base, vocab:{ 'd1-v01':'known' }, listen:{ q:{picked:'A',correct:true,tries:1} }, updatedAt: NEW };
-  const m = mergeDay(local, { vocab:{}, listen:{}, trans:{}, picture:{}, dictation:{} });
+  const m = mergeDay(local, { vocab:{}, listen:{}, dictation:{} });
   assert.deepEqual(m.vocab, { 'd1-v01':'known' });
   assert.equal(m.listen.q.correct, true);
   console.log('✓ gộp vào tài khoản trống: không mất gì');
@@ -112,7 +93,7 @@ const base = { vocab:{}, star:{}, listen:{}, trans:{}, picture:{}, dictation:{} 
 
 // 12. bản cũ không có bucket star (dữ liệu ghi trước khi có tính năng)
 {
-  const cu = { vocab:{ 'd1-v01':'known' }, listen:{}, trans:{}, picture:{}, dictation:{}, updatedAt: OLD };
+  const cu = { vocab:{ 'd1-v01':'known' }, listen:{}, dictation:{}, updatedAt: OLD };
   const moi = { ...base, star:{ 'd1-v01':true }, updatedAt: NEW };
   const m = mergeDay(cu, moi);
   assert.equal(m.star['d1-v01'], true);

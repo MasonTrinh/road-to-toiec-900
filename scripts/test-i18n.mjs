@@ -55,7 +55,7 @@ for (const slug of readdirSync('content').filter((name) => /^day-\d+$/.test(name
   const lessonFiles = Object.fromEntries(readdirSync(`content/${slug}`).filter((name) => name.endsWith('.json'))
     .map((name) => [name.slice(0, -5), JSON.parse(readFileSync(`content/${slug}/${name}`, 'utf8'))]));
   const day = assemble(slug, lessonFiles);
-  const items = [day, ...day.listening, ...day.exercises, ...day.pictures, ...day.theory, ...day.vocabulary];
+  const items = [day, ...day.listening, ...day.exercises, ...day.theory, ...day.vocabulary];
   const labels = items.flatMap((item) => [item.title, item.subtitle, item.group]);
   for (const block of day.theory) {
     labels.push(...(block.columns || []).map(englishLabel), ...(block.items || []).map((item) => englishLabel(item.title)), ...Object.keys(block.groups || {}).map(englishLabel));

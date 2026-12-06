@@ -5,18 +5,17 @@
 import assert from 'node:assert/strict';
 import { scoreOfDay, totalScore, displayNameOf } from '../features/leaderboard/score.js';
 
-const empty = { vocab: {}, star: {}, listen: {}, trans: {}, picture: {}, dictation: {} };
+const empty = { vocab: {}, star: {}, listen: {}, dictation: {} };
 
-// 1. Đếm đúng ba nguồn điểm
+// 1. Đếm đúng hai nguồn điểm
 {
   const day = {
     ...empty,
     vocab: { a: 'known', b: 'known', c: 'unknown' },
     listen: { q1: { correct: true }, q2: { correct: false }, q3: { correct: true } },
-    trans: { t1: { done: true }, t2: { done: false } },
   };
-  assert.equal(scoreOfDay(day), 2 + 2 + 1);
-  console.log('✓ đếm từ đã thuộc + câu nghe đúng + câu dịch đã làm');
+  assert.equal(scoreOfDay(day), 2 + 2);
+  console.log('✓ đếm từ đã thuộc + câu nghe đúng');
 }
 
 // 2. Chỉ 'known' mới tính. 'unknown' và null là chưa thuộc, không phải trừ điểm.
@@ -31,10 +30,10 @@ const empty = { vocab: {}, star: {}, listen: {}, trans: {}, picture: {}, dictati
   console.log('✓ gắn sao không đẻ ra điểm');
 }
 
-// 4. Bài chép và bài nhìn hình chưa tính điểm — chưa có khái niệm "xong"
+// 4. Bài chép chưa tính điểm — chưa có khái niệm "xong"
 {
-  assert.equal(scoreOfDay({ ...empty, dictation: { x: ['abc'] }, picture: { y: 'cap' } }), 0);
-  console.log('✓ bài chép và bài hình chưa vào điểm');
+  assert.equal(scoreOfDay({ ...empty, dictation: { x: ['abc'] } }), 0);
+  console.log('✓ bài chép chưa vào điểm');
 }
 
 // 5. Cộng dồn qua nhiều buổi

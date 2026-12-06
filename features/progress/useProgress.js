@@ -15,8 +15,6 @@
 //       star:      { "d1-v06": true },
 //       listen:    { "d1-hw1-03": { picked: "B", correct: false, tries: 2 } },
 //                  (cả câu trắc nghiệm ngữ pháp "d4-ex1-03" cũng ghi ở đây — cùng dạng)
-//       trans:     { "d1-tr01": { done: true, correct: true, marks: {}, draft: "" } },
-//       picture:   { "d1-pic-clothes-01": "cap" },
 //       dictation: { "d1-p11-01": ["is typing on a keyboard", "", ""] },
 //       updatedAt: "2026-09-04T10:22:00.000Z"
 //   } }
@@ -168,16 +166,6 @@ export function useProgress(daySlug) {
     [write],
   );
 
-  const setTrans = useCallback(
-    (id, value) => write((p) => ({ ...p, trans: { ...p.trans, [id]: value ?? null } })),
-    [write],
-  );
-
-  const setPicture = useCallback(
-    (id, value) => write((p) => ({ ...p, picture: { ...p.picture, [id]: value } })),
-    [write],
-  );
-
   /**
    * Lưu MỘT lượt thi đã nộp. Khoá là thời điểm bắt đầu, nên lượt mới không bao
    * giờ đè lượt cũ — khác hẳn các bucket kia vốn ghi đè trạng thái hiện tại.
@@ -202,8 +190,6 @@ export function useProgress(daySlug) {
     setStar,
     resetVocab,
     answer,
-    setTrans,
-    setPicture,
     setDictation,
     saveAttempt,
   };
