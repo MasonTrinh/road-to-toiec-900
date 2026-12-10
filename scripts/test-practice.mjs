@@ -1,5 +1,4 @@
 import assert from 'node:assert/strict';
-import { mergeVocabularyAudio } from '../features/lesson/recordings.js';
 import { readFileSync } from 'node:fs';
 import { makeMatchBoard, matchPair, normalizeAnswer, spellingDiff, makeMask, fillMask, practiceWords, selectWords, makeRound } from '../features/game/practice.js';
 
@@ -46,12 +45,6 @@ assert.deepEqual(selectWords(vocab,{star:{[vocab[0].id]:true}},'starred'),[vocab
 assert.deepEqual(selectWords(vocab,{vocab:{[vocab[1].id]:'unknown'}},'review'),[vocab[1]]);
 assert.deepEqual(selectWords(vocab,{},'starred'),[]);
 console.log('✓ Listening pools, audio eligibility, phrase filtering, spelling edits, missing-letter grading, filters, and immutable rounds');
-
-const remote = [{id:'a',word:'word',voice:{us:'/old.mp3'},meaningVi:'nghĩa'}];
-const neural = [{id:'a',word:'word',voice:{us:'/assets/day-1/voice-neural/a-us.mp3',uk:'/new-uk.mp3'}}];
-assert.equal(mergeVocabularyAudio(remote, neural)[0].voice.us, neural[0].voice.us);
-assert.equal(mergeVocabularyAudio(remote, [{...neural[0],word:'other'}])[0].voice.us, '/old.mp3');
-assert.equal(remote[0].voice.us, '/old.mp3', 'Merging audio never mutates cloud content');
 
 const board = makeMatchBoard(vocab);
 assert.equal(board.length, 12);

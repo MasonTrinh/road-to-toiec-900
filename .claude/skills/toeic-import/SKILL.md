@@ -11,10 +11,9 @@ A script handles the mechanical part: crawl Drive, download files, extract image
 
 What is left is **judgement**, which a script cannot do:
 
-- Splitting raw text into grammar / vocabulary / translation — every session is laid out differently
+- Splitting raw text into grammar / vocabulary — every session is laid out differently
 - Writing the Vietnamese meanings (the source material **deliberately leaves** the Meaning column blank for students to fill in during class)
-- Looking at an image to read an answer key, labelling vocabulary pictures, matching prompt images to the right listening question
-- Deciding which phrase is S / V / O in a translation exercise
+- Looking at an image to read an answer key, matching prompt images to the right listening question
 
 So: the script does the mechanical work, this skill does the judgement, and a validator keeps you from fooling yourself.
 
@@ -63,7 +62,7 @@ Read `content/<slug>.raw.json` to understand how the session is laid out.
 
 ### Step 3 — Build each collection file
 
-Create `content/<slug>/` and write the files. Every file shares this shape:
+Create `content/<slug>/` and write the files in the day-folder shape below. When they are done, run `node scripts/migrate-content.mjs <slug>`: it moves the items into the library (`content/library/<collection>/<slug>.json`) and writes the day's ordered list (`content/days/<slug>.json`), after proving the rebuilt day equals what you wrote. From then on edit the LIBRARY and the day list, never `content/<slug>/` (that folder is rebuilt by `npm run build-content`). See `content/README.md`. Every file shares this shape:
 
 ```json
 { "collection": "<name>", "day": "<slug>", "title": "…", "schemaVersion": 1, "items": [] }
@@ -76,10 +75,8 @@ Create `content/<slug>/` and write the files. Every file shares this shape:
 | Vocabulary | `d<n>-v<2 digits>` | `d1-v06` |
 | Grammar | `d<n>-g<number>` | `d1-g1` |
 | Theory block | `d<n>-t-<name>` | `d1-t-prep` |
-| Translation | `d<n>-tr<2 digits>` | `d1-tr01` |
 | Listening set | `d<n>-<code>` | `d1-hw1` |
 | Listening question | `d<n>-<code>-<2 digits>` | `d1-hw1-03` |
-| Picture | `d<n>-pic-<group>-<2 digits>` | `d1-pic-clothes-01` |
 
 Use `content/day-1/*.json` as the reference. Field-by-field detail lives in `English/Road to TOEIC 900/02 - Thiết kế dữ liệu.md` in the user's vault.
 
@@ -88,17 +85,15 @@ Easy things to get wrong:
 - `listening` has **two levels**: `items` are the sets, and each set contains `questions`.
 - `hasKey: false` when the material ships no answer key. **Be honest** — do not invent answers so the app looks complete. The app already has a "this set has no answer key" state.
 - `set.code` is used in the URL (`/listen/hw1`), so keep it short and free of diacritics.
-- `translation`: `tokens` and `key` must be **the same length** and line up 1-to-1 by position. `null` = a phrase that is not S/V/O.
 - `theory`: the content is not uniform, so each block carries a `type`. Currently supported: `aspects`, `pairs`, `wordGroups`, `compare`. If you need a new kind, add a branch in `app/day/[slug]/theory/page.js` — do not squeeze the content into an existing type.
 - `day.json` lists the `collections` this session **actually has**. Drop anything missing from the array and the app hides that activity by itself.
 
 ### Step 4 — Wire up the images (you have to look at them)
 
-Three jobs, all of which require opening the images with Read:
+Two jobs, both of which require opening the images with Read:
 
 1. **Prompt image → listening question.** Images live in `images/day-N/pNN-i.jpg`, named by page number. Match the page number against the text in `.raw.json` to work out which image belongs to which question, then fill in `question.image`.
-2. **Vocabulary picture answers.** For `pictures.json`, look at each image and fill in `answer` plus `accept` (alternative spellings that also count, e.g. `cap` accepts `baseball cap`).
-3. **Images for the back of vocabulary cards.** Where a word has a matching image, put it in `vocabulary[].image`.
+2. **Images for the back of vocabulary cards.** Where a word has a matching image, put it in `vocabulary[].image`.
 
 For abstract words (`relax`, `adjust`, `sort out`), **leave it `null`** — an image adds nothing, and you must not download images from the internet and commit them to the repo.
 
@@ -112,7 +107,7 @@ Two places; miss either one and the app will not see the new session:
 ### Step 6 — Verify, then report honestly
 
 ```bash
-node scripts/validate-content.mjs <slug>
+node scripts/validate-content.mjs <slug>   # rebuilds content/<slug>/ from the library first
 npm run build
 npm run push-assets   # upload new media, rewrite refs to CDN URLs, delete local copies
 npm run push-content <slug>

@@ -34,9 +34,7 @@ export function assemble(slug, files) {
     grammar: items('grammar'),
     theory: items('theory'),
     vocabulary: items('vocabulary'),
-    translation: items('translation'),
     listening: items('listening'),
-    pictures: items('pictures'),
     quiz: items('quiz'),
     exercises: items('exercises'),
   };

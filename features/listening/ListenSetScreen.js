@@ -2,7 +2,7 @@
 
 import { useTranslation } from '@/features/language/LanguageProvider';
 import { useState } from 'react';
-import { useProgress } from '@/features/progress/useProgress';
+import { useProgress } from '@/features/progress/ProgressProvider';
 import { Button } from '@/shared/ui/atoms/Button';
 import { Notice } from '@/shared/ui/atoms/Notice';
 import { Switch } from '@/shared/ui/atoms/Switch';
@@ -24,7 +24,7 @@ import { choicesOf, hasPhoto, usesDictation } from './rules';
 export function ListenSetScreen({ slug, setId, day }) {
   const t = useTranslation();
   const set = day.listening.find((s) => s.code === setId);
-  const { day: state, ready, answer, setDictation } = useProgress(slug);
+  const { progress: state, ready, answer, setDictation } = useProgress();
   const [idx, setIdx] = useState(0);
   // Bộ khai mode 'dictation' mở ở chế độ chép; nút gạt vẫn cho chuyển sang chọn
   // khi bộ có đáp án.

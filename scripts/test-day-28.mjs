@@ -9,7 +9,7 @@ const hasMedia = await mediaChecker();
 const read = (name) => JSON.parse(readFileSync(`content/day-28/${name}.json`, 'utf8'));
 const day = assemble('day-28', { day: read('day'), theory: read('theory'), vocabulary: read('vocabulary'), listening: read('listening'), exercises: read('exercises') });
 
-assert.equal(day.no, 28); assert.equal(day.phase, 2); assert.equal(day.sourceDay, 19);
+assert.equal(day.no, 27); assert.equal(day.phase, 3); assert.equal(day.sourceDay, 19);
 assert.deepEqual(day.collections, ['theory', 'vocabulary', 'listening', 'exercises']);
 
 // Class web full test (2022 Test 10), Drive's Full Test 10 and Test 4 Part 4, then the Chapter 5 lecture talks.
@@ -24,7 +24,8 @@ for (const set of day.listening) {
     if (q.image) assert.ok(hasMedia(q.image), q.image);
     if (set.mode === 'dictation') { assert.ok(q.transcript, q.id); continue; }
     assert.ok(set.choices.includes(q.answer), q.id);
-    assert.equal(q.source.answer, 'ai', q.id);
+    // Full Test 10 and Test 4 Part 4 carry the official key from the next day's KEY HW folder; web sets stay AI-answered.
+    assert.equal(q.source.answer, /^(?:t10-|t4-p4)/.test(set.code) ? 'drive' : 'ai', q.id);
     assert.ok(q.transcript, q.id);
     if (set.part === 1) assert.ok(q.image, q.id);
     if (set.part >= 3) for (const letter of set.choices) assert.ok(q.options[letter], q.id);

@@ -15,6 +15,12 @@ service cloud.firestore {
       allow read: if true;
       allow write: if false;
     }
+    // Bản đóng gói, danh sách buổi và item riêng: cùng luật với nội dung — ai đọc cũng được, chỉ
+    // script push-content (Admin SDK) ghi. App chỉ đọc `bundles`; phần còn lại để xem và truy vấn.
+    match /{collection}/{id} {
+      allow read: if collection in ['bundles', 'manifests', 'vocabulary', 'theory', 'listening', 'exercises', 'grammar', 'quiz'];
+      allow write: if false;
+    }
     match /days/{slug} {
       allow read: if true;
       allow write: if false;
@@ -37,34 +43,74 @@ service cloud.firestore {
       allow write: if false;
     }
 
-    // TIẾN ĐỘ HỌC — chỉ chính chủ uid đó đọc và ghi được.
+    // TIẾN ĐỘ HỌC — chỉ chính chủ uid đó đọc và ghi được, và chỉ khi đã đăng nhập thật
+    // (có email trong token). Khách (phiên ẩn danh) chỉ lưu tiến độ ở localStorage: mỗi
+    // trình duyệt đẻ một uid ẩn danh mới, doc ghi lên sẽ là rác không ai dùng lại.
     // Người khác biết uid của bạn cũng không đọc được, vì phải đăng nhập đúng uid đó.
     //
     // Rule này CỐ Ý không nới ra cho bảng xếp hạng. Bảng xếp hạng chỉ cần tên và
     // điểm; mở /progress ra là phơi luôn từng chữ người ta gõ sai lúc chép chính
     // tả và sai mấy lần — thứ không ai cần thấy để biết ai đang dẫn đầu.
-    // Kết quả phòng thi cũng nằm dưới đây, ở doc `exam-room` — nó dùng chung
-    // đường ghi với tiến độ buổi học nên không cần rule riêng.
-    match /progress/{uid}/days/{slug} {
-      allow read, write: if request.auth != null && request.auth.uid == uid;
+    // Tiến độ là các collection phẳng khoá theo id item, không theo buổi (xem services/progressShape.js):
+    // vocabulary (sao, trạng thái nhớ), answers (câu nghe/ngữ pháp), dictation (chép chính tả) và exams
+    // (lượt thi). `days` là dạng cũ theo buổi, giữ tới khi chạy migrate-progress --delete-old.
+    // Cùng một luật: chỉ chính chủ, và phải đã đăng nhập thật.
+    match /progress/{uid}/{collection}/{id} {
+      allow read, write: if request.auth != null
+        && request.auth.uid == uid
+        && request.auth.token.email != null
+        && collection in ['vocabulary', 'answers', 'dictation', 'exams', 'days'];
     }
 
-    // BẢNG XẾP HẠNG — công khai, nhưng CHỈ chứa thứ đủ để xếp hạng.
+    // NGƯỜI HỌC — `customer/{uid}`: hồ sơ xếp hạng cộng tuỳ chọn riêng.
     //
-    // Đây là bản sao hẹp, cố ý tách khỏi /progress: ai cũng đọc được tên, ảnh và
-    // điểm, còn tiến độ thô vẫn kín. Người học tự ghi doc của chính mình.
+    //   công khai, ai cũng đọc:  name, photo, score, updatedAt   (để dựng bảng xếp hạng)
+    //   riêng của chủ doc:       lastPhase, locale, palette      (Phase đang học, ngôn ngữ, màu)
     //
-    // Phải có email trong token, nghĩa là đã đăng nhập thật (Google). Phiên ẩn
-    // danh không có email nên không lên bảng được — mà cũng không nên, vì nó
-    // không có tên, và mỗi trình duyệt lại đẻ ra một uid ẩn danh mới.
+    // Đọc phải mở cho mọi người vì bảng xếp hạng truy vấn cả collection. Hệ quả: ba
+    // tuỳ chọn riêng cũng đọc được chéo. Chúng không nhạy cảm (một số Phase, mã ngôn
+    // ngữ, tên màu) nên chấp nhận; nếu sau này thêm thứ nhạy cảm thì tách ra
+    // collection riêng, đừng nhét vào đây.
+    //
+    // CHỈ người đã đăng nhập thật (Google, có email trong token) mới có doc ở đây.
+    // Phiên ẩn danh không ghi được gì: mỗi trình duyệt đẻ một uid ẩn danh mới, doc ghi lên
+    // sẽ là rác không ai dùng lại. Tuỳ chọn của người ẩn danh nằm ở localStorage/cookie.
     //
     // KHÔNG chặn được người tự khai điểm cao: client nào cũng ghi được doc của
-    // mình. Rule dưới đây chỉ giữ cho dữ liệu đúng HÌNH DẠNG — đúng số trường,
-    // điểm là số nguyên không âm, tên không dài quá. Muốn chống gian thật thì
-    // phải tính điểm ở server (Cloud Function đọc /progress rồi ghi), chưa làm.
-    match /leaderboard/{uid} {
+    // mình. Rule chỉ giữ cho dữ liệu đúng HÌNH DẠNG. Muốn chống gian thật thì phải
+    // tính điểm ở server (Cloud Function đọc /progress rồi ghi), chưa làm.
+    match /customer/{uid} {
       allow read: if true;
 
+      allow write: if request.auth != null
+        && request.auth.uid == uid
+        && request.auth.token.email != null
+        && request.resource.data.keys().hasOnly(['name', 'photo', 'score', 'updatedAt', 'lastPhase', 'locale', 'palette'])
+        && (!('lastPhase' in request.resource.data)
+            || (request.resource.data.lastPhase is int
+                && request.resource.data.lastPhase >= 1
+                && request.resource.data.lastPhase <= 99))
+        && (!('locale' in request.resource.data)
+            || request.resource.data.locale in ['en', 'vi', 'zh', 'ko'])
+        && (!('palette' in request.resource.data)
+            || request.resource.data.palette in ['green', 'blue', 'violet', 'rose', 'amber'])
+        && (!('score' in request.resource.data)
+            || (request.resource.data.name is string
+                && request.resource.data.name.size() > 0
+                && request.resource.data.name.size() <= 60
+                && request.resource.data.score is int
+                && request.resource.data.score >= 0
+                && request.resource.data.score <= 100000));
+
+      allow delete: if request.auth != null && request.auth.uid == uid;
+    }
+
+    // BẢNG XẾP HẠNG CŨ — `leaderboard/{uid}`, đã đổi tên thành `customer`. Giữ lại CHỈ
+    // trong lúc bản web cũ còn chạy; xoá khối này cùng collection sau khi bản mới đã
+    // lên (xem scripts/migrate-customer.mjs --delete-old).
+    match /leaderboard/{uid} {
+      allow read: if true;
+      allow delete: if request.auth != null && request.auth.uid == uid;
       allow write: if request.auth != null
         && request.auth.uid == uid
         && request.auth.token.email != null
@@ -75,9 +121,6 @@ service cloud.firestore {
         && request.resource.data.score is int
         && request.resource.data.score >= 0
         && request.resource.data.score <= 100000;
-
-      // Cho tự rút khỏi bảng.
-      allow delete: if request.auth != null && request.auth.uid == uid;
     }
   }
 }

@@ -1,0 +1,26 @@
+/* Dev zone (/dev): khung riêng, không dùng menu/thanh trên của app. */
+.dev-page { min-height: 100vh; display: grid; place-items: center; padding: 24px; }
+.dev-console { max-width: 1280px; margin: 0 auto; padding: 24px; display: grid; gap: 20px; }
+.dev-top { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+.dev-top h1, .dev-card h1 { font-size: 22px; margin: 0; }
+.dev-note { color: var(--text-muted); font-size: 14px; }
+.dev-card { padding: 20px; background: var(--surface); border: 2px solid var(--border); border-radius: 20px; box-shadow: 0 3px 0 var(--border); }
+.dev-login { width: min(400px, 100%); }
+.dev-grid { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 20px; align-items: start; }
+.dev-field { display: grid; gap: 6px; font-size: 14px; font-weight: 600; }
+.dev-field input { min-height: 44px; padding: 0 12px; border: 2px solid var(--border); border-radius: 12px; background: var(--surface); color: var(--text); font: inherit; }
+.dev-field input:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+.dev-options { border: 0; margin: 0; padding: 0; display: grid; gap: 10px; }
+.dev-options legend { margin-bottom: 10px; font-size: 14px; font-weight: 600; }
+.dev-option { position: relative; display: flex; align-items: center; gap: 10px; min-height: 52px; padding: 8px 14px; border: 2px solid var(--border); border-radius: 14px; box-shadow: 0 3px 0 var(--border); cursor: pointer; }
+.dev-option.is-selected { border-color: var(--brand); background: var(--brand-surface); }
+.dev-option:has(input:focus-visible) { outline: 2px solid var(--brand); outline-offset: 3px; }
+.dev-option input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.dev-option-name { flex: 1; font-size: 14px; font-weight: 600; }
+.dev-option-check { width: 18px; color: var(--brand); font-weight: 700; }
+.dev-live { padding: 1px 8px; border-radius: 99px; background: var(--brand-surface); color: var(--brand); font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
+.dev-preview-wrap { display: grid; gap: 8px; min-width: 0; }
+.dev-preview-label { font-size: 13px; color: var(--text-muted); font-weight: 600; }
+.dev-preview { position: relative; overflow: hidden; border: 2px solid var(--border); border-radius: 16px; background: var(--surface); }
+.dev-preview iframe { position: absolute; top: 0; left: 0; border: 0; transform-origin: 0 0; background: var(--bg); }
+@media (max-width: 900px) { .dev-grid { grid-template-columns: 1fr; } }

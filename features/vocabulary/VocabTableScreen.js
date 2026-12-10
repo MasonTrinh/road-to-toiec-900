@@ -2,7 +2,7 @@
 
 import { useTranslation } from '@/features/language/LanguageProvider';
 import { useEffect, useMemo, useState } from 'react';
-import { useProgress } from '@/features/progress/useProgress';
+import { useProgress } from '@/features/progress/ProgressProvider';
 import { Button } from '@/shared/ui/atoms/Button';
 import { Input } from '@/shared/ui/atoms/Input';
 import { PageHeader } from '@/shared/ui/molecules/PageHeader';
@@ -14,7 +14,7 @@ import { VocabRow } from './VocabRow';
 
 export function VocabTableScreen({ slug, day }) {
   const t = useTranslation();
-  const { day: state, ready, setVocab, setStar } = useProgress(slug);
+  const { progress: state, ready, setVocab, setStar } = useProgress();
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState('all');
   const [page, setPage] = useState(0);

@@ -33,7 +33,7 @@ Google Drive folder
   scripts/transcribe.mjs      whisper.cpp → transcripts of every audio clip
       │
       ▼
-  content/<day>/*.json        source of truth — plain JSON, readable, hand-editable
+  content/<day>/*.json        source of truth — plain JSON, hand-editable, kept on disk only (gitignored)
   public/assets/<day>/        images + audio, local staging only (gitignored)
   npm run push-assets         upload media to the Hugging Face CDN, rewrite refs to CDN URLs
       │
@@ -173,7 +173,7 @@ features/               DOMAIN — state, data access, and the UI tied to them
   theory/               TheoryBlock, TheoryScreen
 lib/
   firebase.js           infrastructure: client init, anonymous + Google auth
-content/<day>/*.json    lesson content
+content/<day>/*.json    lesson content (gitignored; pushed to Firestore, never bundled)
 public/assets/<day>/    media staging before push-assets (gitignored; served from Hugging Face)
 scripts/                import, transcribe, validate, push
 styles/                 tokens → base → components
@@ -268,12 +268,17 @@ the alias table, not the components.
 The app is a standard Next.js project and deploys to Vercel with no extra configuration.
 Add the six `NEXT_PUBLIC_FIREBASE_*` variables in the Vercel project settings.
 
+A push does **not** deploy by default. To deploy, put `[deploy]` anywhere in the commit
+message (`vercel.json` `ignoreCommand` skips every build whose message lacks it). The Git
+integration must be connected on the Vercel project for this to work.
+
 Firestore rules live in `firestore.rules`. Content is world-readable and not writable from
 the browser — only the Admin SDK used by `push-content` can write it. Progress is readable
 and writable only by the user who owns it.
 
-Because content is served from Firestore, editing a lesson does not require a redeploy.
-Adding a whole new lesson does, since its images and audio ship with the repo.
+Content is read only from Firestore and is not part of the repo or the app bundle, so
+adding or editing a lesson needs `push-content`, not a redeploy. Back up `content/` yourself:
+it is no longer in git.
 
 ## Known gaps
 

@@ -73,7 +73,7 @@ async function sinhMot(word, dich, tmp) {
 }
 
 async function lamMotBuoi(slug) {
-  const file = `content/${slug}/vocabulary.json`;
+  const file = `content/library/vocabulary/${slug}.json`;
   if (!existsSync(path.join(ROOT, file))) {
     console.log(`·  ${slug} — không có vocabulary.json, bỏ qua`);
     return;

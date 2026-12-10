@@ -2,7 +2,7 @@
 
 import { useTranslation } from '@/features/language/LanguageProvider';
 import { countExercises } from '@/features/lesson/stats';
-import { useProgress } from '@/features/progress/useProgress';
+import { useProgress } from '@/features/progress/ProgressProvider';
 import { Badge } from '@/shared/ui/atoms/Badge';
 import { Callout } from '@/shared/ui/atoms/Callout';
 import { CountBadge } from '@/shared/ui/molecules/CountBadge';
@@ -12,7 +12,7 @@ import { PageHeader } from '@/shared/ui/molecules/PageHeader';
 
 export function ExerciseIndexScreen({ slug, day }) {
   const t = useTranslation();
-  const { day: state, ready } = useProgress(slug);
+  const { progress: state, ready } = useProgress();
   const reading = day.exercises.some((set) => set.part === 7);
   const aiKeyed = day.exercises.some((set) =>
     set.questions.some((q) => q.source?.answer === 'ai'),

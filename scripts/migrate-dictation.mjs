@@ -124,7 +124,7 @@ async function dictationQuestions() {
   const map = new Map();
 
   for (const slug of index.days) {
-    const file = path.join(ROOT, 'content', slug, 'listening.json');
+    const file = path.join(ROOT, 'content', 'library', 'listening', `${slug}.json`);
     if (!existsSync(file)) continue;
     const data = await readJson(file);
     for (const set of data.items) {

@@ -6,27 +6,22 @@
 // bài tập các buổi, không ghép câu của hai đề — nên hai đề không bao giờ trùng
 // câu nào.
 
+import { PART_NUMBERS, TOEIC_PARTS, TOEIC_SECTIONS, getPart } from '../../shared/constants/toeic/index.js';
+
 /**
- * Cấu trúc đề thật. Tên Part theo cách gọi quen của người học TOEIC ở Việt Nam.
- *   Listening: 100 câu, 45 phút — Part 1-4
- *   Reading:   100 câu, 75 phút — Part 5-7
+ * Cấu trúc đề thật, lấy từ shared/constants/toeic (nguồn duy nhất của "Part n là gì").
+ * Dạng rút gọn cho phòng thi: số Part, phần, tên và số câu.
  */
-export const PARTS = [
-  { part: 1, section: 'listening', label: 'Photographs', questions: 6 },
-  { part: 2, section: 'listening', label: 'Question–Response', questions: 25 },
-  { part: 3, section: 'listening', label: 'Conversations', questions: 39 },
-  { part: 4, section: 'listening', label: 'Talks', questions: 30 },
-  { part: 5, section: 'reading', label: 'Incomplete Sentences', questions: 30 },
-  { part: 6, section: 'reading', label: 'Text Completion', questions: 16 },
-  { part: 7, section: 'reading', label: 'Reading Comprehension', questions: 54 },
-];
+export const PARTS = PART_NUMBERS.map((n) => ({
+  part: n,
+  section: TOEIC_PARTS[n].section,
+  label: TOEIC_PARTS[n].label,
+  questions: TOEIC_PARTS[n].questions,
+}));
 
-export const SECTIONS = [
-  { kind: 'listening', label: 'Listening' },
-  { kind: 'reading', label: 'Reading' },
-];
+export const SECTIONS = Object.values(TOEIC_SECTIONS).map((x) => ({ kind: x.key, label: x.label }));
 
-export const partSpec = (part) => PARTS.find((p) => p.part === part) || null;
+export const partSpec = (part) => (getPart(part) ? PARTS.find((p) => p.part === part) : null);
 
 /** "Part 3 — Hội thoại ngắn" */
 export const partTitle = (part) => `Part ${part} — ${partSpec(part)?.label ?? ''}`;

@@ -2,17 +2,16 @@
 
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useAuth } from '@/features/auth/AuthProvider';
-import { readAll } from '@/features/progress/localStore';
-import { fetchTop, publishEntry } from './api';
-import { totalScore } from './score';
+import { useProgress } from '@/features/progress/ProgressProvider';
+import { fetchTopScores, publishScore } from '@/services/customerService';
+import { scoreOfProgress } from './score';
 
-// Chờ tiến độ lắng xuống rồi mới ghi điểm.
+// Chờ tiến độ ĐỒNG BỘ XONG rồi mới ghi điểm.
 //
-// Điểm tính từ localStorage, mà localStorage chỉ ĐẦY ĐỦ sau khi mỗi useProgress
-// đã gộp xong bản trên Firestore về. Ghi ngay lúc mở trang là ghi điểm hụt của
-// người vừa đổi máy — họ sẽ thấy mình tụt hạng không hiểu vì sao. Đợi lâu hơn
-// tổng của debounce ghi (1200ms) cộng một vòng mạng.
-const SETTLE = 3000;
+// Điểm tính từ kho tiến độ ở máy, mà kho đó chỉ ĐẦY ĐỦ sau khi đã kéo bản trên Firestore về. Ghi
+// ngay lúc mở trang là ghi điểm hụt của người vừa đổi máy — họ sẽ thấy mình tụt hạng không hiểu
+// vì sao. Đợi cờ `synced` rồi chờ thêm một nhịp cho các thay đổi liền kề lắng xuống.
+const SETTLE = 1500;
 
 /**
  * Bảng xếp hạng cho trang chủ.
@@ -23,6 +22,9 @@ const SETTLE = 3000;
  */
 export function useLeaderboard({ enabled = true } = {}) {
   const { uid, anonymous, name, email, photo, cloud } = useAuth();
+  const { progress, synced } = useProgress();
+  const progressRef = useRef(progress);
+  progressRef.current = progress;
 
   const [rows, setRows] = useState([]);
   const [error, setError] = useState(null);
@@ -30,7 +32,7 @@ export function useLeaderboard({ enabled = true } = {}) {
   const [myScore, setMyScore] = useState(0);
 
   const load = useCallback(async () => {
-    const { rows: got, error: err } = await fetchTop();
+    const { rows: got, error: err } = await fetchTopScores();
     setRows(got);
     setError(err);
     setLoading(false);
@@ -57,11 +59,11 @@ export function useLeaderboard({ enabled = true } = {}) {
 
   // 2) Đợi lắng rồi ghi điểm của mình, xong tải lại bảng để thấy hạng mới.
   useEffect(() => {
-    if (!cloud || !uid || anonymous) return undefined;
+    if (!cloud || !uid || anonymous || !synced) return undefined;
 
     let alive = true;
     const t = setTimeout(async () => {
-      const score = totalScore(readAll());
+      const score = scoreOfProgress(progressRef.current);
       if (!alive) return;
       setMyScore(score);
 
@@ -70,7 +72,7 @@ export function useLeaderboard({ enabled = true } = {}) {
 
       // Ghi xong chỉ tải lại khi bảng ĐANG mở — đóng thì chẳng ai nhìn, mà lần
       // mở sau vẫn tải mới.
-      if (await publishEntry({ uid, name: label, photo, score })) {
+      if (await publishScore({ uid, name: label, photo, score })) {
         if (alive && enabledRef.current) load();
       }
     }, SETTLE);
@@ -79,7 +81,7 @@ export function useLeaderboard({ enabled = true } = {}) {
       alive = false;
       clearTimeout(t);
     };
-  }, [cloud, uid, anonymous, name, email, photo, load]);
+  }, [cloud, uid, anonymous, synced, name, email, photo, load]);
 
   return { rows, error, loading, myScore, me: uid };
 }

@@ -3,7 +3,7 @@
 import { useTranslation } from '@/features/language/LanguageProvider';
 import Link from 'next/link';
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { useProgress } from '@/features/progress/useProgress';
+import { useProgress } from '@/features/progress/ProgressProvider';
 import { Button } from '@/shared/ui/atoms/Button';
 import { Card } from '@/shared/ui/atoms/Card';
 import { Progress } from '@/shared/ui/atoms/Progress';
@@ -15,7 +15,8 @@ import { notKnownYet } from './filters';
 
 export function CardsScreen({ slug, day }) {
   const t = useTranslation();
-  const { day: state, ready, setVocab, setStar, resetVocab } = useProgress(slug);
+  const { progress: state, ready, setVocab, setStar, resetVocab } = useProgress();
+  const restart = () => resetVocab(day.vocabulary.map((w) => w.id));
   const [flipped, setFlipped] = useState(false);
   const [cursor, setCursor] = useState(0);
 
@@ -88,7 +89,7 @@ export function CardsScreen({ slug, day }) {
             {t('Known cards are hidden, so you can bring them back for review later.')}
           </p>
           <div className="row" style={{ justifyContent: 'center' }}>
-            <Button variant="primary" onClick={resetVocab}>
+            <Button variant="primary" onClick={restart}>
               {t('↺ Review all words')}
             </Button>
           </div>
@@ -116,7 +117,7 @@ export function CardsScreen({ slug, day }) {
           </div>
 
           <div className="row" style={{ justifyContent: 'center' }}>
-            <Button variant="quiet" size="sm" onClick={resetVocab}>
+            <Button variant="quiet" size="sm" onClick={restart}>
               {t('↺ Review all words')}
             </Button>
             <span className="caption">

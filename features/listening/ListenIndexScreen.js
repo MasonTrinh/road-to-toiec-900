@@ -2,7 +2,7 @@
 
 import { useTranslation } from '@/features/language/LanguageProvider';
 import { countQuestions } from '@/features/lesson/stats';
-import { useProgress } from '@/features/progress/useProgress';
+import { useProgress } from '@/features/progress/ProgressProvider';
 import { Badge } from '@/shared/ui/atoms/Badge';
 import { Callout } from '@/shared/ui/atoms/Callout';
 import { CountBadge } from '@/shared/ui/molecules/CountBadge';
@@ -53,7 +53,7 @@ function KeyNote({ sets }) {
 
 export function ListenIndexScreen({ slug, day }) {
   const t = useTranslation();
-  const { day: state, ready } = useProgress(slug);
+  const { progress: state, ready } = useProgress();
 
   return (
     <>

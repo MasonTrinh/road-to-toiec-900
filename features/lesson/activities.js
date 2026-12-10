@@ -11,8 +11,6 @@ const ACTIVITIES = [
   { key: 'theory', path: 'theory', label: 'Theory', needs: ['grammar', 'theory'] },
   { key: 'cards', path: 'cards', label: 'Flashcards', needs: 'vocabulary' },
   { key: 'game', path: 'game', label: 'Vocabulary game', needs: 'vocabulary' },
-  { key: 'pictures', path: 'pictures', label: 'Picture vocabulary', needs: 'pictures' },
-  { key: 'grammar', path: 'grammar', label: 'Grammar exercises', needs: 'translation' },
   { key: 'exercises', path: 'exercises', label: 'Grammar quiz', needs: 'exercises' },
   { key: 'listen', path: 'listen', label: 'Listening practice', needs: 'listening' },
   { key: 'vocab', path: 'vocab', label: 'Vocabulary list', needs: 'vocabulary' },

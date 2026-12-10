@@ -17,7 +17,7 @@ import { LoadingBlock } from '@/shared/ui/molecules/LoadingBlock';
 import { PageHeader } from '@/shared/ui/molecules/PageHeader';
 import { Modal } from '@/shared/ui/organisms/Modal';
 import { useAuth } from '@/features/auth/AuthProvider';
-import { useProgress } from '@/features/progress/useProgress';
+import { useProgress } from '@/features/progress/ProgressProvider';
 import { ExamPicker } from './ExamPicker';
 import { ExamQuestion, Tape } from './ExamQuestion';
 import { ExamResult } from './ExamResult';
@@ -34,7 +34,7 @@ const EXAM_SLUG = 'exam-room';
 
 export function ExamScreen() {
   const t = useTranslation();
-  const { day: progress, ready, saveAttempt } = useProgress(EXAM_SLUG);
+  const { progress, ready, saveAttempt } = useProgress();
   const { name: learner } = useAuth();
   const { forms } = useExamContent();
 

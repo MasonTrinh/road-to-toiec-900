@@ -52,6 +52,8 @@ async function rewriteContentRefs(manifest) {
   let refs = 0;
   for (const relFile of await listFiles(path.join(ROOT, 'content'))) {
     if (!relFile.endsWith('.json')) continue;
+    // Bản dựng content/<slug>/ sinh lại từ thư viện (push-content / build-content) — chỉ sửa nguồn.
+    if (/^day-d+[\/]/.test(relFile)) continue;
     const file = path.join(ROOT, 'content', relFile);
     const before = await readFile(file, 'utf8');
     const after = before.replace(/"(\/assets\/[^"]+)"/g, (match, ref) => {
