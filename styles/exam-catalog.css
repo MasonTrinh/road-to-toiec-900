@@ -1,0 +1,26 @@
+/* The catalog stays compact; the seven-part outline belongs to the selected test. */
+.exam-catalog-toolbar { display:flex; align-items:flex-end; gap:12px; margin-bottom:18px; }
+.exam-catalog-toolbar label { display:flex; flex-direction:column; gap:7px; min-width:150px; }
+.exam-catalog-toolbar .exam-catalog-search { flex:1; min-width:0; }
+.exam-catalog-toolbar .select-trigger { width:100%; }
+.exam-catalog-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; margin-top:14px; }
+.exam-catalog-card { display:flex; flex-direction:column; align-items:stretch; gap:10px; padding:22px; min-width:0; }
+.exam-catalog-card-top { display:flex; align-items:center; justify-content:space-between; gap:10px; min-height:25px; }
+.exam-catalog-card h2 { font-size:22px; line-height:1.4; margin:0; overflow-wrap:anywhere; }
+.exam-catalog-card p { margin:0; }
+.exam-catalog-card > .btn { display:flex; justify-content:space-between; margin-top:auto; padding-top:12px; padding-bottom:12px; }
+.exam-catalog-card > .caption:last-of-type { margin-bottom:10px; }
+.exam-catalog-back { margin-bottom:16px; }
+.exam-picker h2.paper-title { margin:0; }
+.exam-catalog-empty { display:flex; flex-direction:column; align-items:flex-start; gap:12px; padding:28px; margin-top:14px; }
+.exam-catalog-empty h2, .exam-catalog-empty p { margin:0; }
+@media(max-width:1100px) {
+  .exam-catalog-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:700px) {
+  .exam-catalog-toolbar { flex-wrap:wrap; gap:12px; }
+  .exam-catalog-toolbar .exam-catalog-search { flex-basis:100%; }
+  .exam-catalog-toolbar label { flex:1; min-width:0; }
+  .exam-catalog-grid { grid-template-columns:1fr; gap:14px; }
+  .exam-catalog-card { padding:18px; }
+}

@@ -111,7 +111,7 @@ export function ExamScreen() {
       />
       <ExamPicker papers={papers} history={history} onStart={start} />
       <Callout style={{ marginTop: 'var(--space-5)' }}>
-        {t('Questions, images, and answers come from an official ETS practice test. Listening audio uses computer-generated speech from the test script. Results show correct-answer counts because ETS does not publish a conversion table for the 10–990 score scale.')}
+        {t('Results show correct-answer counts because ETS does not publish a conversion table for the 10–990 score scale.')}
       </Callout>
     </>
   );

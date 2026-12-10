@@ -116,6 +116,7 @@ export function paperSummary(form) {
     id: form.form,
     no: form.no,
     title: `Test ${form.no}`,
+    year: form.year,
     total: all.length,
     seconds: SECTIONS.reduce(
       (n, s) => n + sectionSeconds(s.kind, all.filter((q) => partSpec(q.part)?.section === s.kind)),

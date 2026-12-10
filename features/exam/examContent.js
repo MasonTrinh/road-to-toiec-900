@@ -12,12 +12,13 @@
 import { collection, getDocs } from 'firebase/firestore';
 import { db } from '@/lib/firebase';
 import etsFull1 from '@/content/exam/ets-full-1.json';
+import thaylong2023Test3 from '@/content/exam/thaylong-2023-test-3.json';
 import { isCompleteForm } from './rules';
 
 const SCHEMA_VERSION = 2;
 
 /** Các đề bundle sẵn trong repo. Thêm đề mới thì thêm một dòng ở đây. */
-const BUNDLED = [etsFull1];
+const BUNDLED = [etsFull1, thaylong2023Test3];
 
 /**
  * Bản cũ trên Firestore (đề rút từ bài tập buổi học, schemaVersion 1) bị BỎ
@@ -35,7 +36,8 @@ export async function fetchExamForms() {
   if (store) {
     try {
       const snap = await getDocs(collection(store, 'exam'));
-      const forms = usable(snap.docs.map((d) => d.data()));
+      const remote = usable(snap.docs.map((d) => d.data()));
+      const forms = usable([...new Map([...BUNDLED, ...remote].map((f) => [f.form, f])).values()]);
       if (forms.length) return forms;
     } catch (e) {
       console.warn('[exam] không đọc được đề từ Firestore:', e.message);

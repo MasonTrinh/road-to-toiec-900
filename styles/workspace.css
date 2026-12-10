@@ -363,7 +363,6 @@ button { touch-action: manipulation; }
   .arcade-match-tile { min-height: 118px; font-size: 14px; padding: 30px 10px 12px; }
 }
 /* Final alignment: selectors and actions sit on the same baseline. */
-.exam-picker > .select-field { margin-bottom: 12px; }
 .exam-picker .paper { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px 24px; }
 .exam-picker .paper-head, .exam-picker .paper > .caption { grid-column: 1 / -1; }
 .exam-picker .paper-head { padding-bottom: 12px; border-bottom: 1px solid var(--border); }
