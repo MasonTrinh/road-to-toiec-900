@@ -21,6 +21,7 @@ API: https://api.toopeak.meanhoang.io.vn/
 | How do I deploy and check a deploy, why did a deploy fail? | [Deploy runbook](how-to/deploy.md) |
 | Why was it built this way? | [Decision records](decisions/README.md) |
 | Where does this file or function go, and which check enforces it? | [Code rules](code-rules.md) |
+| Which pictures go on the Facebook, Threads and TikTok pages? | [Social pictures](brand/social/README.md) |
 
 | Task | Read first | Focused check |
 | --- | --- | --- |
